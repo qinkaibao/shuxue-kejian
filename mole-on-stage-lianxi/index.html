@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>让小鼹鼠停一停配套练习</title>
+<link rel="stylesheet" href="../mole-on-stage/style.css">
+</head>
+<body>
+<main>
+<header>
+<p class="eyebrow">让小鼹鼠停一停 · 配套练习</p>
+<h1>点心桌上的五次试手</h1>
+<p>空白先不算错。第一次不对只给一句提示，第二次才展开讲解。答案一开始是收起的。重置只清本题。</p>
+<p id="prog"></p>
+<a href="../mole-on-stage/">回故事</a>
+</header>
+<article id="box-q1">
+<h2>1 · 脚落在哪里</h2>
+<p>看图。圆规先记住上面那一根的长度，再放到下面那一根上。</p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 220" role="img" aria-label="圆规把木条的长度放到棉线上">
+<rect width="390" height="220" fill="#fff6ea"/>
+
+<line x1="120" y1="78" x2="260" y2="78" stroke="#8a5a32" stroke-width="10" stroke-linecap="round"/>
+<line x1="120" y1="148" x2="320" y2="148" stroke="#d07a8a" stroke-width="10" stroke-linecap="round"/>
+<path d="M120 148 L190 108 L260 148" fill="none" stroke="#16342c" stroke-width="4"/>
+<circle cx="190" cy="108" r="7" fill="#b43322"/>
+<circle cx="120" cy="148" r="8" fill="#b43322" data-foot="1"/>
+<circle cx="260" cy="148" r="8" fill="#b43322" data-foot="2"/>
+<line x1="320" y1="134" x2="320" y2="162" stroke="#8a3a4a" stroke-width="3"/>
+<text x="24" y="84" text-anchor="start" font-family="sans-serif" font-size="20" fill="#16342c">木条</text>
+<text x="190" y="46" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">7厘米</text>
+<text x="24" y="154" text-anchor="start" font-family="sans-serif" font-size="20" fill="#16342c">棉线</text>
+<text x="290" y="118" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">10厘米</text>
+
+</svg></figure>
+<fieldset class="choices" data-q="q1" data-group="0"><legend>圆规先记住哪一根</legend><label><input type="radio" name="q1g0" value="0">木条，7厘米</label><label><input type="radio" name="q1g0" value="1">棉线，10厘米</label></fieldset>
+<fieldset class="choices" data-q="q1" data-group="1"><legend>另一只脚落在棉线的哪里</legend><label><input type="radio" name="q1g1" value="0">越过了棉线那一头</label><label><input type="radio" name="q1g1" value="1">刚好落在棉线那一头</label><label><input type="radio" name="q1g1" value="2">停在中间，够不着那一头</label></fieldset>
+<p class="fb" id="fb-q1" aria-live="polite"></p>
+<div class="buttons">
+<button type="button" class="primary check" data-check="q1">核对本题</button>
+<button type="button" class="reset" data-reset="q1">重置本题</button>
+</div>
+<details class="ans" id="ans-q1" hidden><summary>看解答</summary></details>
+</article>
+<article id="box-q2">
+<h2>2 · 再接一段一样长</h2>
+<p>蜡笔盒到笔尖已经量好，是 7 厘米。还要接一段同样长的。</p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 190" role="img" aria-label="已有一段7厘米，另一边是橡皮">
+<rect width="390" height="190" fill="#fff6ea"/>
+
+<line x1="28" y1="96" x2="362" y2="96" stroke="#16342c" stroke-width="5"/>
+<path d="M352 88 l12 8 -12 8" fill="none" stroke="#16342c" stroke-width="3"/>
+<line x1="78" y1="64" x2="200" y2="64" stroke="#0e6b4e" stroke-width="4"/>
+<line x1="78" y1="64" x2="78" y2="78" stroke="#0e6b4e" stroke-width="4"/>
+<line x1="200" y1="64" x2="200" y2="78" stroke="#0e6b4e" stroke-width="4"/>
+<text x="139" y="42" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">7厘米</text>
+<line x1="200" y1="96" x2="320" y2="96" stroke="#9a4d12" stroke-width="3" stroke-dasharray="6 5"/>
+<circle cx="78" cy="96" r="8" fill="#16342c" data-pick="0" data-group="0"/>
+<circle cx="200" cy="96" r="8" fill="#16342c" data-pick="1" data-group="0"/>
+<circle cx="320" cy="96" r="8" fill="#fff" stroke="#16342c" stroke-width="3"/>
+<text x="78" y="156" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">蜡笔盒</text>
+<text x="200" y="156" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">笔尖</text>
+<text x="320" y="156" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">橡皮</text>
+
+</svg></figure>
+<fieldset class="choices" data-q="q2" data-group="0"><legend>针尖放在</legend><label><input type="radio" name="q2g0" value="0">蜡笔盒</label><label><input type="radio" name="q2g0" value="1">笔尖</label></fieldset>
+<fieldset class="choices" data-q="q2" data-group="1"><legend>另一只脚朝哪边</legend><label><input type="radio" name="q2g1" value="0">朝蜡笔盒外面</label><label><input type="radio" name="q2g1" value="1">朝橡皮</label></fieldset>
+<p class="fb" id="fb-q2" aria-live="polite"></p>
+<div class="buttons">
+<button type="button" class="primary check" data-check="q2">核对本题</button>
+<button type="button" class="reset" data-reset="q2">重置本题</button>
+</div>
+<details class="ans" id="ans-q2" hidden><summary>看解答</summary></details>
+</article>
+<article id="box-q3">
+<h2>3 · 从墙角数到 10</h2>
+<p>从墙角画出一条射线，每格 1 厘米。小石子要放在离墙角 10 厘米的地方。纸屑离墙角 2 厘米。点一下小石子该放的位置。</p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 200" role="img" aria-label="从墙角起，每格1厘米">
+<rect width="390" height="200" fill="#fff6ea"/>
+
+<line x1="24" y1="108" x2="360" y2="108" stroke="#16342c" stroke-width="5"/>
+<path d="M352 100 l12 8 -12 8" fill="none" stroke="#16342c" stroke-width="3"/>
+<line x1="40" y1="92" x2="40" y2="116" stroke="#16342c" stroke-width="2"/><line x1="62" y1="99" x2="62" y2="116" stroke="#16342c" stroke-width="2"/><line x1="84" y1="92" x2="84" y2="116" stroke="#16342c" stroke-width="2"/><line x1="106" y1="99" x2="106" y2="116" stroke="#16342c" stroke-width="2"/><line x1="128" y1="99" x2="128" y2="116" stroke="#16342c" stroke-width="2"/><line x1="150" y1="99" x2="150" y2="116" stroke="#16342c" stroke-width="2"/><line x1="172" y1="99" x2="172" y2="116" stroke="#16342c" stroke-width="2"/><line x1="194" y1="99" x2="194" y2="116" stroke="#16342c" stroke-width="2"/><line x1="216" y1="92" x2="216" y2="116" stroke="#16342c" stroke-width="2"/><line x1="238" y1="99" x2="238" y2="116" stroke="#16342c" stroke-width="2"/><line x1="260" y1="92" x2="260" y2="116" stroke="#16342c" stroke-width="2"/><line x1="282" y1="99" x2="282" y2="116" stroke="#16342c" stroke-width="2"/><line x1="304" y1="92" x2="304" y2="116" stroke="#16342c" stroke-width="2"/>
+<circle cx="40" cy="108" r="8" fill="#16342c" data-cm="0"/>
+<circle cx="84" cy="108" r="8" fill="#16342c" data-cm="2"/>
+<circle cx="216" cy="108" r="8" fill="#16342c" data-pick="0" data-group="0" data-cm="8"/>
+<circle cx="260" cy="108" r="8" fill="#16342c" data-pick="1" data-group="0" data-cm="10"/>
+<circle cx="304" cy="108" r="8" fill="#16342c" data-pick="2" data-group="0" data-cm="12"/>
+<text x="84" y="52" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">纸屑</text>
+<text x="40" y="168" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">墙角</text>
+<text x="216" y="168" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">甲</text>
+<text x="260" y="168" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">乙</text>
+<text x="304" y="168" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">丙</text>
+
+</svg></figure>
+<fieldset class="choices" data-q="q3" data-group="0"><legend>小石子放在</legend><label><input type="radio" name="q3g0" value="0">甲</label><label><input type="radio" name="q3g0" value="1">乙</label><label><input type="radio" name="q3g0" value="2">丙</label></fieldset>
+<p class="fb" id="fb-q3" aria-live="polite"></p>
+<div class="buttons">
+<button type="button" class="primary check" data-check="q3">核对本题</button>
+<button type="button" class="reset" data-reset="q3">重置本题</button>
+</div>
+<details class="ans" id="ans-q3" hidden><summary>看解答</summary></details>
+</article>
+<article id="box-q4">
+<h2>4 · 一条线上有什么</h2>
+<p>茶壶、杯子、盘子在同一条直线上。数一数直线、射线和线段。</p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 170" role="img" aria-label="一条直线上的茶壶、杯子和盘子">
+<rect width="390" height="170" fill="#fff6ea"/>
+
+<line x1="28" y1="72" x2="362" y2="72" stroke="#16342c" stroke-width="5"/>
+<path data-kind="line-end" d="M28 64 l-12 8 12 8" fill="none" stroke="#16342c" stroke-width="3"/>
+<path data-kind="line-end" d="M362 64 l12 8 -12 8" fill="none" stroke="#16342c" stroke-width="3"/>
+<circle cx="80" cy="72" r="8" fill="#16342c" />
+<circle cx="195" cy="72" r="8" fill="#16342c" />
+<circle cx="310" cy="72" r="8" fill="#16342c" />
+<text x="80" y="132" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">茶壶</text>
+<text x="195" y="132" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">杯子</text>
+<text x="310" y="132" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">盘子</text>
+
+</svg></figure>
+<fieldset class="choices" data-q="q4" data-group="0"><legend>直线有几条</legend><label><input type="radio" name="q4g0" value="0">2条</label><label><input type="radio" name="q4g0" value="1">1条</label><label><input type="radio" name="q4g0" value="2">3条</label></fieldset>
+<fieldset class="choices" data-q="q4" data-group="1"><legend>射线有几条</legend><label><input type="radio" name="q4g1" value="0">2条</label><label><input type="radio" name="q4g1" value="1">6条</label><label><input type="radio" name="q4g1" value="2">8条</label></fieldset>
+<fieldset class="choices" data-q="q4" data-group="2"><legend>线段有几条</legend><label><input type="radio" name="q4g2" value="0">2条</label><label><input type="radio" name="q4g2" value="1">6条</label><label><input type="radio" name="q4g2" value="2">3条</label></fieldset>
+<p class="fb" id="fb-q4" aria-live="polite"></p>
+<div class="buttons">
+<button type="button" class="primary check" data-check="q4">核对本题</button>
+<button type="button" class="reset" data-reset="q4">重置本题</button>
+</div>
+<details class="ans" id="ans-q4" hidden><summary>看解答</summary></details>
+</article>
+<article id="box-q5">
+<h2>5 · 盖住中间再比</h2>
+<p>比一比从豆袋到木夹，和从绳子到篮子。先把小纸片盖住它们共用的中间一截。从绳子到篮子，比从豆袋到木夹长多少厘米？把小纸片拖进虚线框，也可以点一下虚线框。</p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" role="img" aria-label="把小纸片拖到中间那一截上">
+<rect width="390" height="240" fill="#fff6ea"/>
+
+<line x1="16" y1="112" x2="370" y2="112" stroke="#16342c" stroke-width="5"/>
+<rect data-role="zone" x="128" y="78" width="76" height="58" fill="none" stroke="#c4b48a" stroke-width="2" stroke-dasharray="4 3"/>
+<g data-only="covered" visibility="hidden">
+<text x="72" y="44" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">8厘米</text>
+<text x="276" y="44" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">11厘米</text>
+</g>
+<text data-only="open" x="195" y="40" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">拖到中间</text>
+<circle cx="28" cy="112" r="8" fill="#16342c" data-cm="0"/>
+<circle cx="116" cy="112" r="8" fill="#16342c" data-cm="8"/>
+<circle cx="215" cy="112" r="8" fill="#16342c" data-cm="17"/>
+<circle cx="336" cy="112" r="8" fill="#16342c" data-cm="28"/>
+<text x="28" y="160" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">豆袋</text>
+<text x="116" y="160" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">绳子</text>
+<text x="215" y="160" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">木夹</text>
+<text x="336" y="160" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c">篮子</text>
+<rect data-role="paper" data-covered="no" data-home-x="157" data-home-y="178" data-snap-x="128" data-snap-y="80" x="157" y="178" width="76" height="54" rx="8" fill="#f0d48a" stroke="#8a5a32" stroke-width="3" style="cursor:grab;touch-action:none"/>
+<text data-role="paper-label" x="195" y="212" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#16342c" style="pointer-events:none">小纸片</text>
+
+</svg></figure>
+<p>填写　<input type="number" inputmode="numeric" id="q5-val" aria-label="厘米数" step="1">　厘米</p>
+<p class="fb" id="fb-q5" aria-live="polite"></p>
+<div class="buttons">
+<button type="button" class="primary check" data-check="q5">核对本题</button>
+<button type="button" class="reset" data-reset="q5">重置本题</button>
+</div>
+<details class="ans" id="ans-q5" hidden><summary>看解答</summary></details>
+</article>
+<footer>
+<button type="button" class="primary" id="submit-work">交作业</button>
+　<a href="../mole-on-stage/">回到故事</a>
+</footer>
+<p class="fb" id="fb-all" aria-live="polite"></p>
+</main>
+<script src="../common/report.js"></script>
+<script src="../common/nav.js"></script>
+<script src="questions.js"></script>
+<script src="practice.js"></script>
+</body>
+</html>
