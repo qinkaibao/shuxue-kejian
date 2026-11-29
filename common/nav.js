@@ -87,7 +87,19 @@
       + '.sn-panel{background:#fff;margin:10px;border-radius:18px;padding:12px;max-height:70vh;overflow:auto;box-shadow:0 8px 24px rgba(0,0,0,.15)}'
       + '.sn-panel b{display:block;color:#c2410c;font-size:22px;margin-bottom:8px}'
       + '.sn-panel button{display:block;width:100%;text-align:left;border:none;background:#fff8e7;border-radius:12px;min-height:48px;margin:6px 0;padding:8px 12px;font-size:20px;font-weight:bold;color:#333}'
-      + '@media(max-width:700px){.sn-title{display:none}.sn-btn{font-size:14px;min-height:32px;padding:0 8px;border-radius:10px}.sn-prog{font-size:13px}}';
+      + '@media(max-width:700px){.sn-title{display:none}.sn-btn{font-size:14px;min-height:32px;padding:0 8px;border-radius:10px}.sn-prog{font-size:13px}}'
+      + '.sn-leave{position:fixed;inset:0;z-index:80;background:rgba(40,24,0,.45);display:flex;align-items:center;justify-content:center;'
+      + 'padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));box-sizing:border-box;'
+      + 'font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC",sans-serif}'
+      + '.sn-leave-card{background:#fff8e7;border-radius:18px;padding:22px 18px 16px;max-width:420px;width:100%;box-shadow:0 8px 24px rgba(0,0,0,.18);box-sizing:border-box}'
+      + '.sn-leave-card p{font-size:20px;line-height:1.65;color:#333;margin:0 0 16px;font-weight:bold}'
+      + '.sn-leave-actions{display:flex;flex-direction:column;gap:10px}'
+      + '.sn-leave-go{display:block;width:100%;min-height:56px;border:none;border-radius:14px;padding:12px 16px;background:#16805d;color:#fff;font-size:20px;font-weight:bold;box-shadow:0 3px 0 #0f5a41;cursor:pointer;touch-action:manipulation}'
+      + '.sn-leave-go:active{transform:translateY(2px);box-shadow:0 1px 0 #0f5a41}'
+      + '.sn-leave-skip{display:block;width:100%;min-height:52px;border:none;border-radius:14px;padding:12px 16px;background:#ffd166;color:#5a3d00;font-size:18px;font-weight:bold;box-shadow:0 3px 0 #e0a800;cursor:pointer;touch-action:manipulation}'
+      + '.sn-leave-skip:active{transform:translateY(2px);box-shadow:0 1px 0 #e0a800}'
+      + '.sn-leave-pulse{outline:4px solid #16805d;outline-offset:4px;animation:sn-leave-pulse .7s ease 0s 3}'
+      + '@keyframes sn-leave-pulse{0%,100%{box-shadow:0 0 0 0 rgba(22,128,93,.35)}50%{box-shadow:0 0 0 8px rgba(22,128,93,0)}}';
     var style = document.createElement('style');
     style.textContent = css;
     document.head.appendChild(style);
@@ -161,7 +173,7 @@
     bar.id = 'siteNav';
     bar.className = 'site-nav';
     var work = opts.report ? '<button type="button" class="sn-btn" id="snWork">交作业</button>' : '';
-    bar.innerHTML = '<div class="sn-row"><a class="sn-btn" href="' + (opts.dir || '../index.html') + '">🏠 回总目录</a>' +
+    bar.innerHTML = '<div class="sn-row"><a class="sn-btn" id="snDir" href="' + (opts.dir || '../index.html') + '">🏠 回总目录</a>' +
       '<button type="button" class="sn-btn" id="snHome">本页开头</button>' +
       '<button type="button" class="sn-btn" id="snMap">关卡</button>' +
       '<button type="button" class="sn-btn" id="snReload">🔄 刷新</button>' +
@@ -178,6 +190,91 @@
     }
     syncBar();
     window.addEventListener('resize', syncBar, { passive: true });
+    var leaveOverlay = null;
+    function storyCanMarkRead() {
+      return (hs.length > 0 && chaptersReached === hs.length) || maxScrollPct >= 0.9;
+    }
+    function leaveReminderKind() {
+      if (reading && !completed && storyCanMarkRead()) return 'story';
+      if (opts.report && global.KejianReport && typeof global.KejianReport.needsHomeworkReminder === 'function'
+        && global.KejianReport.needsHomeworkReminder(pageId)) return 'homework';
+      return '';
+    }
+    function closeLeaveReminder() {
+      if (!leaveOverlay) return;
+      var parent = leaveOverlay.parentNode;
+      if (parent && parent.removeChild) parent.removeChild(leaveOverlay);
+      else if (leaveOverlay.remove) leaveOverlay.remove();
+      leaveOverlay = null;
+    }
+    function focusActionButton(isStory) {
+      var el = isStory
+        ? (readButton || document.getElementById('snRead'))
+        : (document.getElementById('snWork') || document.getElementById('submit-work') || document.getElementById('krGo'));
+      if (!el) return;
+      try { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (err) {
+        try { el.scrollIntoView(); } catch (err2) {}
+      }
+      el.classList.add('sn-leave-pulse');
+      if (el.focus) { try { el.focus(); } catch (err3) {} }
+      window.setTimeout(function () { el.classList.remove('sn-leave-pulse'); }, 2400);
+    }
+    function showLeaveReminder(kind, onLeave) {
+      closeLeaveReminder();
+      closeSheet();
+      var isStory = kind === 'story';
+      var overlay = document.createElement('div');
+      overlay.id = 'snLeave';
+      overlay.className = 'sn-leave';
+      overlay.setAttribute('role', 'dialog');
+      overlay.setAttribute('aria-modal', 'true');
+      overlay.setAttribute('aria-labelledby', 'snLeaveMsg');
+      var card = document.createElement('div');
+      card.className = 'sn-leave-card';
+      var msg = document.createElement('p');
+      msg.id = 'snLeaveMsg';
+      msg.textContent = isStory
+        ? '你已经读到结尾了，先点下面的「读完了」，再离开吧。'
+        : '题目都做完了，先点「交作业」，再离开吧。';
+      var actions = document.createElement('div');
+      actions.className = 'sn-leave-actions';
+      var goBtn = document.createElement('button');
+      goBtn.type = 'button';
+      goBtn.id = 'snLeaveGo';
+      goBtn.className = 'sn-leave-go';
+      goBtn.textContent = isStory ? '去点读完了' : '去点交作业';
+      var skipBtn = document.createElement('button');
+      skipBtn.type = 'button';
+      skipBtn.id = 'snLeaveSkip';
+      skipBtn.className = 'sn-leave-skip';
+      skipBtn.textContent = '还是离开';
+      goBtn.onclick = function () {
+        closeLeaveReminder();
+        focusActionButton(isStory);
+      };
+      skipBtn.onclick = function () {
+        closeLeaveReminder();
+        onLeave();
+      };
+      actions.appendChild(goBtn);
+      actions.appendChild(skipBtn);
+      card.appendChild(msg);
+      card.appendChild(actions);
+      overlay.appendChild(card);
+      document.body.appendChild(overlay);
+      leaveOverlay = overlay;
+      if (goBtn.focus) { try { goBtn.focus(); } catch (err) {} }
+    }
+    function isModifiedClick(e) {
+      return !!(e && (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || (e.button != null && e.button !== 0)));
+    }
+    function requestLeave(e, proceed) {
+      if (isModifiedClick(e)) return;
+      if (e && e.preventDefault) e.preventDefault();
+      var kind = leaveReminderKind();
+      if (!kind) { proceed(); return; }
+      showLeaveReminder(kind, proceed);
+    }
     document.getElementById('snHome').onclick = function () {
       closeSheet();
       if (opts.home) opts.home();
@@ -189,10 +286,15 @@
       if (opened && !opened.hidden) closeSheet();
       else openChapters();
     };
-    document.getElementById('snReload').onclick = function () {
-      var u = new URL(location.href);
-      u.searchParams.set('r', String(Date.now()));
-      location.replace(u.toString());
+    document.getElementById('snDir').onclick = function (e) {
+      requestLeave(e, function () { location.href = opts.dir || '../index.html'; });
+    };
+    document.getElementById('snReload').onclick = function (e) {
+      requestLeave(e, function () {
+        var u = new URL(location.href);
+        u.searchParams.set('r', String(Date.now()));
+        location.replace(u.toString());
+      });
     };
     if (opts.report) {
       document.getElementById('snWork').onclick = function () {

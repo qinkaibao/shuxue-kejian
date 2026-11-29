@@ -53,19 +53,54 @@ function environment(initial = {}) {
 }
 async function drain() { for(let i=0;i<12;i++)await Promise.resolve(); }
 async function pull(env, records) { env.records=records; return env.api.syncFromCloud(); }
+function trackNode(e,el) {
+  if (el && el.id) e.elements.set(el.id,el);
+  return el;
+}
 function browserDOM(e) {
   function makeElement() {
     const el=element();let html='';
     Object.defineProperty(el,'innerHTML',{get:()=>html,set(value){html=value;for(const m of value.matchAll(/\bid="([^"]+)"/g))e.elements.set(m[1],makeElement());}});
+    let id='';
+    Object.defineProperty(el,'id',{get:()=>id,set(v){id=String(v||'');if(id)e.elements.set(id,el);}});
+    el.getAttribute=name=>name==='id'?el.id||null:(el[name]!=null?String(el[name]):null);
+    el.setAttribute=(name,value)=>{el[name]=value;if(name==='id')el.id=value;};
+    el.scrollIntoView=()=>{e.scrolledTo=el;};
+    el.focus=()=>{e.focused=el;};
+    el.remove=function(){if(this.parentNode&&this.parentNode.removeChild)this.parentNode.removeChild(this);};
+    const prevAppend=el.appendChild.bind(el);
+    el.appendChild=function(child){prevAppend(child);if(child)child.parentNode=this;return trackNode(e,child);};
+    el.insertBefore=function(child){this.children.unshift?this.children.unshift(child):this.children.push(child);if(child)child.parentNode=this;return trackNode(e,child);};
+    el.removeChild=function(child){const i=this.children.indexOf(child);if(i>=0)this.children.splice(i,1);if(child)child.parentNode=null;if(child&&child.id)e.elements.delete(child.id);return child;};
+    el.querySelector=sel=>{const id=(String(sel).match(/^#(.+)$/)||[])[1];return id?e.elements.get(id)||null:null;};
     return el;
   }
   e.document.createElement=makeElement;
   e.document.querySelector=()=>null;e.document.querySelectorAll=()=>[];
   e.document.currentScript={src:'https://example.test/common/nav.js'};
   e.document.documentElement={style:{setProperty(){}},scrollHeight:2000,clientHeight:1000,scrollTop:0};
+  const bodyAppend=e.document.body.appendChild.bind(e.document.body);
+  e.document.body.appendChild=function(child){bodyAppend(child);if(child)child.parentNode=this;return trackNode(e,child);};
+  e.document.body.insertBefore=function(child){this.children.unshift(child);if(child)child.parentNode=this;return trackNode(e,child);};
+  e.document.body.removeChild=function(child){const i=this.children.indexOf(child);if(i>=0)this.children.splice(i,1);if(child)child.parentNode=null;if(child&&child.id)e.elements.delete(child.id);return child;};
   e.document.body.scrollHeight=2000;e.document.body.scrollTop=0;
-  e.context.URL=global.URL;e.context.location={pathname:'/story/',href:'https://example.test/story/'};e.context.scrollTo=()=>{};
+  const loc={pathname:'/story/',_href:'https://example.test/story/',
+    get href(){return this._href;},
+    set href(v){this._href=String(v);e.navigated={type:'assign',url:this._href};},
+    replace(url){this._href=String(url);e.navigated={type:'replace',url:this._href};}
+  };
+  e.context.URL=global.URL;e.context.location=loc;e.context.scrollTo=()=>{e.scrolledHome=true;};
   return makeElement;
+}
+function loadNav(e) {
+  vm.runInContext(fs.readFileSync(path.join(root,'common/nav.js'),'utf8'),e.context);
+  return e.context.SiteNav;
+}
+function click(el, extra={}) {
+  assert.ok(el && typeof el.onclick==='function','missing onclick');
+  const ev={button:0,preventDefault(){ev.defaultPrevented=true;},defaultPrevented:false,...extra};
+  el.onclick(ev);
+  return ev;
 }
 const tests=[];
 function test(name,fn) { tests.push({name,fn}); }
@@ -222,6 +257,86 @@ test('practice restore updates live maps, marks recovered questions and unlocks 
   e.api.restorePractice({pageId:'test',questions:[{id:'q1'},{id:'q2'},{id:'q3'}],solved,misses,mark:q=>marked.push(q.id),paint:()=>paints++});
   assert.equal(solved.q1,undefined);assert.equal(misses.q1,2);assert.equal(input.disabled,false);assert.equal(input.value,'');assert.equal(explain.open,true);
   assert.deepEqual(marked,['q2','q3']);assert.equal(paints,1);assert.match(e.elements.get('fb-q3').textContent,/接入前完成/);
+});
+
+test('homework reminder waits for every question and ignores progress-only home cards', async () => {
+  const e=environment();assert.equal(typeof e.api.needsHomeworkReminder,'function');
+  assert.equal(e.api.needsHomeworkReminder(),false);
+  await e.mount();assert.equal(e.api.needsHomeworkReminder(),false);
+  e.api.pass('q1');assert.equal(e.api.needsHomeworkReminder(),true);
+  assert.equal(e.api.needsHomeworkReminder('other'),false);
+  const later=environment();await later.mount();later.api.miss('q1','3');later.api.pass('q1','2');
+  assert.equal(later.api.needsHomeworkReminder(),true);
+  const old=environment();await old.mount('test',{legacySolved:['q1']});
+  assert.equal(old.api.needsHomeworkReminder(),true);
+  const unfinished=environment();await unfinished.mount('test',{questions:[{id:'q1',brief:'1+1',tag:'加法'},{id:'q2',brief:'2+2',tag:'加法'}]});
+  unfinished.api.pass('q1');assert.equal(unfinished.api.needsHomeworkReminder(),false);
+});
+test('formal homework submit stops the reminder; progress pull and missing kind still follow the rules', async () => {
+  const e=environment();browserDOM(e);await e.mount();e.api.pass('q1');
+  assert.equal(e.api.needsHomeworkReminder(),true);
+  e.api.submit();await drain();
+  assert.equal(e.read(HOME).test.kind,'homework');
+  assert.ok(e.read(HOME).test.submissionId);
+  assert.equal(e.api.needsHomeworkReminder(),false);
+  assert.equal(e.uploads.some(p=>p.kind==='homework'),true);
+  const progress=environment();await progress.mount();progress.api.pass('q1');
+  await pull(progress,{test:record({q1:1},baseline+10000,{kind:'progress'})});
+  assert.equal(progress.read(HOME).test.kind,'progress');
+  assert.equal(progress.api.needsHomeworkReminder(),true);
+  const legacy=environment({[HOME]:{test:{pageId:'test',pageName:'测试',when:iso(baseline),submissionId:'oldtoken',summary:{once:1,later:0,none:0,old:0,correct:1,total:1}}}});
+  await legacy.mount();legacy.api.pass('q1');
+  assert.equal(legacy.api.needsHomeworkReminder(),false);
+});
+test('story leave reminder only appears after reaching the end and before tapping 读完了', async () => {
+  const e=environment();browserDOM(e);loadNav(e);
+  e.context.SiteNav.mount({title:'故事',reading:true,pageId:'story',dir:'../index.html'});await drain();
+  click(e.elements.get('snDir'));
+  assert.equal(e.navigated.type,'assign');assert.match(e.navigated.url,/index\.html/);
+  assert.equal(e.elements.has('snLeave'),false);
+  const end=environment();browserDOM(end);loadNav(end);
+  end.context.SiteNav.mount({title:'故事',reading:true,pageId:'story',dir:'../index.html'});await drain();
+  end.document.documentElement.scrollTop=950;end.emit('scroll');
+  assert.equal(end.elements.get('snRead').disabled,false);
+  click(end.elements.get('snHome'));assert.equal(end.elements.has('snLeave'),false);assert.equal(end.navigated,undefined);
+  click(end.elements.get('snMap'));assert.equal(end.elements.has('snLeave'),false);assert.equal(end.navigated,undefined);
+  const dirClick=click(end.elements.get('snDir'));
+  assert.equal(dirClick.defaultPrevented,true);assert.equal(end.navigated,undefined);
+  assert.equal(end.elements.get('snLeaveMsg').textContent,'你已经读到结尾了，先点下面的「读完了」，再离开吧。');
+  assert.equal(end.elements.get('snLeaveGo').textContent,'去点读完了');
+  click(end.elements.get('snLeaveGo'));
+  assert.equal(end.elements.has('snLeave'),false);assert.equal(end.navigated,undefined);
+  assert.equal(end.elements.get('snRead').classList.contains('sn-leave-pulse'),true);
+  click(end.elements.get('snDir'));
+  click(end.elements.get('snLeaveSkip'));
+  assert.equal(end.navigated.type,'assign');assert.equal(end.elements.has('snLeave'),false);
+  const read=environment();browserDOM(read);loadNav(read);
+  read.context.SiteNav.mount({title:'故事',reading:true,pageId:'story',dir:'../index.html'});await drain();
+  read.document.documentElement.scrollTop=950;read.emit('scroll');
+  read.elements.get('snRead').onclick();await drain();
+  click(read.elements.get('snReload'));
+  assert.equal(read.navigated.type,'replace');assert.equal(read.elements.has('snLeave'),false);
+});
+test('practice leave reminder waits for every correct answer and a formal submit, not a progress card', async () => {
+  const e=environment();browserDOM(e);await e.mount();loadNav(e);
+  e.context.SiteNav.mount({title:'练习',report:true,pageId:'test',dir:'../index.html'});
+  click(e.elements.get('snDir'));assert.equal(e.navigated.type,'assign');assert.equal(e.elements.has('snLeave'),false);
+  const done=environment();browserDOM(done);await done.mount();done.api.pass('q1');loadNav(done);
+  done.context.SiteNav.mount({title:'练习',report:true,pageId:'test',dir:'../index.html'});
+  click(done.elements.get('snReload'));
+  assert.equal(done.navigated,undefined);
+  assert.equal(done.elements.get('snLeaveMsg').textContent,'题目都做完了，先点「交作业」，再离开吧。');
+  assert.equal(done.elements.get('snLeaveGo').textContent,'去点交作业');
+  click(done.elements.get('snLeaveGo'));
+  assert.equal(done.elements.get('snWork').classList.contains('sn-leave-pulse'),true);
+  assert.equal(done.navigated,undefined);
+  const progress=environment();browserDOM(progress);await progress.mount();progress.api.pass('q1');
+  await pull(progress,{test:record({q1:1},baseline+10000,{kind:'progress'})});
+  loadNav(progress);progress.context.SiteNav.mount({title:'练习',report:true,pageId:'test',dir:'../index.html'});
+  click(progress.elements.get('snDir'));assert.equal(progress.elements.has('snLeave'),true);
+  const submitted=environment();browserDOM(submitted);await submitted.mount();submitted.api.pass('q1');submitted.api.submit();await drain();
+  loadNav(submitted);submitted.context.SiteNav.mount({title:'练习',report:true,pageId:'test',dir:'../index.html'});
+  click(submitted.elements.get('snDir'));assert.equal(submitted.navigated.type,'assign');assert.equal(submitted.elements.has('snLeave'),false);
 });
 
 test('all public JS/inline scripts parse; reader pages subscribe; private names absent; URL unchanged', () => {

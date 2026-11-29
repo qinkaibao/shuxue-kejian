@@ -747,6 +747,7 @@
       var records = JSON.parse(localStorage.getItem(HOME_KEY) || '{}');
       if (!records || typeof records !== 'object' || Array.isArray(records)) records = {};
       records[model.pageId] = { pageId: model.pageId, pageName: model.name, when: model.when,
+        kind: 'homework',
         summary: { once: model.once, later: model.later, none: model.none, old: model.old, correct: model.correct, total: model.total },
         uploaded: false, submissionId: token };
       localStorage.setItem(HOME_KEY, JSON.stringify(records));
@@ -888,11 +889,34 @@
   });
   global.addEventListener('pagehide', uploadProgressNow);
 
+  function hasFormalHomework(pageId) {
+    pageId = sid(pageId || current);
+    if (!pageId) return false;
+    var home = readJSON(HOME_KEY) || {};
+    if (!isObject(home)) return false;
+    var record = home[pageId];
+    if (!isObject(record)) return false;
+    if (record.kind === 'progress' || record.kind === 'story-read') return false;
+    if (record.kind === 'homework') return true;
+    // 旧版本机交作业可能没有 kind，但会写下 submissionId。
+    return !!record.submissionId;
+  }
+
+  function needsHomeworkReminder(pageId) {
+    if (!opts) return false;
+    pageId = pageId ? sid(pageId) : current;
+    if (!pageId || !current || pageId !== current) return false;
+    var model = summarize();
+    if (!model.total || model.correct !== model.total) return false;
+    return !hasFormalHomework(pageId);
+  }
+
   global.KejianReport = {
     mount: mount,
     open: openReview,
     submit: submitHomework,
     submitStoryRead: submitStoryRead,
+    needsHomeworkReminder: needsHomeworkReminder,
     syncFromCloud: syncFromCloud,
     uploadProgressNow: uploadProgressNow,
     updatePageExtras: updatePageExtras,
