@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- pages-bust 2026-12-02 lantern-slip -->
+<!-- pages-bust 2026-12-02 clear-false-read -->
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
@@ -1197,6 +1197,8 @@ function submissionHTML(item) {
     });
     return '<div class="home-submit"><strong>已读</strong><span>' + esc(time) + '</span></div>';
   }
+  // Stories only show the read receipt. Empty progress / test noise must not look like homework.
+  if (item.type === 'story' || record.kind === 'progress') return '';
   function count(value) { return typeof value === 'number' && isFinite(value) && value >= 0 ? Math.floor(value) : 0; }
   var text = '一次对 ' + count(sum.once) + ' · 多次后对 ' + count(sum.later) + ' · 未对 ' + count(sum.none);
   if (count(sum.old)) text += ' · 接入前已对 ' + count(sum.old);
