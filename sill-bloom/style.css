@@ -1,0 +1,68 @@
+*{box-sizing:border-box}
+html{background:#fff6ea}
+body{margin:0;background:#fff6ea;color:#16342c;font:18px/1.85 "Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif}
+main{max-width:42rem;margin:auto;padding:24px 16px 80px}
+h1,h2,h3{line-height:1.45;font-weight:700}
+h1{font-size:clamp(28px,6vw,40px);margin:0 0 .35em}
+h2{font-size:1.35rem;margin:1.4em 0 .4em}
+h3{font-size:1.15rem;margin:1.1em 0 .3em}
+p{margin:.75em 0}
+.lead,.note{color:#3d5348}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:.4em 0 1.1em}
+nav a{display:inline-flex;align-items:center;padding:8px 12px;min-height:44px;background:#fff;border:1px solid #174f40;border-radius:8px;text-decoration:none;color:#174f40}
+figure{margin:1em 0}
+figure svg, aside.try svg, .op-fig svg, .card-slot svg{width:100%;max-width:390px;height:auto;display:block;margin:auto}
+figcaption{color:#3d5348;font-size:16px;line-height:1.6;margin-top:.45em}
+hr{border:none;border-top:1px solid #d9cbb4;margin:1.4em 0}
+section.q{border-top:2px solid #d9cbb4;margin-top:1.4em;padding-top:.5em}
+fieldset{border:1px solid #c9b89a;border-radius:10px;margin:12px 0;padding:8px 12px 12px}
+legend{font-weight:700;padding:0 6px}
+label{display:flex;align-items:center;gap:10px;width:100%;padding:6px 2px;cursor:pointer;min-height:44px}
+input[type=radio],input[type=checkbox]{width:1.2em;height:1.2em;flex:0 0 auto}
+button{font:inherit;min-height:44px;padding:8px 14px;margin:6px 8px 6px 0;border-radius:8px;border:1px solid #174f40;cursor:pointer;background:#fffdf8;color:#174f40}
+button.check{background:#174f40;color:#fff}
+button[aria-pressed="true"]{background:#174f40;color:#fff}
+.toggles{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.toggles button{text-align:left;width:100%}
+.rowbtns{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.feedback{color:#8a3b12;min-height:1.5em;margin:.4em 0}
+.ok{color:#174f40;font-weight:700}
+details{background:#f3ecdf;border-radius:8px;padding:8px 12px;margin-top:8px}
+details.ans[hidden]{display:none!important}
+footer{margin-top:28px;color:#4c6157;font-size:15px}
+.answer-box{background:#eef6f1;border:1px solid #b7cfc3;border-radius:10px;padding:10px 14px;margin:8px 0}
+aside.try{background:#fffdf8;border:1px solid #e4d3b8;border-radius:12px;padding:12px 14px 16px;margin:1.2em 0}
+aside.try h3{margin:.15em 0 .35em}
+aside.try svg, .op-fig svg{touch-action:none;-webkit-user-select:none;user-select:none}
+.widget-status,.live{min-height:1.7em;margin:.45em 0 .2em;color:#16342c;font-weight:600}
+.tray{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;min-height:52px}
+.chip{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border:1px solid #174f40;border-radius:8px;background:#fff;color:#174f40;cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none;font:inherit}
+.chip.dragging{opacity:.92;cursor:grabbing;box-shadow:0 4px 10px rgba(28,43,40,.18)}
+.slot{border:2px dashed #b7cfc3;border-radius:10px;min-height:52px;padding:8px;margin-top:6px;background:#f7faf8}
+.slot:has([data-chip]){border-style:solid;background:#eef6f1}
+.slot:has([data-chip]) .slot-ph{display:none}
+.slot-name{text-align:center;font-weight:700;margin-top:4px}
+.slot.over{border-color:#174f40;background:#e7f3ec}
+.card-slot{background:#fffdf8;border:1px solid #e4d3b8;border-radius:12px;padding:10px 10px 12px;margin:10px 0}
+.q2-slots{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:8px}
+.q2-slots .slot{min-height:64px;text-align:center}
+[data-pick],[data-vertex],[data-hit],[data-ray]{cursor:pointer}
+[data-pick] .badge{visibility:hidden}
+[data-pick].picked .badge{visibility:visible}
+[data-hit].on circle.mark,[data-hit].on rect{fill:#174f40;fill-opacity:.25}
+@media print{
+  body{background:#fff}
+  main{max-width:none}
+  button,nav,.feedback,#finish{display:none}
+  figure,section.q,aside.try{break-inside:avoid}
+  figure svg, aside.try svg{max-width:160mm}
+}
+
+main{padding-bottom:120px}
+.site-nav .sn-row{flex-wrap:wrap;overflow-x:visible;row-gap:6px}
+@media (max-width:520px){
+  .site-nav .sn-prog{margin-left:0}
+}
+footer .action{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:8px;text-decoration:none}
+footer .action.primary,a.action.primary{background:#174f40;color:#fff;border:1px solid #174f40}
+p.eyebrow,.eyebrow{color:#3d5348;margin:.2em 0}
