@@ -600,11 +600,23 @@
     var homeTime = Math.max(recordTime(home[pageId]), local && local.pending ? recordTime(local) : 0);
     if (!home[pageId] || cloudTime > homeTime || (cloudTime === homeTime && home[pageId].uploaded === false)) {
       if (cloudTime >= homeTime) {
-        home[pageId] = { pageId: pageId, pageName: record.pageName || pageId,
-          when: record.when || record.receivedAt, receivedAt: record.receivedAt,
-          kind: record.kind || 'homework', summary: record.summary || {}, uploaded: true, source: record.source || 'cloud' };
-        localStorage.setItem(HOME_KEY, JSON.stringify(home));
-        changed = true;
+        var emptyProgress = record.kind === 'progress'
+          && !(Number((record.summary || {}).correct) > 0)
+          && !(Number((record.summary || {}).total) > 0)
+          && !(Number((record.summary || {}).once) > 0);
+        if (emptyProgress) {
+          if (home[pageId]) {
+            delete home[pageId];
+            localStorage.setItem(HOME_KEY, JSON.stringify(home));
+            changed = true;
+          }
+        } else {
+          home[pageId] = { pageId: pageId, pageName: record.pageName || pageId,
+            when: record.when || record.receivedAt, receivedAt: record.receivedAt,
+            kind: record.kind || 'homework', summary: record.summary || {}, uploaded: true, source: record.source || 'cloud' };
+          localStorage.setItem(HOME_KEY, JSON.stringify(home));
+          changed = true;
+        }
       }
     }
     if (isReading) {
@@ -614,6 +626,23 @@
           when: record.when || record.receivedAt, receivedAt: record.receivedAt, kind: 'story-read',
           summary: Object.assign({}, record.summary, { read: true }), uploaded: true, source: record.source || 'cloud' }));
         changed = true;
+      }
+    } else if (cloudTime) {
+      // Newer non-read cloud state (e.g. progress) must not leave a stale「已读」receipt.
+      var staleRead = readJSON(READ_PREFIX + pageId);
+      if (staleRead && cloudTime > recordTime(staleRead)) {
+        try { localStorage.removeItem(READ_PREFIX + pageId); } catch (e) {}
+        changed = true;
+      }
+      if (record.kind === 'progress' && home[pageId] && home[pageId].kind === 'progress'
+          && !(Number(home[pageId].summary && home[pageId].summary.correct) > 0)
+          && !(Number(home[pageId].summary && home[pageId].summary.total) > 0)) {
+        // Empty progress is not a real homework card; drop it from the home strip.
+        try {
+          delete home[pageId];
+          localStorage.setItem(HOME_KEY, JSON.stringify(home));
+          changed = true;
+        } catch (e2) {}
       }
     }
     if (changed) notifySynced(pageId);
