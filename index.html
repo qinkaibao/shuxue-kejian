@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- pages-bust 2026-12-02 clear-false-read -->
+<!-- pages-bust 2026-12-03 share-and-home-paint -->
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
@@ -9,6 +9,25 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <title>数学课件总目录</title>
+<meta name="description" content="三年级数学小书房。先读一个小故事，再去做练习。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="糖果学业">
+<meta property="og:title" content="数学课件总目录">
+<meta property="og:description" content="三年级数学小书房。先读一个小故事，再去做练习。">
+<meta property="og:url" content="https://qinkaibao.github.io/shuxue-kejian/">
+<meta property="og:image" content="https://qinkaibao.github.io/shuxue-kejian/assets/tangguo/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="数学课件总目录">
+<meta name="twitter:description" content="三年级数学小书房。先读一个小故事，再去做练习。">
+<meta name="twitter:image" content="https://qinkaibao.github.io/shuxue-kejian/assets/tangguo/share.jpg">
+<meta itemprop="name" content="数学课件总目录">
+<meta itemprop="description" content="三年级数学小书房。先读一个小故事，再去做练习。">
+<meta itemprop="image" content="https://qinkaibao.github.io/shuxue-kejian/assets/tangguo/share.jpg">
+<link rel="image_src" href="https://qinkaibao.github.io/shuxue-kejian/assets/tangguo/share.jpg">
 <style>
   :root {
     --paper: #fff8e7;
@@ -1322,9 +1341,14 @@ function syncHomeBar() {
   document.documentElement.style.setProperty('--home-bar-h', bar.offsetHeight + 'px');
 }
 
+function paintHome() {
+  paintCards(); paintSummary(); paintSumLine();
+}
+
 function refreshHome() {
+  paintHome();
   return KejianReport.syncFromCloud().then(function () {
-    paintCards(); paintSummary(); paintSumLine();
+    paintHome();
   });
 }
 refreshHome();
