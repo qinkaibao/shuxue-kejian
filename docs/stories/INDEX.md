@@ -5,12 +5,22 @@
 机器可读：[stories.json](stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）  
 已占用的 id：[reserved-slugs.json](reserved-slugs.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/reserved-slugs.json)）
 
-当前目录共 70 条：故事 34 篇，练习 36 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
+当前目录共 90 条：故事 44 篇，练习 46 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
 
 ## 故事
 
 | id | 日期 | 标题 | 主题（防重复时先看这列） | 页面 |
 |---|---|---|---|---|
+| `lantern-slip` | 2026-12-02 | 纸灯坊的合箱单 | 括号里先加或先减再乘一位数；写积前先估算；两位数拆成整十加几再乘再合。 | [lantern-slip/](https://qinkaibao.github.io/shuxue-kejian/lantern-slip/) |
+| `sill-bloom` | 2026-12-02 | 窗台上的纸花 | 角的认识：两条直边从一个点分开才是角，比较锐角、直角与钝角及三角尺特征，多条射线数全部角，区分圆角与线段。 | [sill-bloom/](https://qinkaibao.github.io/shuxue-kejian/sill-bloom/) |
+| `before-open` | 2026-11-30 | 开门以前 | 多单元综合复习：观察物体与展开图相对面、同级与两级混合运算及括号、长度单位换算与非零起点量长度、多位数乘一位数拆乘进位与补零。 | [before-open/](https://qinkaibao.github.io/shuxue-kejian/before-open/) |
+| `mole-on-stage` | 2026-11-28 | 让小鼹鼠停一停 | 圆规保持开口搬移等长线段、从射线端点起截取、同一直线上三点数射线与线段、盖住公共中间段求差（换情境迁移）。 | [mole-on-stage/](https://qinkaibao.github.io/shuxue-kejian/mole-on-stage/) |
+| `woodpecker-pause` | 2026-11-27 | 把啄木鸟的停顿留下来 | 圆规搬移等长线段、从射线端点量起、同一直线上三点数射线与线段、盖住公共中间段比长短。 | [woodpecker-pause/](https://qinkaibao.github.io/shuxue-kejian/woodpecker-pause/) |
+| `qianwan` | 2026-11-25 | 浅湾埠的对桩灯 | 固定位段数字编码补零占位；区分线段、射线与过两点的直线；信息不全先核实。 | [qianwan/](https://qinkaibao.github.io/shuxue-kejian/qianwan/) |
+| `tide-tags` | 2026-11-24 | 潮痕馆的两张纸签 | 数字编码：固定位段与补零避免歧义、按规则读写编码、识别日期等条件缺口。 | [tide-tags/](https://qinkaibao.github.io/shuxue-kejian/tide-tags/) |
+| `heron-book` | 2026-11-23 | 白鹭不见的那一页 | 分清“已经过多少”与“现在从第几页/第几号开始”；接读起始页、点数与段数跨情境辨析。 | [heron-book/](https://qinkaibao.github.io/shuxue-kejian/heron-book/) |
+| `rain-buttons` | 2026-11-23 | 纽扣巷的雨声帘 | 多位数乘一位数中间有 0 与进位：满十换组并入左邻，按千百十个完整写回空数位。 | [rain-buttons/](https://qinkaibao.github.io/shuxue-kejian/rain-buttons/) |
+| `paper-ribbon` | 2026-11-22 | 晒纸巷的四块字牌 | 四张数字牌排三位数乘一位数：按一位乘数分类找出各组最大积，再跨组比较找最大积。 | [paper-ribbon/](https://qinkaibao.github.io/shuxue-kejian/paper-ribbon/) |
 | `sparrow-dish` | 2026-11-20 | 给麻雀留一汪水 | 由够用的一份再退回相邻一份，找使积达到某位数的最小乘数；边界与“恰好够”。 | [sparrow-dish/](https://qinkaibao.github.io/shuxue-kejian/sparrow-dish/) |
 | `blue-beads` | 2026-11-19 | 雨檐下的五颗蓝珠 | 完整的几份加上剩下的，才是原来的总数；有余数除法的还原。 | [blue-beads/](https://qinkaibao.github.io/shuxue-kejian/blue-beads/) |
 | `moon-window` | 2026-11-19 | 小窗里的纸月亮 | 展开图上相对的面不相连；剪开、连边、折回对面。 | [moon-window/](https://qinkaibao.github.io/shuxue-kejian/moon-window/) |
@@ -50,6 +60,16 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
+| `lantern-slip-lianxi` | 2026-12-02 | 纸灯坊的合箱单配套练习 | 5 / lantern-slip-lianxi | [lantern-slip-lianxi/](https://qinkaibao.github.io/shuxue-kejian/lantern-slip-lianxi/) |
+| `sill-bloom-lianxi` | 2026-12-02 | 窗台上的纸花配套练习 | 5 / sill-bloom-lianxi | [sill-bloom-lianxi/](https://qinkaibao.github.io/shuxue-kejian/sill-bloom-lianxi/) |
+| `before-open-lianxi` | 2026-11-30 | 开门以前配套练习 | 5 / before-open-lianxi | [before-open-lianxi/](https://qinkaibao.github.io/shuxue-kejian/before-open-lianxi/) |
+| `mole-on-stage-lianxi` | 2026-11-28 | 让小鼹鼠停一停配套练习 | 5 / mole-on-stage-lianxi | [mole-on-stage-lianxi/](https://qinkaibao.github.io/shuxue-kejian/mole-on-stage-lianxi/) |
+| `woodpecker-pause-lianxi` | 2026-11-27 | 把啄木鸟的停顿留下来配套练习 | 5 / woodpecker-pause-lianxi | [woodpecker-pause-lianxi/](https://qinkaibao.github.io/shuxue-kejian/woodpecker-pause-lianxi/) |
+| `qianwan-lianxi` | 2026-11-25 | 浅湾埠的对桩灯配套练习 | 8 / qianwan-lianxi | [qianwan-lianxi/](https://qinkaibao.github.io/shuxue-kejian/qianwan-lianxi/) |
+| `tide-tags-lianxi` | 2026-11-24 | 潮痕馆的两张纸签配套练习 | 8 / tide-tags-lianxi | [tide-tags-lianxi/](https://qinkaibao.github.io/shuxue-kejian/tide-tags-lianxi/) |
+| `heron-book-lianxi` | 2026-11-23 | 白鹭不见的那一页配套练习 | 8 / heron-book-lianxi | [heron-book-lianxi/](https://qinkaibao.github.io/shuxue-kejian/heron-book-lianxi/) |
+| `rain-buttons-lianxi` | 2026-11-23 | 纽扣巷的雨声帘配套练习 | 8 / rain-buttons-lianxi | [rain-buttons-lianxi/](https://qinkaibao.github.io/shuxue-kejian/rain-buttons-lianxi/) |
+| `paper-ribbon-lianxi` | 2026-11-22 | 晒纸巷的四块字牌配套练习 | 8 / paper-ribbon-lianxi | [paper-ribbon-lianxi/](https://qinkaibao.github.io/shuxue-kejian/paper-ribbon-lianxi/) |
 | `sparrow-dish-lianxi` | 2026-11-20 | 给麻雀留一汪水配套练习 | 8 / sparrow-dish-lianxi | [sparrow-dish-lianxi/](https://qinkaibao.github.io/shuxue-kejian/sparrow-dish-lianxi/) |
 | `blue-beads-lianxi` | 2026-11-19 | 雨檐下的五颗蓝珠配套练习 | 8 / blue-beads-lianxi | [blue-beads-lianxi/](https://qinkaibao.github.io/shuxue-kejian/blue-beads-lianxi/) |
 | `moon-window-lianxi` | 2026-11-19 | 小窗里的纸月亮配套练习 | 8 / moon-window-lianxi | [moon-window-lianxi/](https://qinkaibao.github.io/shuxue-kejian/moon-window-lianxi/) |
