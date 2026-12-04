@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>界线门的空框配套练习</title>
+<link rel="stylesheet" href="../common/play.css">
+<link rel="stylesheet" href="../gate-range/style.css">
+</head>
+<body>
+<main>
+<header>
+<p class="eyebrow">界线门的空框 · 配套练习</p>
+<h1>界线门的五道题</h1>
+<p>空白先不算错。第一次不对只给一句提示，第二次才展开讲解。重置只清本题。</p>
+<p id="prog"></p>
+<p><a href="../gate-range/">回故事</a></p>
+</header>
+
+<article id="box-q1">
+<h2>1 · 哪一件可以估</h2>
+<p>下面三件事，哪一件用估算就能把结论锁住？先在图上把估算和精算换着看。</p>
+<aside class="try" id="gate-q1">
+<p class="note">点单子换一件事，再点估算或精算。</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 300" width="390" role="img" aria-label="三件事对照能不能估"></svg>
+<div data-controls></div>
+<p class="widget-status" data-status aria-live="polite"></p>
+</aside>
+<fieldset class="choices" data-q="q1" data-group="0"><legend>可以估的是</legend>
+<label><input type="radio" name="q1g0" value="0">三支笔每支 16 元，带 50 元，找回几元</label>
+<label><input type="radio" name="q1g0" value="1">每分钟 18 张，5 分钟要交多少张</label>
+<label><input type="radio" name="q1g0" value="2">每分钟最多 80 个字，7 分钟能不能录完 630 个字</label>
+</fieldset>
+<p class="fb" id="fb-q1" aria-live="polite"></p>
+<div class="buttons">
+<button type="button" class="primary check" data-check="q1">核对本题</button>
+<button type="button" class="reset" data-reset="q1">重置本题</button>
+</div>
+<details class="ans" id="ans-q1" hidden><summary>看解答</summary></details>
+</article>
+
+<article id="box-q2">
+<h2>2 · 10□×8 是几位数</h2>
+<p>个位是空框，可以是 0 到 9。把空框拨到两头，看积过不过 1000。积是几位数？</p>
+<aside class="try" id="gate-q2">
+<p class="note">拖圆点或滑条，或点减 1、加 1，也可以用方向键。估算看整段。</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 300" width="390" role="img" aria-label="10□乘 8 对照 1000"></svg>
+<div data-controls></div>
+<p class="widget-status" data-status aria-live="polite"></p>
+</aside>
+<fieldset class="choices" data-q="q2" data-group="0"><legend>积是</legend>
+<label><input type="radio" name="q2g0" value="0">三位数</label>
+<label><input type="radio" name="q2g0" value="1">四位数</label>
+<label><input type="radio" name="q2g0" value="2">有时三位，有时四位</label>
+</fieldset>
+<p class="fb" id="fb-q2" aria-live="polite"></p>
+<div class="buttons">
+<button type="button" class="primary check" data-check="q2">核对本题</button>
+<button type="button" class="reset" data-reset="q2">重置本题</button>
+</div>
+<details class="ans" id="ans-q2" hidden><summary>看解答</summary></details>
+</article>
+
+<article id="box-q3">
+<h2>3 · 都过 1000，看哪一头</h2>
+<p>3□□×4，十位和个位都是空框。门线是 1000 时，要证明积都过线，该看哪一头？可以再打开「门线 1500」看整段跨线时怎样。</p>
+<aside class="try" id="gate-q3">
+<p class="note">两个空框要先选十位或个位。拖、点加减，或用方向键。要证明都过线，看最小的一头。</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 300" width="390" role="img" aria-label="3□□乘 4 对照门线"></svg>
+<div data-controls></div>
+<p class="widget-status" data-status aria-live="polite"></p>
+</aside>
+<fieldset class="choices" data-q="q3" data-group="0"><legend>该看</legend>
+<label><input type="radio" name="q3g0" value="0">最小的一头：300×4＝1200</label>
+<label><input type="radio" name="q3g0" value="1">最大的一头：399×4＝1596</label>
+<label><input type="radio" name="q3g0" value="2">看小成 200×4＝800</label>
+</fieldset>
+<p class="fb" id="fb-q3" aria-live="polite"></p>
+<div class="buttons">
+<button type="button" class="primary check" data-check="q3">核对本题</button>
+<button type="button" class="reset" data-reset="q3">重置本题</button>
+</div>
+<details class="ans" id="ans-q3" hidden><summary>看解答</summary></details>
+</article>
+
+<article id="box-q4">
+<h2>4 · 积可能是几位</h2>
+<p>三位数乘一位数。拨到 1，再拨到 9，看最小和最大的积。积可能是几位数？</p>
+<aside class="try" id="gate-q4">
+<p class="note">把一位数从 1 拨到 9。拖圆点、滑条、加减或方向键都可以。</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 320" width="390" role="img" aria-label="三位数乘一位数的两头"></svg>
+<div data-controls></div>
+<p class="widget-status" data-status aria-live="polite"></p>
+</aside>
+<fieldset class="choices" data-q="q4" data-group="0"><legend>积可能是</legend>
+<label><input type="radio" name="q4g0" value="0">只有三位数</label>
+<label><input type="radio" name="q4g0" value="1">三位数或四位数</label>
+<label><input type="radio" name="q4g0" value="2">三位数、四位数或五位数</label>
+</fieldset>
+<p class="fb" id="fb-q4" aria-live="polite"></p>
+<div class="buttons">
+<button type="button" class="primary check" data-check="q4">核对本题</button>
+<button type="button" class="reset" data-reset="q4">重置本题</button>
+</div>
+<details class="ans" id="ans-q4" hidden><summary>看解答</summary></details>
+</article>
+
+<article id="box-q5">
+<h2>5 · 换一车砖</h2>
+<p>399×4 和 1700 比，该填哪个符号？92×4 问是不是刚好 360，该怎样做？图上可以换门线，也可以换估算和精算。</p>
+<aside class="try" id="gate-q5">
+<p class="note">点按钮换一条线。估算、精算切换着看。</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 300" width="390" role="img" aria-label="砖车对照 1700 和 360"></svg>
+<div data-controls></div>
+<p class="widget-status" data-status aria-live="polite"></p>
+</aside>
+<fieldset class="choices" data-q="q5" data-group="0"><legend>399×4 ○ 1700</legend>
+<label><input type="radio" name="q5g0" value="0">＜</label>
+<label><input type="radio" name="q5g0" value="1">＞</label>
+<label><input type="radio" name="q5g0" value="2">＝</label>
+</fieldset>
+<fieldset class="choices" data-q="q5" data-group="1"><legend>是不是刚好 360</legend>
+<label><input type="radio" name="q5g1" value="0">估成 360 就可以</label>
+<label><input type="radio" name="q5g1" value="1">要精算，368 不是刚好</label>
+<label><input type="radio" name="q5g1" value="2">看成 400 就知道刚好</label>
+</fieldset>
+<p class="fb" id="fb-q5" aria-live="polite"></p>
+<div class="buttons">
+<button type="button" class="primary check" data-check="q5">核对本题</button>
+<button type="button" class="reset" data-reset="q5">重置本题</button>
+</div>
+<details class="ans" id="ans-q5" hidden><summary>看解答</summary></details>
+</article>
+
+<footer>
+<button type="button" class="primary" id="submit-work">交作业</button>
+<a href="../gate-range/">回到故事</a>
+</footer>
+<p class="fb" id="fb-all" aria-live="polite"></p>
+</main>
+<script src="../common/report.js"></script>
+<script src="../common/nav.js"></script>
+<script src="../common/play.js"></script>
+<script src="../gate-range/range-fig.js"></script>
+<script src="questions.js"></script>
+<script src="practice.js"></script>
+</body>
+</html>
