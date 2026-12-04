@@ -1,14 +1,234 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-11-22",
+  "generated": "2026-12-04",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 70,
-    "stories": 34,
-    "practices": 36
+    "items": 90,
+    "stories": 44,
+    "practices": 46
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "lantern-slip",
+      "type": "story",
+      "title": "纸灯坊的合箱单",
+      "date": "2026-12-02",
+      "path": "lantern-slip/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/lantern-slip/",
+      "desc": "小美在纸灯坊核对接单：括号里先得到一个数，再乘一位数；写积前先估一估；两位数拆成整十加几再乘、再合。",
+      "theme": "括号里先加或先减再乘一位数；写积前先估算；两位数拆成整十加几再乘再合。",
+      "used_slug": "lantern-slip"
+    },
+    {
+      "id": "lantern-slip-lianxi",
+      "type": "practice",
+      "title": "纸灯坊的合箱单配套练习",
+      "date": "2026-12-02",
+      "path": "lantern-slip-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/lantern-slip-lianxi/",
+      "desc": "五题：合起来再两倍、十六拆乘、先减再乘、换数目合乘、先减再除。",
+      "total": 5,
+      "reportId": "lantern-slip-lianxi"
+    },
+    {
+      "id": "sill-bloom",
+      "type": "story",
+      "title": "窗台上的纸花",
+      "date": "2026-12-02",
+      "path": "sill-bloom/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/sill-bloom/",
+      "desc": "小美给旧窗做一朵纸花。先分清什么是角，再比锐角、直角和钝角，并把合在一起的开口也数全。",
+      "theme": "角的认识：两条直边从一个点分开才是角，比较锐角、直角与钝角及三角尺特征，多条射线数全部角，区分圆角与线段。",
+      "used_slug": "sill-bloom"
+    },
+    {
+      "id": "sill-bloom-lianxi",
+      "type": "practice",
+      "title": "窗台上的纸花配套练习",
+      "date": "2026-12-02",
+      "path": "sill-bloom-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/sill-bloom-lianxi/",
+      "desc": "五题：哪些是角、给三个开口分类、三角尺上的角、三条射线数角、圆角画框的角和线段。",
+      "total": 5,
+      "reportId": "sill-bloom-lianxi"
+    },
+    {
+      "id": "before-open",
+      "type": "story",
+      "title": "开门以前",
+      "date": "2026-11-30",
+      "path": "before-open/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/before-open/",
+      "desc": "小美在巷口分享摊开门以前，看清纸盒和皮球、从左往右算本数、先统一单位再比长短，再把每一袋的数位都乘上。",
+      "theme": "多单元综合复习：观察物体与展开图相对面、同级与两级混合运算及括号、长度单位换算与非零起点量长度、多位数乘一位数拆乘进位与补零。",
+      "used_slug": "before-open"
+    },
+    {
+      "id": "before-open-lianxi",
+      "type": "practice",
+      "title": "开门以前配套练习",
+      "date": "2026-11-30",
+      "path": "before-open-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/before-open-lianxi/",
+      "desc": "五题：从哪儿看都是圆、从左往右算、先算除法、先换成厘米、十位也要乘。",
+      "total": 5,
+      "reportId": "before-open-lianxi"
+    },
+    {
+      "id": "mole-on-stage",
+      "type": "story",
+      "title": "让小鼹鼠停一停",
+      "date": "2026-11-28",
+      "path": "mole-on-stage/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/mole-on-stage/",
+      "desc": "小美想让纸鼹鼠从洞里走出来，停在面包前面。圆规搬移空当，从洞口量起，盖住中间再比长短。",
+      "theme": "圆规保持开口搬移等长线段、从射线端点起截取、同一直线上三点数射线与线段、盖住公共中间段求差（换情境迁移）。",
+      "used_slug": "mole-on-stage"
+    },
+    {
+      "id": "mole-on-stage-lianxi",
+      "type": "practice",
+      "title": "让小鼹鼠停一停配套练习",
+      "date": "2026-11-28",
+      "path": "mole-on-stage-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/mole-on-stage-lianxi/",
+      "desc": "五题：比较圆规开口、接出等长线段、从射线端点截取，再数线段、盖住中间求差。",
+      "total": 5,
+      "reportId": "mole-on-stage-lianxi"
+    },
+    {
+      "id": "woodpecker-pause",
+      "type": "story",
+      "title": "把啄木鸟的停顿留下来",
+      "date": "2026-11-27",
+      "path": "woodpecker-pause/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/woodpecker-pause/",
+      "desc": "小美想用手摇响声匣留下啄木鸟的停顿。圆规搬移空当，从窗沿量起，盖住中间再比长短。",
+      "theme": "圆规搬移等长线段、从射线端点量起、同一直线上三点数射线与线段、盖住公共中间段比长短。",
+      "used_slug": "woodpecker-pause"
+    },
+    {
+      "id": "woodpecker-pause-lianxi",
+      "type": "practice",
+      "title": "把啄木鸟的停顿留下来配套练习",
+      "date": "2026-11-27",
+      "path": "woodpecker-pause-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/woodpecker-pause-lianxi/",
+      "desc": "五题：比较圆规开口、接出等长线段、从射线端点截取，再数线段、盖住中间求差。",
+      "total": 5,
+      "reportId": "woodpecker-pause-lianxi"
+    },
+    {
+      "id": "qianwan",
+      "type": "story",
+      "title": "浅湾埠的对桩灯",
+      "date": "2026-11-25",
+      "path": "qianwan/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/qianwan/",
+      "desc": "号牌要按格子留下零。两根桩对准的是直线，不要只画成两桩之间的线段。",
+      "theme": "固定位段数字编码补零占位；区分线段、射线与过两点的直线；信息不全先核实。",
+      "used_slug": "qianwan"
+    },
+    {
+      "id": "qianwan-lianxi",
+      "type": "practice",
+      "title": "浅湾埠的对桩灯配套练习",
+      "date": "2026-11-25",
+      "path": "qianwan-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/qianwan-lianxi/",
+      "desc": "八题：把零留进格子，分辨线段、射线和直线，信息不够就先问清。",
+      "total": 8,
+      "reportId": "qianwan-lianxi"
+    },
+    {
+      "id": "tide-tags",
+      "type": "story",
+      "title": "潮痕馆的两张纸签",
+      "date": "2026-11-24",
+      "path": "tide-tags/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/tide-tags/",
+      "desc": "同样是 2112，两个人拉开了不同的抽屉。小美想给展品写一张人人都能读懂的地址。",
+      "theme": "数字编码：固定位段与补零避免歧义、按规则读写编码、识别日期等条件缺口。",
+      "used_slug": "tide-tags"
+    },
+    {
+      "id": "tide-tags-lianxi",
+      "type": "practice",
+      "title": "潮痕馆的两张纸签配套练习",
+      "date": "2026-11-24",
+      "path": "tide-tags-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/tide-tags-lianxi/",
+      "desc": "八道数字编码题：拖动字块，比较分段和补零，再试读展演和送展的编号。",
+      "total": 8,
+      "reportId": "tide-tags-lianxi"
+    },
+    {
+      "id": "heron-book",
+      "type": "story",
+      "title": "白鹭不见的那一页",
+      "date": "2026-11-23",
+      "path": "heron-book/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/heron-book/",
+      "desc": "电台的橘色书签掉了。翻到哪一幅画，才能接住昨晚跳出水面的那条小鱼？",
+      "theme": "分清“已经过多少”与“现在从第几页/第几号开始”；接读起始页、点数与段数跨情境辨析。",
+      "used_slug": "heron-book"
+    },
+    {
+      "id": "heron-book-lianxi",
+      "type": "practice",
+      "title": "白鹭不见的那一页配套练习",
+      "date": "2026-11-23",
+      "path": "heron-book-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/heron-book-lianxi/",
+      "desc": "八道接读题：拖书签、找末页、数过了几份，再到渡口和票卷上试一次。",
+      "total": 8,
+      "reportId": "heron-book-lianxi"
+    },
+    {
+      "id": "rain-buttons",
+      "type": "story",
+      "title": "纽扣巷的雨声帘",
+      "date": "2026-11-23",
+      "path": "rain-buttons/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/rain-buttons/",
+      "desc": "小美想留下老店的雨声。隔着一堵纸墙，怎样让收货人摆出同一桌扣子？",
+      "theme": "多位数乘一位数中间有 0 与进位：满十换组并入左邻，按千百十个完整写回空数位。",
+      "used_slug": "rain-buttons"
+    },
+    {
+      "id": "rain-buttons-lianxi",
+      "type": "practice",
+      "title": "纽扣巷的雨声帘配套练习",
+      "date": "2026-11-23",
+      "path": "rain-buttons-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/rain-buttons-lianxi/",
+      "desc": "八题：拖动满十的一组，追踪进位，再把空位写回领用单。",
+      "total": 8,
+      "reportId": "rain-buttons-lianxi"
+    },
+    {
+      "id": "paper-ribbon",
+      "type": "story",
+      "title": "晒纸巷的四块字牌",
+      "date": "2026-11-22",
+      "path": "paper-ribbon/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/paper-ribbon/",
+      "desc": "小美要给旧戏台接一条纸河。单条最长的蓝纸，接起来也最长吗？",
+      "theme": "四张数字牌排三位数乘一位数：按一位乘数分类找出各组最大积，再跨组比较找最大积。",
+      "used_slug": "paper-ribbon"
+    },
+    {
+      "id": "paper-ribbon-lianxi",
+      "type": "practice",
+      "title": "晒纸巷的四块字牌配套练习",
+      "date": "2026-11-22",
+      "path": "paper-ribbon-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/paper-ribbon-lianxi/",
+      "desc": "八道短题：固定一个乘数找出每组最大的积，再比较各组。",
+      "total": 8,
+      "reportId": "paper-ribbon-lianxi"
+    },
     {
       "id": "sparrow-dish",
       "type": "story",
