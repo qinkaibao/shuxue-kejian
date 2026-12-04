@@ -5,12 +5,13 @@
 机器可读：[stories.json](stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）  
 已占用的 id：[reserved-slugs.json](reserved-slugs.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/reserved-slugs.json)）
 
-当前目录共 70 条：故事 34 篇，练习 36 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
+当前目录共 72 条：故事 35 篇，练习 37 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
 
 ## 故事
 
 | id | 日期 | 标题 | 主题（防重复时先看这列） | 页面 |
 |---|---|---|---|---|
+| `gate-range` | 2026-12-04 | 界线门的空框 | 什么时候可以估、什么时候必须精算；空框乘出的整段该看最大还是最小；三位数乘一位数的积只有三位或四位。 | [gate-range/](https://qinkaibao.github.io/shuxue-kejian/gate-range/) |
 | `sparrow-dish` | 2026-11-20 | 给麻雀留一汪水 | 由够用的一份再退回相邻一份，找使积达到某位数的最小乘数；边界与“恰好够”。 | [sparrow-dish/](https://qinkaibao.github.io/shuxue-kejian/sparrow-dish/) |
 | `blue-beads` | 2026-11-19 | 雨檐下的五颗蓝珠 | 完整的几份加上剩下的，才是原来的总数；有余数除法的还原。 | [blue-beads/](https://qinkaibao.github.io/shuxue-kejian/blue-beads/) |
 | `moon-window` | 2026-11-19 | 小窗里的纸月亮 | 展开图上相对的面不相连；剪开、连边、折回对面。 | [moon-window/](https://qinkaibao.github.io/shuxue-kejian/moon-window/) |
@@ -50,6 +51,7 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
+| `gate-range-lianxi` | 2026-12-04 | 界线门的空框配套练习 | 5 / gate-range-lianxi | [gate-range-lianxi/](https://qinkaibao.github.io/shuxue-kejian/gate-range-lianxi/) |
 | `sparrow-dish-lianxi` | 2026-11-20 | 给麻雀留一汪水配套练习 | 8 / sparrow-dish-lianxi | [sparrow-dish-lianxi/](https://qinkaibao.github.io/shuxue-kejian/sparrow-dish-lianxi/) |
 | `blue-beads-lianxi` | 2026-11-19 | 雨檐下的五颗蓝珠配套练习 | 8 / blue-beads-lianxi | [blue-beads-lianxi/](https://qinkaibao.github.io/shuxue-kejian/blue-beads-lianxi/) |
 | `moon-window-lianxi` | 2026-11-19 | 小窗里的纸月亮配套练习 | 8 / moon-window-lianxi | [moon-window-lianxi/](https://qinkaibao.github.io/shuxue-kejian/moon-window-lianxi/) |

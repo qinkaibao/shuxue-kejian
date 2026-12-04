@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-11-22",
+  "generated": "2026-12-04",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 70,
-    "stories": 34,
-    "practices": 36
+    "items": 72,
+    "stories": 35,
+    "practices": 37
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "gate-range",
+      "type": "story",
+      "title": "界线门的空框",
+      "date": "2026-12-04",
+      "path": "gate-range/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/gate-range/",
+      "desc": "小美在界线门看货单：过不过线可以估，找零和刚好装满要精算。拨动空框，拉出积的一段，对照门线。",
+      "theme": "什么时候可以估、什么时候必须精算；空框乘出的整段该看最大还是最小；三位数乘一位数的积只有三位或四位。",
+      "used_slug": "gate-range"
+    },
+    {
+      "id": "gate-range-lianxi",
+      "type": "practice",
+      "title": "界线门的空框配套练习",
+      "date": "2026-12-04",
+      "path": "gate-range-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/gate-range-lianxi/",
+      "desc": "五题：哪一件可以估、10□×8 的位数、3□□×4 看哪一头、积是三位还是四位、换一车砖比大小。",
+      "total": 5,
+      "reportId": "gate-range-lianxi"
+    },
     {
       "id": "sparrow-dish",
       "type": "story",
