@@ -217,15 +217,16 @@ test('reading nav click still saves and uploads a story-read receipt with store'
   e.elements.get('snRead').onclick();await drain();assert.equal(e.uploads[0].kind,'story-read');assert.equal(e.uploads[0].summary.read,true);
   assert.ok(e.uploads[0].store);assert.equal(e.read(READ+'story').summary.read,true);
 });
-test('home renders only after pull and re-syncs on load/pageshow while preserving submission cards', async () => {
+test('home paints local catalog immediately, repaints after pull, and re-syncs on load/pageshow while preserving submission cards', async () => {
   const e=environment();browserDOM(e);const app=element();app.innerHTML='';e.elements.set('practiceDeck',app);let resolve;
   for(const id of ['storyDeck','storyCount','practiceCount'])e.elements.set(id,element());
   e.response=()=>new Promise(r=>{resolve=r});
   const source=[...fs.readFileSync(path.join(root,'index.html'),'utf8').matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).join('\n');
-  vm.runInContext(source,e.context);assert.equal(app.innerHTML,'');
-  resolve({ok:true,json:()=>Promise.resolve({ok:true,records:{'yupeng-lianxi':record({q1:1},baseline)}})});await drain();
-  assert.match(app.innerHTML,/一次对 1/);assert.match(app.innerHTML,/已提交/);
-  e.response=null;e.emit('load');await drain();e.emit('pageshow');await drain();assert.equal(e.requests.length,3);
+  vm.runInContext(source,e.context);
+  assert.match(app.innerHTML,/yupeng-lianxi/);assert.doesNotMatch(app.innerHTML,/已提交/);assert.doesNotMatch(app.innerHTML,/已对 1\/6/);
+  resolve({ok:true,json:()=>Promise.resolve({ok:true,records:{'yupeng-lianxi':record({q1:1},baseline,{kind:'homework'})}})});await drain();
+  assert.match(app.innerHTML,/已对 1\/6/);assert.match(app.innerHTML,/一次对 1/);assert.match(app.innerHTML,/已提交/);
+  e.response=null;e.emit('load');await drain();e.emit('pageshow');await drain();assert.equal(e.requests.length,3);assert.match(app.innerHTML,/已提交/);
 });
 test('river-lantern page reloads independent state, normalizes activities and opens gates on sync event', async () => {
   const e=environment();const source=fs.readFileSync(path.join(root,'changdu/index.html'),'utf8');
@@ -235,12 +236,15 @@ test('river-lantern page reloads independent state, normalizes activities and op
   for(const id of ['ch2','ch3','ch4','ch5','ch6','ending','progText','progFill','progBar'])e.elements.set(id,element());
   let paints=0;for(const name of ['renderRuler','renderUnits','renderLens','renderStrips','renderTrack','renderOrder'])e.context[name]=()=>paints++;
   vm.runInContext(setup+gates+listener,e.context);
-  await pull(e,{changdu:record({ruler:1,units:1,lens:1,rope:1,trackQ:1,sortOrder:1},baseline)});
+  await pull(e,{changdu:record({ruler:1,units:1,lens:1,rope:1,trackQ:1},baseline)});
+  assert.equal(e.context.state.done.track,undefined);assert.equal(e.elements.get('ch6').classList.contains('on'),false);
+  assert.equal(e.context.state.reached,1);assert.equal(paints,6);
+  await pull(e,{changdu:record({ruler:1,units:1,lens:1,rope:1,trackQ:1,lamps:1,sortOrder:1},baseline+1000)});
   assert.equal(e.context.state.done.track,1);assert.equal(e.context.state.done.finale,1);
   assert.equal(e.context.state.origin,0);assert.equal(e.context.state.strips,10);assert.equal(e.context.state.lensSeen,1);
   assert.equal(e.context.state.reached,1);assert.equal(e.context.state.order.length,4);
   for(const id of ['ch2','ch3','ch4','ch5','ch6','ending'])assert.equal(e.elements.get(id).classList.contains('on'),true,id);
-  assert.equal(e.elements.get('progFill').style.width,'100%');assert.equal(paints,6);
+  assert.equal(e.elements.get('progFill').style.width,'100%');assert.equal(paints,12);
 });
 test('failed progress upload can retry; a reopened page retries a queued unconfirmed version', async () => {
   const e=environment();await e.mount();e.context.navigator.sendBeacon=()=>false;e.response=()=>Promise.reject(new Error('offline'));
@@ -350,7 +354,7 @@ test('all public JS/inline scripts parse; reader pages subscribe; private names 
     }
     if(/localStorage\.getItem\('kejian-report-v1:[^']+'/.test(source)) {assert.ok(source.includes("'kejian-progress-synced'"),file);readers++;}
   }
-  assert.equal(readers,17);assert.ok(reportSource.includes("var REPORT_UPLOAD_URL = '"+URL+"'"));
+  assert.ok(readers>=18,`expected >=18 direct practice readers, got ${readers}`);assert.ok(reportSource.includes("var REPORT_UPLOAD_URL = '"+URL+"'"));
   assert.match(fs.readFileSync(path.join(root,'index.html'),'utf8'),/<script src="common\/report\.js"><\/script>/);
   assert.match(fs.readFileSync(path.join(root,'changdu/index.html'),'utf8'),/reading: true/);
   console.log(`  Static coverage: ${files.length} public files, ${scripts} scripts, ${readers} direct practice readers, 0 private-name hits`);
