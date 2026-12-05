@@ -217,14 +217,17 @@ test('reading nav click still saves and uploads a story-read receipt with store'
   e.elements.get('snRead').onclick();await drain();assert.equal(e.uploads[0].kind,'story-read');assert.equal(e.uploads[0].summary.read,true);
   assert.ok(e.uploads[0].store);assert.equal(e.read(READ+'story').summary.read,true);
 });
-test('home renders only after pull and re-syncs on load/pageshow while preserving submission cards', async () => {
+test('home renders immediately before pull and re-syncs on load/pageshow while preserving submission cards', async () => {
   const e=environment();browserDOM(e);const app=element();app.innerHTML='';e.elements.set('practiceDeck',app);let resolve;
   for(const id of ['storyDeck','storyCount','practiceCount'])e.elements.set(id,element());
   e.response=()=>new Promise(r=>{resolve=r});
   const source=[...fs.readFileSync(path.join(root,'index.html'),'utf8').matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).join('\n');
-  vm.runInContext(source,e.context);assert.equal(app.innerHTML,'');
-  resolve({ok:true,json:()=>Promise.resolve({ok:true,records:{'yupeng-lianxi':record({q1:1},baseline)}})});await drain();
-  assert.match(app.innerHTML,/一次对 1/);assert.match(app.innerHTML,/已提交/);
+  vm.runInContext(source,e.context);assert.match(app.innerHTML,/class="card"/);assert.doesNotMatch(app.innerHTML,/一次对 1/);
+  resolve({ok:true,json:()=>Promise.resolve({ok:true,records:{
+    'yupeng-lianxi':record({q1:1},baseline,{kind:'homework'}),
+    'gate-range-lianxi':record({q1:1},baseline,{kind:'progress'})
+  }})});await drain();
+  assert.match(app.innerHTML,/一次对 1/);assert.equal((app.innerHTML.match(/已提交/g)||[]).length,1);
   e.response=null;e.emit('load');await drain();e.emit('pageshow');await drain();assert.equal(e.requests.length,3);
 });
 test('river-lantern page reloads independent state, normalizes activities and opens gates on sync event', async () => {
@@ -235,7 +238,10 @@ test('river-lantern page reloads independent state, normalizes activities and op
   for(const id of ['ch2','ch3','ch4','ch5','ch6','ending','progText','progFill','progBar'])e.elements.set(id,element());
   let paints=0;for(const name of ['renderRuler','renderUnits','renderLens','renderStrips','renderTrack','renderOrder'])e.context[name]=()=>paints++;
   vm.runInContext(setup+gates+listener,e.context);
-  await pull(e,{changdu:record({ruler:1,units:1,lens:1,rope:1,trackQ:1,sortOrder:1},baseline)});
+  await pull(e,{changdu:record({ruler:1,units:1,lens:1,rope:1,trackQ:1},baseline)});
+  assert.equal(e.context.state.done.track,undefined);assert.equal(e.elements.get('ch6').classList.contains('on'),false);
+  paints=0;
+  await pull(e,{changdu:record({ruler:1,units:1,lens:1,rope:1,trackQ:1,lamps:1,sortOrder:1},baseline+1000)});
   assert.equal(e.context.state.done.track,1);assert.equal(e.context.state.done.finale,1);
   assert.equal(e.context.state.origin,0);assert.equal(e.context.state.strips,10);assert.equal(e.context.state.lensSeen,1);
   assert.equal(e.context.state.reached,1);assert.equal(e.context.state.order.length,4);
@@ -350,10 +356,31 @@ test('all public JS/inline scripts parse; reader pages subscribe; private names 
     }
     if(/localStorage\.getItem\('kejian-report-v1:[^']+'/.test(source)) {assert.ok(source.includes("'kejian-progress-synced'"),file);readers++;}
   }
-  assert.equal(readers,17);assert.ok(reportSource.includes("var REPORT_UPLOAD_URL = '"+URL+"'"));
+  assert.ok(readers>=18);assert.ok(reportSource.includes("var REPORT_UPLOAD_URL = '"+URL+"'"));
   assert.match(fs.readFileSync(path.join(root,'index.html'),'utf8'),/<script src="common\/report\.js"><\/script>/);
   assert.match(fs.readFileSync(path.join(root,'changdu/index.html'),'utf8'),/reading: true/);
   console.log(`  Static coverage: ${files.length} public files, ${scripts} scripts, ${readers} direct practice readers, 0 private-name hits`);
+});
+test('home catalog links exist and all occupied slugs are registered in reserved-slugs.json', () => {
+  const indexHtml=fs.readFileSync(path.join(root,'index.html'),'utf8');
+  const itemsMatch=indexHtml.match(/const\s+ITEMS\s*=\s*(\[[\s\S]*?\]);/);
+  assert.ok(itemsMatch,'ITEMS array found in index.html');
+  const items=vm.runInNewContext(itemsMatch[1]);
+  const seen=new Set();
+  for(const item of items) {
+    assert.ok(item.id&&!seen.has(item.id),`duplicate or missing item id: ${item.id}`);
+    seen.add(item.id);
+    const clean=String(item.path||'').replace(/^\.\//,'').replace(/^\//,'');
+    const target=clean.endsWith('/')?path.join(root,clean,'index.html'):path.join(root,clean);
+    assert.ok(fs.existsSync(target),`missing target for ${item.id}: ${item.path}`);
+  }
+  const reserved=new Set(JSON.parse(fs.readFileSync(path.join(root,'docs/stories/reserved-slugs.json'),'utf8')).ids);
+  const skip=new Set(['.git','.github','assets','common','docs','tests','错题练习册','数学小故事']);
+  for(const entry of fs.readdirSync(root,{withFileTypes:true})) {
+    if(entry.isDirectory()&&!skip.has(entry.name)) {
+      assert.ok(reserved.has(entry.name),`directory missing from docs/stories/reserved-slugs.json: ${entry.name}`);
+    }
+  }
 });
 
 (async()=>{let passed=0;for(const {name,fn} of tests) {try{await fn();console.log('PASS '+name);passed++;}catch(error){console.error('FAIL '+name);console.error(error);process.exitCode=1;}}

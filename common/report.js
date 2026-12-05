@@ -564,7 +564,8 @@
     ['ruler', 'units', 'lens', 'rope', 'trackQ', 'lamps', 'momUnit', 'momCm', 'sortFill', 'sortOrder'].forEach(function (id) {
       if (data.solved[id] || data.legacy[id]) next.done[id] = 1;
     });
-    if (next.done.trackQ) next.done.track = 1;
+    if (next.done.trackQ && next.done.lamps) next.done.track = 1;
+    else delete next.done.track;
     if (next.done.sortOrder) next.done.finale = 1;
     if (recordTime(data) > recordTime(next)) next.when = data.when;
     localStorage.setItem('changdu-hedeng-v1', JSON.stringify(next));
