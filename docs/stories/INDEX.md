@@ -63,7 +63,7 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
-| `fan-beam-lianxi` | 2026-12-05 | 松鼠剧场的扇子灯配套练习 | 5 / fan-beam-lianxi | [fan-beam-lianxi/](https://qinkaibao.github.io/shuxue-kejian/fan-beam-lianxi/) |
+| `fan-beam-lianxi` | 2026-12-05 | 松鼠剧场的扇子灯配套练习 | 8 / fan-beam-lianxi | [fan-beam-lianxi/](https://qinkaibao.github.io/shuxue-kejian/fan-beam-lianxi/) |
 | `shade-wedge-lianxi` | 2026-12-05 | 罩架上的三角口配套练习 | 5 / shade-wedge-lianxi | [shade-wedge-lianxi/](https://qinkaibao.github.io/shuxue-kejian/shade-wedge-lianxi/) |
 | `gate-range-lianxi` | 2026-12-04 | 界线门的空框配套练习 | 5 / gate-range-lianxi | [gate-range-lianxi/](https://qinkaibao.github.io/shuxue-kejian/gate-range-lianxi/) |
 | `lantern-slip-lianxi` | 2026-12-02 | 纸灯坊的合箱单配套练习 | 5 / lantern-slip-lianxi | [lantern-slip-lianxi/](https://qinkaibao.github.io/shuxue-kejian/lantern-slip-lianxi/) |

@@ -56,6 +56,11 @@ article.qcard.done{border-color:#2b7a57;background:#f7fcf9}
 article.qcard.done h2{color:#175c49}
 .q-badge{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;background:#edf5f0;color:#175c49;margin-bottom:6px}
 .q-badge.transfer{background:#fef3c7;color:#92400e}
+.q-badge.review{background:#e0e7ff;color:#3730a3}
+.num-field{display:flex;flex-direction:column;gap:8px;margin:12px 0}
+.num-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;width:auto;min-height:44px;padding:4px 0;font-weight:600;color:#1a332b;cursor:default}
+.num-input{width:5.2em;min-height:44px;padding:6px 10px;border:2px solid #175c49;border-radius:10px;background:#fff;color:#1a332b;font:inherit;font-size:18px;font-weight:700;text-align:center}
+.num-input:focus{outline:3px solid #f59e0b;outline-offset:2px}
 details.ans{background:#f5efe0;border-radius:10px;padding:10px 12px;margin-top:8px}
 details.ans summary{cursor:pointer;font-weight:700;color:#1a332b}
 details.ans[hidden]{display:none !important}

@@ -44,17 +44,52 @@
     return t;
   }
 
-  function readQ(id) {
+  function normalizeNum(raw) {
+    var s = String(raw == null ? '' : raw)
+      .replace(/[\uFF10-\uFF19]/g, function (ch) { return String.fromCharCode(ch.charCodeAt(0) - 0xFEE0); })
+      .trim();
+    if (/^\d+$/.test(s) && s.length > 1) {
+      s = s.replace(/^0+(?=\d)/, '');
+    }
+    return s;
+  }
+
+  function fieldsets(id) {
     var box = $('box-' + id);
     if (!box) return [];
-    return qsa('fieldset[data-q="' + id + '"]', box).map(function (set) {
+    return qsa('fieldset[data-q="' + id + '"]', box);
+  }
+
+  function readQ(id) {
+    return fieldsets(id).map(function (set) {
+      var kind = set.getAttribute('data-type') || 'radio';
+      if (kind === 'num') {
+        var inp = set.querySelector('input');
+        return inp ? normalizeNum(inp.value) : '';
+      }
+      if (kind === 'multi') {
+        var checked = qsa('input[type=checkbox]:checked', set).map(function (el) { return el.value; }).sort();
+        return checked.join('+');
+      }
       var hit = set.querySelector('input[type=radio]:checked');
       return hit ? hit.value : '';
     });
   }
 
   function isBlank(id) {
-    return readQ(id).some(function (x) { return x === ''; });
+    var vals = readQ(id);
+    return vals.length === 0 || vals.some(function (x) { return x === ''; });
+  }
+
+  function hasInvalidNum(id, vals) {
+    var sets = fieldsets(id);
+    for (var i = 0; i < sets.length; i++) {
+      if (sets[i].getAttribute('data-type') === 'num') {
+        var v = vals[i];
+        if (v !== '' && !/^\d+$/.test(v)) return true;
+      }
+    }
+    return false;
   }
 
   function recordExtras() {
@@ -82,7 +117,7 @@
     if (r && r.miss) r.miss(id, rec);
     var q = byId[id];
     if (misses[id] >= 2) {
-      fb(id, '已展开讲解，看看哪里漏掉或算重了，再改选一次。', true);
+      fb(id, '已展开讲解，看看哪里漏掉或算重了，再改填一次。', true);
       showExplain(id, true);
     } else {
       fb(id, (q && q.hint) || '再有序数一遍看看。', true);
@@ -104,8 +139,12 @@
   function check(id) {
     if (solved[id]) return;
     var v = readQ(id);
-    if (v.some(function (x) { return x === ''; })) {
-      fb(id, '先把这一题选完整，再来核对哦（空白不算错）。', false);
+    if (v.length === 0 || v.some(function (x) { return x === ''; })) {
+      fb(id, '先把这一题填选完整，再来核对哦（空白不算错）。', false);
+      return;
+    }
+    if (hasInvalidNum(id, v)) {
+      fb(id, '数字空里请填写阿拉伯数字哦（本次不算错）。', false);
       return;
     }
     var q = byId[id];
@@ -121,7 +160,10 @@
     showExplain(id, false);
     var box = $('box-' + id);
     if (box) box.classList.remove('done');
-    if (box) qsa('input[type=radio]', box).forEach(function (el) { el.checked = false; });
+    if (box) {
+      qsa('input[type=radio], input[type=checkbox]', box).forEach(function (el) { el.checked = false; });
+      qsa('input[type=text]', box).forEach(function (el) { el.value = ''; });
+    }
     recordExtras();
     progress();
   }
@@ -131,13 +173,22 @@
     questions.forEach(function (q) {
       var vals = extras.values && extras.values[q.id];
       if (!vals) return;
-      var box = $('box-' + q.id);
-      if (!box) return;
-      qsa('fieldset[data-q="' + q.id + '"]', box).forEach(function (set, gi) {
+      fieldsets(q.id).forEach(function (set, gi) {
         var want = String(vals[gi] == null ? '' : vals[gi]);
-        qsa('input[type=radio]', set).forEach(function (el) {
-          el.checked = el.value === want && want !== '';
-        });
+        var kind = set.getAttribute('data-type') || 'radio';
+        if (kind === 'num') {
+          var inp = set.querySelector('input');
+          if (inp) inp.value = want;
+        } else if (kind === 'multi') {
+          var picked = want ? want.split('+') : [];
+          qsa('input[type=checkbox]', set).forEach(function (el) {
+            el.checked = picked.indexOf(el.value) >= 0;
+          });
+        } else {
+          qsa('input[type=radio]', set).forEach(function (el) {
+            el.checked = el.value === want && want !== '';
+          });
+        }
       });
     });
   }
@@ -161,8 +212,18 @@
     questions.forEach(function (q) {
       var box = $('box-' + q.id);
       if (!box) return;
-      qsa('input', box).forEach(function (el) {
+      qsa('input[type=radio], input[type=checkbox]', box).forEach(function (el) {
         el.addEventListener('change', function () { if (!solved[q.id]) recordExtras(); });
+      });
+      qsa('input[type=text]', box).forEach(function (el) {
+        el.addEventListener('input', function () { if (!solved[q.id]) recordExtras(); });
+        el.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            check(q.id);
+            progress();
+          }
+        });
       });
     });
     qsa('[data-check]').forEach(function (btn) {
@@ -181,9 +242,11 @@
   function mountFigs() {
     var F = window.FanBeamFig;
     if (!F) return;
-    if ($('fig-q1')) F.mountExplorer($('fig-q1'), { rays: 4 });
+    if ($('fig-q1')) F.mountExplorer($('fig-q1'), { rays: 4, hideTotal: true });
     if ($('fig-q2')) F.mountSpanGroups($('fig-q2'));
-    if ($('fig-q3')) F.mountLeaderAndVine($('fig-q3'));
+    if ($('fig-q3')) F.mountLeaderAndVine($('fig-q3'), { practiceMode: true });
+    if ($('fig-q7') && F.mountLinePoints) F.mountLinePoints($('fig-q7'));
+    if ($('fig-q8') && F.mountRightAngleCompare) F.mountRightAngleCompare($('fig-q8'));
   }
 
   bind();
@@ -222,6 +285,7 @@
     check: check,
     resetQ: resetQ,
     isBlank: isBlank,
-    readQ: readQ
+    readQ: readQ,
+    normalizeNum: normalizeNum
   };
 })();

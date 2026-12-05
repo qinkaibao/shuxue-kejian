@@ -11,8 +11,8 @@
 <main>
 <header class="story-head">
   <p class="eyebrow">松鼠剧场的扇子灯 · 配套练习</p>
-  <h1>扇子灯的五道题</h1>
-  <p class="lead">前三题可以在互动扇子图上点亮验证，后两题撤掉图形、换个新场景试试自己能不能算准。空白不算错；第一次不对只给一句提示，第二次才展开讲解。</p>
+  <h1>扇子灯的八道题</h1>
+  <p class="lead">前六题涵盖有序数角、查漏防重、弯弧反例、辨析错因、六射线推广与无图换场景迁移；后两题是第五单元「线和角」的复训回访，需要时可分两次完成。空白不算错；第一次不对只给一句提示，第二次才展开讲解。</p>
   <p id="prog" class="note"></p>
   <div class="head-links">
     <a class="action" href="../fan-beam/">回读故事</a>
@@ -20,22 +20,23 @@
 </header>
 
 <article id="box-q1" class="qcard">
-  <span class="q-badge">第 1 题 · 借助扇子图点亮</span>
-  <h2>1 · 四根竹骨一共能开出几个角？</h2>
-  <p>从灯芯 O 笔直引出四条射线 OA、OB、OC、OD。图中一共有几个角？可以先在下面任选两根竹骨拉亮核对。</p>
+  <span class="q-badge">第 1 题 · 动手点亮与分队填数</span>
+  <h2>1 · 按格数分队，把数填进去</h2>
+  <p>从灯芯 O 笔直引出四条射线 OA、OB、OC、OD。先在图上任选两根竹骨点亮试试，再分别填出「2 格拼合角」和「全部角」的数量。</p>
   <aside class="try" id="fig-q1">
-    <p class="note">点图上圆牌 A、B、C、D 或下方按钮，把所有不同的角都亮一遍。</p>
+    <p class="note">点图上圆牌 A、B、C、D 或下方按钮，跨过中间竹骨把不同宽窄的角都亮一遍。</p>
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 295" width="390" role="img" aria-label="四条射线OA、OB、OC、OD交互图"></svg>
     <div class="badge-tray" data-tray aria-label="已点亮的角"></div>
     <div data-controls></div>
     <p class="widget-status" data-status aria-live="polite"></p>
   </aside>
-  <fieldset class="choices" data-q="q1" data-group="0">
-    <legend>图中一共有</legend>
-    <label><input type="radio" name="q1g0" value="3">3 个角</label>
-    <label><input type="radio" name="q1g0" value="4">4 个角</label>
-    <label><input type="radio" name="q1g0" value="6">6 个角</label>
-    <label><input type="radio" name="q1g0" value="8">8 个角</label>
+  <fieldset class="num-field" data-q="q1" data-group="0" data-type="num">
+    <legend>① 2 格宽的拼合角有几个？</legend>
+    <label class="num-row"><span>一共有</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="2 格宽的拼合角有几个"><span>个</span></label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q1" data-group="1" data-type="num">
+    <legend>② 图中 1 格、2 格、3 格加起来一共几个角？</legend>
+    <label class="num-row"><span>一共有</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="图中一共几个角"><span>个角</span></label>
   </fieldset>
   <p class="fb" id="fb-q1" aria-live="polite"></p>
   <div class="buttons">
@@ -46,20 +47,22 @@
 </article>
 
 <article id="box-q2" class="qcard">
-  <span class="q-badge">第 2 题 · 查漏补缺</span>
-  <h2>2 · 写漏了哪两个角？</h2>
-  <p>有人给四条射线 OA、OB、OC、OD 写灯牌时，只写下了这四个：<strong>∠AOB、∠BOC、∠COD、∠AOD</strong>。还漏掉了哪两个不同的角？</p>
+  <span class="q-badge">第 2 题 · 多选查漏防重</span>
+  <h2>2 · 找出写漏的两个新角（可多选）</h2>
+  <p>有人给四条射线 OA、OB、OC、OD 写灯牌时，已经写下了这四个：<strong>∠AOB、∠BOC、∠AOC、∠AOD</strong>。下面哪<strong>两个</strong>是还没写进去的新角？（注意反过来念的算同一个角，不要选进去！）</p>
   <aside class="try" id="fig-q2">
-    <p class="note">点「1 格」「2 格」「3 格」按队排查，看看哪一队还没写进去。</p>
+    <p class="note">点「1 格」「2 格」「3 格」按队排查，也可以点「对比 ∠AOB 与 ∠BOA」看反序是不是同一个角。</p>
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 295" width="390" role="img" aria-label="按格数分组检查四个射线构成的角"></svg>
     <div data-controls></div>
     <p class="widget-status" data-status aria-live="polite"></p>
   </aside>
-  <fieldset class="choices" data-q="q2" data-group="0">
-    <legend>漏掉的是</legend>
-    <label><input type="radio" name="q2g0" value="0">∠AOC 和 ∠BOD</label>
-    <label><input type="radio" name="q2g0" value="1">∠BOA 和 ∠DOC</label>
-    <label><input type="radio" name="q2g0" value="2">∠AOB 和 ∠COD</label>
+  <fieldset class="choices" data-q="q2" data-group="0" data-type="multi">
+    <legend>请勾出漏掉的两个角（多选）</legend>
+    <label><input type="checkbox" name="q2g0" value="BOA">∠BOA</label>
+    <label><input type="checkbox" name="q2g0" value="BOD">∠BOD</label>
+    <label><input type="checkbox" name="q2g0" value="COA">∠COA</label>
+    <label><input type="checkbox" name="q2g0" value="COD">∠COD</label>
+    <label><input type="checkbox" name="q2g0" value="DOA">∠DOA</label>
   </fieldset>
   <p class="fb" id="fb-q2" aria-live="polite"></p>
   <div class="buttons">
@@ -70,20 +73,22 @@
 </article>
 
 <article id="box-q3" class="qcard">
-  <span class="q-badge">第 3 题 · 辨认反例</span>
-  <h2>3 · 挂上一根弯藤条后，有几个角？</h2>
-  <p>灯芯 O 上原本有 4 根直竹骨 OA、OB、OC、OD。现在在 OC 和 OD 之间多挂进一根<strong>弯成月牙形的干藤条</strong>（一头也挨着灯芯 O）。这时图中一共有几个角？</p>
+  <span class="q-badge">第 3 题 · 弯弧反例辨析</span>
+  <h2>3 · 挂上一根弯藤条后，角变多了吗？</h2>
+  <p>灯芯 O 上原本有 4 根直竹骨 OA、OB、OC、OD。现在在 OC 和 OD 之间多挂进一根<strong>弯成月牙形的干藤条</strong>（一头也挨着灯芯 O）。先在图上挂上去看一看，再把数字填进去。</p>
   <aside class="try" id="fig-q3">
     <p class="note">点一下「挂上弯藤条试试」，看清弯弧能不能算作角的直边。</p>
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 295" width="390" role="img" aria-label="直竹骨与弯藤条对照图"></svg>
     <div data-controls></div>
     <p class="widget-status" data-status aria-live="polite"></p>
   </aside>
-  <fieldset class="choices" data-q="q3" data-group="0">
-    <legend>现在图中一共有</legend>
-    <label><input type="radio" name="q3g0" value="6">6 个角</label>
-    <label><input type="radio" name="q3g0" value="7">7 个角</label>
-    <label><input type="radio" name="q3g0" value="10">10 个角</label>
+  <fieldset class="num-field" data-q="q3" data-group="0" data-type="num">
+    <legend>① 这根弯藤条和直竹骨一起，新添了几个角？</legend>
+    <label class="num-row"><span>新添了</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="弯藤条新添了几个角"><span>个角</span></label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q3" data-group="1" data-type="num">
+    <legend>② 挂上弯藤条后，现在图中一共有几个角？</legend>
+    <label class="num-row"><span>一共有</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="挂上弯藤条后图中一共有几个角"><span>个角</span></label>
   </fieldset>
   <p class="fb" id="fb-q3" aria-live="polite"></p>
   <div class="buttons">
@@ -94,15 +99,18 @@
 </article>
 
 <article id="box-q4" class="qcard">
-  <span class="q-badge transfer">第 4 题 · 无图独立推理</span>
-  <h2>4 · 五条直射线，一共有几个角？</h2>
-  <p>这一题把扇子图收起来啦！如果从同一个顶点 O 笔直引出 <strong>5 条射线</strong>（OA、OB、OC、OD、OE），请你用“按格数排队”或者“新添一条多配几个”的方法算一算，一共能组成几个角？</p>
+  <span class="q-badge transfer">第 4 题 · 无图找错因</span>
+  <h2>4 · 为什么 5 条射线不是 5＋4＋3＋2＋1＝15？</h2>
+  <p>把扇子图收起来！从点 O 笔直引出 <strong>5 条射线</strong> OA、OB、OC、OD、OE。有位同学直接写下算式 <code>5＋4＋3＋2＋1＝15</code>。他算得对不对？请先找出卡在哪里，再写出正确的角数。</p>
   <fieldset class="choices" data-q="q4" data-group="0">
-    <legend>5 条直射线一共组成</legend>
-    <label><input type="radio" name="q4g0" value="4">4 个角</label>
-    <label><input type="radio" name="q4g0" value="9">9 个角</label>
-    <label><input type="radio" name="q4g0" value="10">10 个角</label>
-    <label><input type="radio" name="q4g0" value="12">12 个角</label>
+    <legend>① 这种算法哪里不对？</legend>
+    <label><input type="radio" name="q4g0" value="0">他只数了相邻的单格，没数拼合角</label>
+    <label><input type="radio" name="q4g0" value="1">5 条射线之间只夹着 4 格，应该从 4 往下加（4＋3＋2＋1）</label>
+    <label><input type="radio" name="q4g0" value="2">没算错，5 条射线本来就有 15 个角</label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q4" data-group="1" data-type="num">
+    <legend>② 5 条直射线从同一点 O 引出，实际一共有几个角？</legend>
+    <label class="num-row"><span>一共有</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="5条直射线实际一共有几个角"><span>个角</span></label>
   </fieldset>
   <p class="fb" id="fb-q4" aria-live="polite"></p>
   <div class="buttons">
@@ -113,20 +121,16 @@
 </article>
 
 <article id="box-q5" class="qcard">
-  <span class="q-badge transfer">第 5 题 · 换场景迁移</span>
-  <h2>5 · 操场起点上的四条边界绳</h2>
-  <p>第二天校园运动会，老师从操场起点 O 往外拉出 <strong>4 条笔直的边界绳</strong>，把草地隔成 3 条相邻的跑道。如果把任意两条笔直的绳子在起点 O 处夹出的开口都算一个角：</p>
-  <fieldset class="choices" data-q="q5" data-group="0">
-    <legend>① 四条绳子都拉直时，一共夹出几个角？</legend>
-    <label><input type="radio" name="q5g0" value="3">3 个角</label>
-    <label><input type="radio" name="q5g0" value="6">6 个角</label>
-    <label><input type="radio" name="q5g0" value="8">8 个角</label>
+  <span class="q-badge transfer">第 5 题 · 撤图推广（6 条射线）</span>
+  <h2>5 · 再添第 6 根竹骨 OF，会怎么样？</h2>
+  <p>还是不看图！我们已经知道，从顶点 O 引出 <strong>5 条直射线</strong>（OA 到 OE）一共能组成 10 个角。现在从同一个顶点 O 再笔直添出 <strong>第 6 条射线 OF</strong>。</p>
+  <fieldset class="num-field" data-q="q5" data-group="0" data-type="num">
+    <legend>① 新添的射线 OF 会和前面几条老射线握手，新带来几个角？</legend>
+    <label class="num-row"><span>新添了</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="第6条射线新添几个角"><span>个角</span></label>
   </fieldset>
-  <fieldset class="choices" data-q="q5" data-group="1">
-    <legend>② 忽然一阵大风把其中 1 条绳子吹松弯成了一条弧线，剩下 3 条还是直的。现在这几条绳子在 O 处一共还能夹出几个角？</legend>
-    <label><input type="radio" name="q5g1" value="2">2 个角</label>
-    <label><input type="radio" name="q5g1" value="3">3 个角</label>
-    <label><input type="radio" name="q5g1" value="5">5 个角</label>
+  <fieldset class="num-field" data-q="q5" data-group="1" data-type="num">
+    <legend>② 现在 6 条直射线合在一起，一共有几个角？</legend>
+    <label class="num-row"><span>一共有</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="6条直射线一共有几个角"><span>个角</span></label>
   </fieldset>
   <p class="fb" id="fb-q5" aria-live="polite"></p>
   <div class="buttons">
@@ -134,6 +138,87 @@
     <button type="button" data-reset="q5">重置本题</button>
   </div>
   <details class="ans" id="ans-q5" hidden><summary>看讲解</summary></details>
+</article>
+
+<article id="box-q6" class="qcard">
+  <span class="q-badge transfer">第 6 题 · 换场景无图迁移</span>
+  <h2>6 · 操场起点上的五根彩绳</h2>
+  <p>运动会上，老师从操场起点 O 往外拉出 <strong>5 根彩绳</strong>，其中 <strong>3 根拉得笔直</strong>，另外 <strong>2 根被风吹松弯成了弧线</strong>。如果只看任意两条笔直的绳子在起点 O 夹出的角：</p>
+  <fieldset class="num-field" data-q="q6" data-group="0" data-type="num">
+    <legend>① 3 根直绳和 2 根弯绳同时留在起点 O 时，一共能夹出几个角？</legend>
+    <label class="num-row"><span>能夹出</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="3根直绳2根弯绳能夹出几个角"><span>个角</span></label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q6" data-group="1" data-type="num">
+    <legend>② 接着老师把其中 1 根弯绳重新拉直（现在 4 根直绳、1 根弯绳），这时在 O 处一共有几个角？</legend>
+    <label class="num-row"><span>一共有</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="拉直1根后一共有几个角"><span>个角</span></label>
+  </fieldset>
+  <p class="fb" id="fb-q6" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q6">核对本题</button>
+    <button type="button" data-reset="q6">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q6" hidden><summary>看讲解</summary></details>
+</article>
+
+<article id="box-q7" class="qcard">
+  <span class="q-badge review">第 7 题 · 复训回访（直线、射线与线段）</span>
+  <h2>7 · 同一条直线上点上四个点</h2>
+  <p>把刚才“按格数排队”的本领搬回直线上！下图同一条直线上点着 <strong>A、B、C、D</strong> 四个点。用互动图切换看直线、射线和线段，数一数一共有几条？</p>
+  <aside class="try" id="fig-q7">
+    <p class="note">切换「看整条直线」「点一点看射线」「连两点看线段」，也可以按左右方向键或直接点图上的 A、B、C、D。</p>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 250" width="390" role="img" aria-label="直线上A、B、C、D四个点交互图"></svg>
+    <div class="badge-tray" data-tray aria-label="已点亮的线段"></div>
+    <div data-controls></div>
+    <p class="widget-status" data-status aria-live="polite"></p>
+  </aside>
+  <fieldset class="num-field" data-q="q7" data-group="0" data-type="num">
+    <legend>① 图中共有几条直线？</legend>
+    <label class="num-row"><span>直线</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="图中共有几条直线"><span>条</span></label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q7" data-group="1" data-type="num">
+    <legend>② 以这 4 个点为端点，一共有几条射线？</legend>
+    <label class="num-row"><span>射线</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="图中共有几条射线"><span>条</span></label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q7" data-group="2" data-type="num">
+    <legend>③ 这 4 个点之间一共有几条线段？</legend>
+    <label class="num-row"><span>线段</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="图中共有几条线段"><span>条</span></label>
+  </fieldset>
+  <p class="fb" id="fb-q7" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q7">核对本题</button>
+    <button type="button" data-reset="q7">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q7" hidden><summary>看讲解</summary></details>
+</article>
+
+<article id="box-q8" class="qcard">
+  <span class="q-badge review">第 8 题 · 复训回访（锐角、直角与钝角）</span>
+  <h2>8 · 拿直角尺比一比扇子灯上的角</h2>
+  <p>演出前再拿直角尺检查一遍扇子灯上的三个角：<strong>∠AOB、∠AOC、∠AOD</strong>。先在图上切换看每个角与直角尺的对齐位置，再把两问选对。</p>
+  <aside class="try" id="fig-q8">
+    <p class="note">点图上圆牌 B、C、D 或下方按钮切换三个角，也可以开关「放上直角尺比一比」。</p>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 295" width="390" role="img" aria-label="用直角尺比较∠AOB、∠AOC、∠AOD大小"></svg>
+    <div data-controls></div>
+    <p class="widget-status" data-status aria-live="polite"></p>
+  </aside>
+  <fieldset class="choices" data-q="q8" data-group="0">
+    <legend>① ∠AOB、∠AOC、∠AOD 按顺序分别是什么角？</legend>
+    <label><input type="radio" name="q8g0" value="0">直角、锐角、钝角</label>
+    <label><input type="radio" name="q8g0" value="1">锐角、钝角、直角</label>
+    <label><input type="radio" name="q8g0" value="2">锐角、直角、钝角</label>
+  </fieldset>
+  <fieldset class="choices" data-q="q8" data-group="1">
+    <legend>② 锐角、直角、钝角按从大到小排，正确的一句是：</legend>
+    <label><input type="radio" name="q8g1" value="0">锐角 ＞ 直角 ＞ 钝角</label>
+    <label><input type="radio" name="q8g1" value="1">钝角 ＞ 直角 ＞ 锐角</label>
+    <label><input type="radio" name="q8g1" value="2">直角 ＞ 钝角 ＞ 锐角</label>
+  </fieldset>
+  <p class="fb" id="fb-q8" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q8">核对本题</button>
+    <button type="button" data-reset="q8">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q8" hidden><summary>看讲解</summary></details>
 </article>
 
 <footer>
