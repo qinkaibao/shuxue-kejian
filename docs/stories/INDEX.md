@@ -5,14 +5,25 @@
 机器可读：[stories.json](stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）  
 已占用的 id：[reserved-slugs.json](reserved-slugs.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/reserved-slugs.json)）
 
-当前目录共 74 条：故事 36 篇，练习 38 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
+当前目录共 96 条：故事 47 篇，练习 49 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
 
 ## 故事
 
 | id | 日期 | 标题 | 主题（防重复时先看这列） | 页面 |
 |---|---|---|---|---|
-| `shade-wedge` | 2026-12-05 | 罩架上的三角口 | 比样角更大看开口不看边长；三角形至少两锐角、直角或钝角最多一个；直线被射线截开时两锐两钝。不重写 sill-bloom 的「什么是角」与射线数角。 | [shade-wedge/](https://qinkaibao.github.io/shuxue-kejian/shade-wedge/) |
+| `fan-beam` | 2026-12-05 | 松鼠剧场的扇子灯 | 从同一点引出多条射线有序数角（按格数分队 3+2+1=6 与按排头向右配对、∠AOB 与 ∠BOA 不重算）；弯弧不是直边反例；5 条射线生长规律（6+4=10）及无图迁移。 | [fan-beam/](https://qinkaibao.github.io/shuxue-kejian/fan-beam/) |
+| `shade-wedge` | 2026-12-05 | 罩架上的三角口 | 比样角更大看开口不看边长；三角形至少两锐角、直角或钝角最多一个；直线被射线截开时两锐两钝。 | [shade-wedge/](https://qinkaibao.github.io/shuxue-kejian/shade-wedge/) |
 | `gate-range` | 2026-12-04 | 界线门的空框 | 什么时候可以估、什么时候必须精算；空框乘出的整段该看最大还是最小；三位数乘一位数的积只有三位或四位。 | [gate-range/](https://qinkaibao.github.io/shuxue-kejian/gate-range/) |
+| `lantern-slip` | 2026-12-02 | 纸灯坊的合箱单 | 括号里先得到一个数再乘一位数；两位数拆成整十加几再乘再合；写积前先估一估。 | [lantern-slip/](https://qinkaibao.github.io/shuxue-kejian/lantern-slip/) |
+| `sill-bloom` | 2026-12-02 | 窗台上的纸花 | 什么是角（直边与顶点、弧线与圆角不是角）；锐角直角钝角比较；三条射线合拼数角。 | [sill-bloom/](https://qinkaibao.github.io/shuxue-kejian/sill-bloom/) |
+| `before-open` | 2026-11-30 | 开门以前 | 从不同位置观察立体图形；同级加减从左往右不随意抵消；先统一长度单位再比大小；多位数乘一位数数位不漏乘。 | [before-open/](https://qinkaibao.github.io/shuxue-kejian/before-open/) |
+| `mole-on-stage` | 2026-11-28 | 让小鼹鼠停一停 | 圆规搬移线段长度、同直线作相等线段；从射线端点量起；直线上三点数直线/射线/线段；共线线段盖住中间比长短。 | [mole-on-stage/](https://qinkaibao.github.io/shuxue-kejian/mole-on-stage/) |
+| `woodpecker-pause` | 2026-11-27 | 把啄木鸟的停顿留下来 | 圆规保持开口搬移空当；从起点刻线量定长线段；共线端点配对数线段；盖住公共中间段比两头差。 | [woodpecker-pause/](https://qinkaibao.github.io/shuxue-kejian/woodpecker-pause/) |
+| `qianwan` | 2026-11-25 | 浅湾埠的对桩灯 | 固定位段补零编码（中间的 0 与左补 0 不能丢）；过两点画直线向两端延伸，区分直线、射线与线段。 | [qianwan/](https://qinkaibao.github.io/shuxue-kejian/qianwan/) |
+| `tide-tags` | 2026-11-24 | 潮痕馆的两张纸签 | 固定位段数字编码（避免分隔歧义、补齐前导零）；根据日期条件缺口判断是否足以定组。 | [tide-tags/](https://qinkaibao.github.io/shuxue-kejian/tide-tags/) |
+| `heron-book` | 2026-11-23 | 白鹭不见的那一页 | 连续页码与序数边界：前几天读完的总页数与下一天起始页加 1，以及站点/票号迁移。 | [heron-book/](https://qinkaibao.github.io/shuxue-kejian/heron-book/) |
+| `rain-buttons` | 2026-11-23 | 纽扣巷的雨声帘 | 中间有 0 的三位数乘一位数：进位接住空数位、个位留零、按千百十个完整抄写横式。 | [rain-buttons/](https://qinkaibao.github.io/shuxue-kejian/rain-buttons/) |
+| `paper-ribbon` | 2026-11-22 | 晒纸巷的四块字牌 | 四张数字卡片排成三位数乘一位数，分类比较找最大积，不漏掉第二大与边界组合。 | [paper-ribbon/](https://qinkaibao.github.io/shuxue-kejian/paper-ribbon/) |
 | `sparrow-dish` | 2026-11-20 | 给麻雀留一汪水 | 由够用的一份再退回相邻一份，找使积达到某位数的最小乘数；边界与“恰好够”。 | [sparrow-dish/](https://qinkaibao.github.io/shuxue-kejian/sparrow-dish/) |
 | `blue-beads` | 2026-11-19 | 雨檐下的五颗蓝珠 | 完整的几份加上剩下的，才是原来的总数；有余数除法的还原。 | [blue-beads/](https://qinkaibao.github.io/shuxue-kejian/blue-beads/) |
 | `moon-window` | 2026-11-19 | 小窗里的纸月亮 | 展开图上相对的面不相连；剪开、连边、折回对面。 | [moon-window/](https://qinkaibao.github.io/shuxue-kejian/moon-window/) |
@@ -52,8 +63,19 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
+| `fan-beam-lianxi` | 2026-12-05 | 松鼠剧场的扇子灯配套练习 | 5 / fan-beam-lianxi | [fan-beam-lianxi/](https://qinkaibao.github.io/shuxue-kejian/fan-beam-lianxi/) |
 | `shade-wedge-lianxi` | 2026-12-05 | 罩架上的三角口配套练习 | 5 / shade-wedge-lianxi | [shade-wedge-lianxi/](https://qinkaibao.github.io/shuxue-kejian/shade-wedge-lianxi/) |
 | `gate-range-lianxi` | 2026-12-04 | 界线门的空框配套练习 | 5 / gate-range-lianxi | [gate-range-lianxi/](https://qinkaibao.github.io/shuxue-kejian/gate-range-lianxi/) |
+| `lantern-slip-lianxi` | 2026-12-02 | 纸灯坊的合箱单配套练习 | 5 / lantern-slip-lianxi | [lantern-slip-lianxi/](https://qinkaibao.github.io/shuxue-kejian/lantern-slip-lianxi/) |
+| `sill-bloom-lianxi` | 2026-12-02 | 窗台上的纸花配套练习 | 5 / sill-bloom-lianxi | [sill-bloom-lianxi/](https://qinkaibao.github.io/shuxue-kejian/sill-bloom-lianxi/) |
+| `before-open-lianxi` | 2026-11-30 | 开门以前配套练习 | 5 / before-open-lianxi | [before-open-lianxi/](https://qinkaibao.github.io/shuxue-kejian/before-open-lianxi/) |
+| `mole-on-stage-lianxi` | 2026-11-28 | 让小鼹鼠停一停配套练习 | 5 / mole-on-stage-lianxi | [mole-on-stage-lianxi/](https://qinkaibao.github.io/shuxue-kejian/mole-on-stage-lianxi/) |
+| `woodpecker-pause-lianxi` | 2026-11-27 | 把啄木鸟的停顿留下来配套练习 | 5 / woodpecker-pause-lianxi | [woodpecker-pause-lianxi/](https://qinkaibao.github.io/shuxue-kejian/woodpecker-pause-lianxi/) |
+| `qianwan-lianxi` | 2026-11-25 | 浅湾埠的对桩灯配套练习 | 8 / qianwan-lianxi | [qianwan-lianxi/](https://qinkaibao.github.io/shuxue-kejian/qianwan-lianxi/) |
+| `tide-tags-lianxi` | 2026-11-24 | 潮痕馆的两张纸签配套练习 | 8 / tide-tags-lianxi | [tide-tags-lianxi/](https://qinkaibao.github.io/shuxue-kejian/tide-tags-lianxi/) |
+| `heron-book-lianxi` | 2026-11-23 | 白鹭不见的那一页配套练习 | 8 / heron-book-lianxi | [heron-book-lianxi/](https://qinkaibao.github.io/shuxue-kejian/heron-book-lianxi/) |
+| `rain-buttons-lianxi` | 2026-11-23 | 纽扣巷的雨声帘配套练习 | 8 / rain-buttons-lianxi | [rain-buttons-lianxi/](https://qinkaibao.github.io/shuxue-kejian/rain-buttons-lianxi/) |
+| `paper-ribbon-lianxi` | 2026-11-22 | 晒纸巷的四块字牌配套练习 | 8 / paper-ribbon-lianxi | [paper-ribbon-lianxi/](https://qinkaibao.github.io/shuxue-kejian/paper-ribbon-lianxi/) |
 | `sparrow-dish-lianxi` | 2026-11-20 | 给麻雀留一汪水配套练习 | 8 / sparrow-dish-lianxi | [sparrow-dish-lianxi/](https://qinkaibao.github.io/shuxue-kejian/sparrow-dish-lianxi/) |
 | `blue-beads-lianxi` | 2026-11-19 | 雨檐下的五颗蓝珠配套练习 | 8 / blue-beads-lianxi | [blue-beads-lianxi/](https://qinkaibao.github.io/shuxue-kejian/blue-beads-lianxi/) |
 | `moon-window-lianxi` | 2026-11-19 | 小窗里的纸月亮配套练习 | 8 / moon-window-lianxi | [moon-window-lianxi/](https://qinkaibao.github.io/shuxue-kejian/moon-window-lianxi/) |

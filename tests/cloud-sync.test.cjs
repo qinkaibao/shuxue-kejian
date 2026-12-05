@@ -381,6 +381,13 @@ test('home catalog links exist and all occupied slugs are registered in reserved
       assert.ok(reserved.has(entry.name),`directory missing from docs/stories/reserved-slugs.json: ${entry.name}`);
     }
   }
+  const storiesJson=JSON.parse(fs.readFileSync(path.join(root,'docs/stories/stories.json'),'utf8'));
+  const sjIds=new Set(storiesJson.items.map(x=>x.id));
+  const indexMd=fs.readFileSync(path.join(root,'docs/stories/INDEX.md'),'utf8');
+  for(const item of items) {
+    assert.ok(sjIds.has(item.id),`item missing from docs/stories/stories.json: ${item.id}`);
+    assert.ok(indexMd.includes('`'+item.id+'`'),`item missing from docs/stories/INDEX.md: ${item.id}`);
+  }
 });
 
 (async()=>{let passed=0;for(const {name,fn} of tests) {try{await fn();console.log('PASS '+name);passed++;}catch(error){console.error('FAIL '+name);console.error(error);process.exitCode=1;}}

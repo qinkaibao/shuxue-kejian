@@ -1,0 +1,227 @@
+'use strict';
+(function () {
+  var pageId = 'fan-beam-lianxi';
+  var questions = (typeof FanBeamQuestions !== 'undefined') ? FanBeamQuestions : [];
+  var byId = {};
+  questions.forEach(function (q) { byId[q.id] = q; });
+
+  function $(id) { return document.getElementById(id); }
+  function qsa(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function report() { return window.KejianReport; }
+
+  var solved = {};
+  var misses = {};
+
+  function fb(id, text, isErr) {
+    var el = $('fb-' + id);
+    if (!el) return;
+    el.textContent = text || '';
+    el.classList.toggle('err', !!isErr);
+  }
+
+  function showExplain(id, on) {
+    var box = $('ans-' + id);
+    if (!box) return;
+    var q = byId[id];
+    if (on && q && !box.getAttribute('data-filled')) {
+      var body = box.querySelector('p.ans-body');
+      if (!body) {
+        body = document.createElement('p');
+        body.className = 'ans-body';
+        box.appendChild(body);
+      }
+      body.textContent = q.explain || '';
+      box.setAttribute('data-filled', '1');
+    }
+    box.hidden = !on;
+    if (on) box.open = true;
+  }
+
+  function progress() {
+    var n = questions.filter(function (q) { return solved[q.id]; }).length;
+    var t = '已做对 ' + n + ' / ' + questions.length + ' 题';
+    ['prog', 'snProg', 'progress'].forEach(function (id) { if ($(id)) $(id).textContent = t; });
+    return t;
+  }
+
+  function readQ(id) {
+    var box = $('box-' + id);
+    if (!box) return [];
+    return qsa('fieldset[data-q="' + id + '"]', box).map(function (set) {
+      var hit = set.querySelector('input[type=radio]:checked');
+      return hit ? hit.value : '';
+    });
+  }
+
+  function isBlank(id) {
+    return readQ(id).some(function (x) { return x === ''; });
+  }
+
+  function recordExtras() {
+    var r = report();
+    if (r && r.updatePageExtras) {
+      var extras = { values: {} };
+      questions.forEach(function (q) { extras.values[q.id] = readQ(q.id); });
+      r.updatePageExtras(extras);
+    }
+  }
+
+  function mark(q) {
+    solved[q.id] = true;
+    var box = $('box-' + q.id);
+    if (box) box.classList.add('done');
+    if (!($('fb-' + q.id) && $('fb-' + q.id).textContent)) fb(q.id, '做对了，思路很清楚！', false);
+    progress();
+  }
+
+  function paint() { progress(); }
+
+  function markMiss(id, rec) {
+    misses[id] = (misses[id] || 0) + 1;
+    var r = report();
+    if (r && r.miss) r.miss(id, rec);
+    var q = byId[id];
+    if (misses[id] >= 2) {
+      fb(id, '已展开讲解，看看哪里漏掉或算重了，再改选一次。', true);
+      showExplain(id, true);
+    } else {
+      fb(id, (q && q.hint) || '再有序数一遍看看。', true);
+    }
+    recordExtras();
+  }
+
+  function markPass(id, rec) {
+    solved[id] = true;
+    fb(id, '做对了，思路很清楚！', false);
+    var box = $('box-' + id);
+    if (box) box.classList.add('done');
+    var r = report();
+    if (r && r.pass) r.pass(id, rec);
+    progress();
+    recordExtras();
+  }
+
+  function check(id) {
+    if (solved[id]) return;
+    var v = readQ(id);
+    if (v.some(function (x) { return x === ''; })) {
+      fb(id, '先把这一题选完整，再来核对哦（空白不算错）。', false);
+      return;
+    }
+    var q = byId[id];
+    var rec = v.join(',');
+    if (q && rec === String(q.answer)) markPass(id, rec);
+    else markMiss(id, rec);
+  }
+
+  function resetQ(id) {
+    solved[id] = false;
+    misses[id] = 0;
+    fb(id, '', false);
+    showExplain(id, false);
+    var box = $('box-' + id);
+    if (box) box.classList.remove('done');
+    if (box) qsa('input[type=radio]', box).forEach(function (el) { el.checked = false; });
+    recordExtras();
+    progress();
+  }
+
+  function restoreValues(extras) {
+    if (!extras) return;
+    questions.forEach(function (q) {
+      var vals = extras.values && extras.values[q.id];
+      if (!vals) return;
+      var box = $('box-' + q.id);
+      if (!box) return;
+      qsa('fieldset[data-q="' + q.id + '"]', box).forEach(function (set, gi) {
+        var want = String(vals[gi] == null ? '' : vals[gi]);
+        qsa('input[type=radio]', set).forEach(function (el) {
+          el.checked = el.value === want && want !== '';
+        });
+      });
+    });
+  }
+
+  function restore() {
+    var r = report();
+    if (r && r.restorePractice) {
+      r.restorePractice({ pageId: pageId, questions: questions, solved: solved, misses: misses, mark: mark, paint: paint });
+    }
+    questions.forEach(function (q) {
+      if (Number(misses[q.id] || 0) >= 2) showExplain(q.id, true);
+    });
+    try {
+      var saved = JSON.parse(window.localStorage.getItem('kejian-report-v1:' + pageId));
+      restoreValues(saved && saved.pageExtras);
+    } catch (e) {}
+    progress();
+  }
+
+  function bind() {
+    questions.forEach(function (q) {
+      var box = $('box-' + q.id);
+      if (!box) return;
+      qsa('input', box).forEach(function (el) {
+        el.addEventListener('change', function () { if (!solved[q.id]) recordExtras(); });
+      });
+    });
+    qsa('[data-check]').forEach(function (btn) {
+      btn.addEventListener('click', function () { check(btn.getAttribute('data-check')); progress(); });
+    });
+    qsa('[data-reset]').forEach(function (btn) {
+      btn.addEventListener('click', function () { resetQ(btn.getAttribute('data-reset')); });
+    });
+    if ($('submit-work')) {
+      $('submit-work').onclick = function () {
+        if (report() && report().submit) report().submit();
+      };
+    }
+  }
+
+  function mountFigs() {
+    var F = window.FanBeamFig;
+    if (!F) return;
+    if ($('fig-q1')) F.mountExplorer($('fig-q1'), { rays: 4 });
+    if ($('fig-q2')) F.mountSpanGroups($('fig-q2'));
+    if ($('fig-q3')) F.mountLeaderAndVine($('fig-q3'));
+  }
+
+  bind();
+  mountFigs();
+
+  if (window.SiteNav && SiteNav.mount) {
+    SiteNav.mount({
+      title: '扇子灯配套练习',
+      pageId: pageId,
+      reportId: pageId,
+      report: true,
+      total: questions.length,
+      progress: progress,
+      dir: '../index.html'
+    });
+  }
+  window.addEventListener('kejian-progress-synced', function (e) {
+    if (e.detail && e.detail.pageId === pageId) restore();
+  });
+
+  var KR = report();
+  var mounted = KR && KR.mount ? KR.mount({
+    id: pageId,
+    name: '松鼠剧场的扇子灯配套练习',
+    questions: questions,
+    noButton: true
+  }) : null;
+  if (mounted && typeof mounted.then === 'function') mounted.then(restore);
+  else restore();
+  paint();
+
+  window.FanBeamPractice = {
+    pageId: pageId,
+    total: questions.length,
+    reportId: pageId,
+    check: check,
+    resetQ: resetQ,
+    isBlank: isBlank,
+    readQ: readQ
+  };
+})();

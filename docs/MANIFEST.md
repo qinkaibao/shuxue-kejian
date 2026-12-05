@@ -23,4 +23,4 @@
 | `README.md` | 仓库原说明，并增加本资料包入口 | [https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/README.md](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/README.md) |
 | `AGENTS.md` | 给模型的仓库入口 | [https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/AGENTS.md](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/AGENTS.md) |
 
-错题 JSON 中应有 312 个 `items`，`counts.loci` 应为 343。故事索引在 2026-11-22 的 70 条之上补入《界线门的空框》（当前 72：故事 35 篇，练习 37 套）。
+错题 JSON 中应有 312 个 `items`，`counts.loci` 应为 343。故事索引与首页 `index.html` 保持同步（当前 96 条：故事 47 篇，练习 49 套），并由 `tests/cloud-sync.test.cjs` 自动校验防漏。

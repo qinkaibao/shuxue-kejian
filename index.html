@@ -604,6 +604,10 @@
     .card, .fill { transition: none; }
   }
 .home-submit{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:16px;line-height:1.5;color:#185b35}.home-submit strong{background:#d9f5e2;color:#14532d;border-radius:8px;padding:3px 9px;font-size:16px}.home-submit span{font-weight:600}
+.filter-bar{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+.filter-pill{min-height:40px;padding:4px 16px;border:2px solid #e7c06f;border-radius:999px;background:#fffdf8;color:#6b4708;font-size:17px;font-weight:800;cursor:pointer;touch-action:manipulation;transition:background .12s ease,color .12s ease}
+.filter-pill[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:#fff}
+.filter-empty{margin:0;padding:18px 16px;border:2px dashed #e6c98e;border-radius:18px;background:#fffdf8;color:#7a5620;font-size:18px;font-weight:700;text-align:center}
 </style>
 </head>
 <body>
@@ -629,6 +633,11 @@
   <section class="guide" aria-labelledby="guideLead">
     <p class="guide-lead" id="guideLead">先读一个小故事，再去做练习吧！</p>
     <p class="guide-progress" id="guideProgress" aria-live="polite">正在读练习进度…</p>
+    <div class="filter-bar" id="filterBar" role="group" aria-label="目录筛选">
+      <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">全部</button>
+      <button type="button" class="filter-pill" data-filter="recent" aria-pressed="false">最近新篇</button>
+      <button type="button" class="filter-pill" data-filter="todo" aria-pressed="false">还没做完</button>
+    </div>
   </section>
 
   <main class="catalog">
@@ -666,6 +675,8 @@
   渲染时会自动按 date 从新到旧排序，最近 3 天内的条目自动加「新」徽章。
 */
 const ITEMS = [
+  {type:'story',id:'fan-beam',title:'松鼠剧场的扇子灯',date:'2026-12-05',emoji:'🔦',tone:'tone-a',desc:'冬夜松林里的树洞皮影戏：4 根竹骨夹着 3 格扇面，为什么能亮出 6 种光角？按格排队、换排头点名，再加第 5 根竹骨试试。',path:'fan-beam/'},
+  {type:'practice',id:'fan-beam-lianxi',title:'松鼠剧场的扇子灯配套练习',date:'2026-12-05',emoji:'📝',tone:'tone-b',desc:'五题：四条射线数全角、找漏掉的拼合角、弯藤条反例、无图算五条射线、操场边界绳迁移。',path:'fan-beam-lianxi/',total:5,reportId:'fan-beam-lianxi'},
   {type:'story',id:'shade-wedge',title:'罩架上的三角口',date:'2026-12-05',emoji:'🔺',tone:'tone-c',desc:'小美装纸灯罩：开口要比样角大，三角片上至少两个锐角，灯绳截开木线出现两个锐角和两个钝角。',path:'shade-wedge/'},
   {type:'practice',id:'shade-wedge-lianxi',title:'罩架上的三角口配套练习',date:'2026-12-05',emoji:'📝',tone:'tone-b',desc:'五题：怎样比样角大、三角片上的锐角、两只大角合不上、灯绳截开木线、换一件事。',path:'shade-wedge-lianxi/',total:5,reportId:'shade-wedge-lianxi'},
   {type:'story',id:'gate-range',title:'界线门的空框',date:'2026-12-04',emoji:'🚧',tone:'tone-d',desc:'小美在界线门看货单：过不过线可以估，找零和刚好装满要精算。拨动空框，拉出积的一段，对照门线。',path:'gate-range/'},
@@ -1257,15 +1268,62 @@ function sortedItems() {
   });
 }
 
+var activeFilter = 'all';
+
+function isStoryRead(item) {
+  var id = item.reportId || item.id;
+  var home = readJSON('kejian-home-submits-v1');
+  var hrec = home && home[id];
+  if (hrec && (hrec.kind === 'story-read' || (hrec.summary && hrec.summary.read === true))) return true;
+  var rrec = readJSON('kejian-story-read-v1:' + id);
+  return !!(rrec && rrec.summary && rrec.summary.read === true);
+}
+
+function isRecentItem(item) {
+  var t = Date.parse(String(item.date || '') + 'T00:00:00');
+  if (isNaN(t)) return false;
+  var latest = ITEMS.reduce(function (m, x) {
+    var v = Date.parse(String(x.date || '') + 'T00:00:00');
+    return !isNaN(v) && v > m ? v : m;
+  }, 0);
+  return latest - t <= 7 * 86400000;
+}
+
+function matchesFilter(item) {
+  if (activeFilter === 'recent') return isRecentItem(item);
+  if (activeFilter === 'todo') {
+    if (item.type === 'story') return !isStoryRead(item);
+    var st = practiceState(item);
+    return !(st && st.done);
+  }
+  return true;
+}
+
 function paintCards() {
   var items = sortedItems();
-  var stories = items.filter(function (item) { return item.type === 'story'; });
-  var practices = items.filter(function (item) { return item.type === 'practice'; });
+  var stories = items.filter(function (item) { return item.type === 'story' && matchesFilter(item); });
+  var practices = items.filter(function (item) { return item.type === 'practice' && matchesFilter(item); });
 
-  document.getElementById('storyDeck').innerHTML = stories.map(cardHTML).join('');
-  document.getElementById('practiceDeck').innerHTML = practices.map(cardHTML).join('');
+  var emptyTip = '<p class="filter-empty">这一类已经全部完成啦！点「全部」可以看所有课件。</p>';
+  document.getElementById('storyDeck').innerHTML = stories.length ? stories.map(cardHTML).join('') : emptyTip;
+  document.getElementById('practiceDeck').innerHTML = practices.length ? practices.map(cardHTML).join('') : emptyTip;
   document.getElementById('storyCount').textContent = stories.length + ' 篇';
   document.getElementById('practiceCount').textContent = practices.length + ' 组';
+}
+
+function bindFilters() {
+  var bar = document.getElementById('filterBar');
+  if (!bar) return;
+  var pills = Array.prototype.slice.call(bar.querySelectorAll('[data-filter]'));
+  pills.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activeFilter = btn.getAttribute('data-filter') || 'all';
+      pills.forEach(function (b) {
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      paintCards();
+    });
+  });
 }
 
 /* ---------- 顶部练习进度 ---------- */
@@ -1355,6 +1413,7 @@ function refreshHome() {
     paintHome();
   });
 }
+bindFilters();
 refreshHome();
 syncHomeBar();
 window.addEventListener('resize', syncHomeBar);

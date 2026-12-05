@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>松鼠剧场的扇子灯配套练习</title>
+<link rel="stylesheet" href="../common/play.css">
+<link rel="stylesheet" href="../fan-beam/style.css">
+</head>
+<body>
+<main>
+<header class="story-head">
+  <p class="eyebrow">松鼠剧场的扇子灯 · 配套练习</p>
+  <h1>扇子灯的五道题</h1>
+  <p class="lead">前三题可以在互动扇子图上点亮验证，后两题撤掉图形、换个新场景试试自己能不能算准。空白不算错；第一次不对只给一句提示，第二次才展开讲解。</p>
+  <p id="prog" class="note"></p>
+  <div class="head-links">
+    <a class="action" href="../fan-beam/">回读故事</a>
+  </div>
+</header>
+
+<article id="box-q1" class="qcard">
+  <span class="q-badge">第 1 题 · 借助扇子图点亮</span>
+  <h2>1 · 四根竹骨一共能开出几个角？</h2>
+  <p>从灯芯 O 笔直引出四条射线 OA、OB、OC、OD。图中一共有几个角？可以先在下面任选两根竹骨拉亮核对。</p>
+  <aside class="try" id="fig-q1">
+    <p class="note">点图上圆牌 A、B、C、D 或下方按钮，把所有不同的角都亮一遍。</p>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 295" width="390" role="img" aria-label="四条射线OA、OB、OC、OD交互图"></svg>
+    <div class="badge-tray" data-tray aria-label="已点亮的角"></div>
+    <div data-controls></div>
+    <p class="widget-status" data-status aria-live="polite"></p>
+  </aside>
+  <fieldset class="choices" data-q="q1" data-group="0">
+    <legend>图中一共有</legend>
+    <label><input type="radio" name="q1g0" value="3">3 个角</label>
+    <label><input type="radio" name="q1g0" value="4">4 个角</label>
+    <label><input type="radio" name="q1g0" value="6">6 个角</label>
+    <label><input type="radio" name="q1g0" value="8">8 个角</label>
+  </fieldset>
+  <p class="fb" id="fb-q1" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q1">核对本题</button>
+    <button type="button" data-reset="q1">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q1" hidden><summary>看讲解</summary></details>
+</article>
+
+<article id="box-q2" class="qcard">
+  <span class="q-badge">第 2 题 · 查漏补缺</span>
+  <h2>2 · 写漏了哪两个角？</h2>
+  <p>有人给四条射线 OA、OB、OC、OD 写灯牌时，只写下了这四个：<strong>∠AOB、∠BOC、∠COD、∠AOD</strong>。还漏掉了哪两个不同的角？</p>
+  <aside class="try" id="fig-q2">
+    <p class="note">点「1 格」「2 格」「3 格」按队排查，看看哪一队还没写进去。</p>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 295" width="390" role="img" aria-label="按格数分组检查四个射线构成的角"></svg>
+    <div data-controls></div>
+    <p class="widget-status" data-status aria-live="polite"></p>
+  </aside>
+  <fieldset class="choices" data-q="q2" data-group="0">
+    <legend>漏掉的是</legend>
+    <label><input type="radio" name="q2g0" value="0">∠AOC 和 ∠BOD</label>
+    <label><input type="radio" name="q2g0" value="1">∠BOA 和 ∠DOC</label>
+    <label><input type="radio" name="q2g0" value="2">∠AOB 和 ∠COD</label>
+  </fieldset>
+  <p class="fb" id="fb-q2" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q2">核对本题</button>
+    <button type="button" data-reset="q2">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q2" hidden><summary>看讲解</summary></details>
+</article>
+
+<article id="box-q3" class="qcard">
+  <span class="q-badge">第 3 题 · 辨认反例</span>
+  <h2>3 · 挂上一根弯藤条后，有几个角？</h2>
+  <p>灯芯 O 上原本有 4 根直竹骨 OA、OB、OC、OD。现在在 OC 和 OD 之间多挂进一根<strong>弯成月牙形的干藤条</strong>（一头也挨着灯芯 O）。这时图中一共有几个角？</p>
+  <aside class="try" id="fig-q3">
+    <p class="note">点一下「挂上弯藤条试试」，看清弯弧能不能算作角的直边。</p>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 295" width="390" role="img" aria-label="直竹骨与弯藤条对照图"></svg>
+    <div data-controls></div>
+    <p class="widget-status" data-status aria-live="polite"></p>
+  </aside>
+  <fieldset class="choices" data-q="q3" data-group="0">
+    <legend>现在图中一共有</legend>
+    <label><input type="radio" name="q3g0" value="6">6 个角</label>
+    <label><input type="radio" name="q3g0" value="7">7 个角</label>
+    <label><input type="radio" name="q3g0" value="10">10 个角</label>
+  </fieldset>
+  <p class="fb" id="fb-q3" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q3">核对本题</button>
+    <button type="button" data-reset="q3">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q3" hidden><summary>看讲解</summary></details>
+</article>
+
+<article id="box-q4" class="qcard">
+  <span class="q-badge transfer">第 4 题 · 无图独立推理</span>
+  <h2>4 · 五条直射线，一共有几个角？</h2>
+  <p>这一题把扇子图收起来啦！如果从同一个顶点 O 笔直引出 <strong>5 条射线</strong>（OA、OB、OC、OD、OE），请你用“按格数排队”或者“新添一条多配几个”的方法算一算，一共能组成几个角？</p>
+  <fieldset class="choices" data-q="q4" data-group="0">
+    <legend>5 条直射线一共组成</legend>
+    <label><input type="radio" name="q4g0" value="4">4 个角</label>
+    <label><input type="radio" name="q4g0" value="9">9 个角</label>
+    <label><input type="radio" name="q4g0" value="10">10 个角</label>
+    <label><input type="radio" name="q4g0" value="12">12 个角</label>
+  </fieldset>
+  <p class="fb" id="fb-q4" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q4">核对本题</button>
+    <button type="button" data-reset="q4">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q4" hidden><summary>看讲解</summary></details>
+</article>
+
+<article id="box-q5" class="qcard">
+  <span class="q-badge transfer">第 5 题 · 换场景迁移</span>
+  <h2>5 · 操场起点上的四条边界绳</h2>
+  <p>第二天校园运动会，老师从操场起点 O 往外拉出 <strong>4 条笔直的边界绳</strong>，把草地隔成 3 条相邻的跑道。如果把任意两条笔直的绳子在起点 O 处夹出的开口都算一个角：</p>
+  <fieldset class="choices" data-q="q5" data-group="0">
+    <legend>① 四条绳子都拉直时，一共夹出几个角？</legend>
+    <label><input type="radio" name="q5g0" value="3">3 个角</label>
+    <label><input type="radio" name="q5g0" value="6">6 个角</label>
+    <label><input type="radio" name="q5g0" value="8">8 个角</label>
+  </fieldset>
+  <fieldset class="choices" data-q="q5" data-group="1">
+    <legend>② 忽然一阵大风把其中 1 条绳子吹松弯成了一条弧线，剩下 3 条还是直的。现在这几条绳子在 O 处一共还能夹出几个角？</legend>
+    <label><input type="radio" name="q5g1" value="2">2 个角</label>
+    <label><input type="radio" name="q5g1" value="3">3 个角</label>
+    <label><input type="radio" name="q5g1" value="5">5 个角</label>
+  </fieldset>
+  <p class="fb" id="fb-q5" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q5">核对本题</button>
+    <button type="button" data-reset="q5">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q5" hidden><summary>看讲解</summary></details>
+</article>
+
+<footer>
+  <button type="button" class="primary" id="submit-work">交作业</button>
+  <a class="action" href="../fan-beam/">回读故事</a>
+  <a class="action" href="../index.html">返回目录</a>
+</footer>
+</main>
+<script src="../common/report.js"></script>
+<script src="../common/nav.js"></script>
+<script src="../fan-beam/fan-fig.js"></script>
+<script src="questions.js"></script>
+<script src="practice.js"></script>
+</body>
+</html>
