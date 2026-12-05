@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 72,
-    "stories": 35,
-    "practices": 37
+    "items": 74,
+    "stories": 36,
+    "practices": 38
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "shade-wedge",
+      "type": "story",
+      "title": "罩架上的三角口",
+      "date": "2026-12-05",
+      "path": "shade-wedge/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/shade-wedge/",
+      "desc": "小美装纸灯罩：开口要比样角大，三角片上至少两个锐角，灯绳截开木线出现两个锐角和两个钝角。",
+      "theme": "比样角更大看开口不看边长；三角形至少两锐角、直角或钝角最多一个；直线被射线截开时两锐两钝。",
+      "used_slug": "shade-wedge"
+    },
+    {
+      "id": "shade-wedge-lianxi",
+      "type": "practice",
+      "title": "罩架上的三角口配套练习",
+      "date": "2026-12-05",
+      "path": "shade-wedge-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/shade-wedge-lianxi/",
+      "desc": "五题：怎样比样角大、三角片上的锐角、两只大角合不上、灯绳截开木线、换一件事。",
+      "total": 5,
+      "reportId": "shade-wedge-lianxi"
+    },
     {
       "id": "gate-range",
       "type": "story",
