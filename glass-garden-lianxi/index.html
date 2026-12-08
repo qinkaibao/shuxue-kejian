@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>玻璃花房的拼格图配套练习</title>
+<link rel="stylesheet" href="../common/play.css">
+<link rel="stylesheet" href="../glass-garden/style.css">
+</head>
+<body>
+<main>
+<header class="story-head">
+  <p class="eyebrow">玻璃花房的拼格图 · 配套练习</p>
+  <h1>拼格花房的八道题</h1>
+  <p class="lead">前六题覆盖平均分判断、几分之一读写、数清总份数、绳长不变性、补线找总份数与无图切披萨迁移；后两题是近期口算进退位的复训回访，需要时可分两次完成。空白不算错；第一次不对只给一句提示，第二次才展开讲解。</p>
+  <p id="prog" class="note"></p>
+  <div class="head-links">
+    <a class="action" href="../glass-garden/">回读故事</a>
+  </div>
+</header>
+
+<article id="box-q1" class="qcard">
+  <span class="q-badge">第 1 题 · 图上多选（平均分判断）</span>
+  <h2>1 · 哪些图形的涂色部分能用 1/4 表示？</h2>
+  <p>下面四个图形里都涂了其中一块。请把所有<strong>涂色部分能用 <span class="frac"><span class="top">1</span><span class="bot">4</span></span> 表示</strong>的图形都勾出来（可以直接点图，也可以点下面的复选框）。</p>
+  <aside class="try" id="fig-q1">
+    <p class="note">点一点每个图形卡片进行勾选或取消，仔细看清是不是“平均分成 4 份”。</p>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 290" width="390" role="img" aria-label="四个分格图形辨认1/4交互图"></svg>
+    <p class="widget-status" data-status aria-live="polite"></p>
+  </aside>
+  <fieldset class="choices" data-q="q1" data-group="0" data-type="multi">
+    <legend>能用 1/4 表示的有（多选）</legend>
+    <label><input type="checkbox" name="q1g0" value="1">① 宽窄不同的 4 格</label>
+    <label><input type="checkbox" name="q1g0" value="2">② 竖着平均分的 4 等份长条</label>
+    <label><input type="checkbox" name="q1g0" value="3">③ 十字平均分的 4 等份正方形</label>
+    <label><input type="checkbox" name="q1g0" value="4">④ 平均分的 3 等份长条</label>
+  </fieldset>
+  <p class="fb" id="fb-q1" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q1">核对本题</button>
+    <button type="button" data-reset="q1">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q1" hidden><summary>看讲解</summary></details>
+</article>
+
+<article id="box-q2" class="qcard">
+  <span class="q-badge">第 2 题 · 规范读写几分之一</span>
+  <h2>2 · 把长方形木板平均分成 6 份</h2>
+  <p>花房新添了一块长方形展示板，平均分成 <strong>6</strong> 份来贴植物照片，每 1 份占整块展示板的几分之一？先选出规范的读法，再填好分数线下面的分母。</p>
+  <fieldset class="choices" data-q="q2" data-group="0">
+    <legend>① 读作空应该写成：</legend>
+    <label><input type="radio" name="q2g0" value="0">六分之一（写汉字）</label>
+    <label><input type="radio" name="q2g0" value="1">6分之一（混写数字）</label>
+    <label><input type="radio" name="q2g0" value="2">一分之六</label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q2" data-group="1" data-type="num">
+    <legend>② 写作（在分数线下面填入总份数）：</legend>
+    <div class="num-row">
+      <span>每份写作</span>
+      <span class="frac-box">
+        <span class="f-num">1</span>
+        <span class="f-bar"></span>
+        <input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="六分之一的分母">
+      </span>
+    </div>
+  </fieldset>
+  <p class="fb" id="fb-q2" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q2">核对本题</button>
+    <button type="button" data-reset="q2">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q2" hidden><summary>看讲解</summary></details>
+</article>
+
+<article id="box-q3" class="qcard">
+  <span class="q-badge">第 3 题 · 动手数清总份数</span>
+  <h2>3 · 一排同样大的育苗格</h2>
+  <p>下面这排育苗格由若干块<strong>大小完全相同</strong>的长方形拼成，中间有 1 块涂成了绿色。先点图上的格子逐一贴号数清总块数，再把两空填好。</p>
+  <aside class="try" id="fig-q3">
+    <p class="note">点图上每一块格子给它贴号，注意别漏掉绿色涂色那一块！</p>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 210" width="390" role="img" aria-label="若干等大长方格中1块涂色逐格计数图"></svg>
+    <div data-controls></div>
+    <p class="widget-status" data-status aria-live="polite"></p>
+  </aside>
+  <fieldset class="num-field" data-q="q3" data-group="0" data-type="num">
+    <legend>① 连涂色那一块算进去，整排一共有几块同样大的长方形？</legend>
+    <label class="num-row"><span>一共有</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="整排一共有几块"><span>块</span></label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q3" data-group="1" data-type="num">
+    <legend>② 涂色部分占整个图形的几分之几？</legend>
+    <div class="num-row">
+      <span>涂色部分是整个图形的</span>
+      <span class="frac-box">
+        <span class="f-num">1</span>
+        <span class="f-bar"></span>
+        <input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="涂色部分占整个图形的分母">
+      </span>
+    </div>
+  </fieldset>
+  <p class="fb" id="fb-q3" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q3">核对本题</button>
+    <button type="button" data-reset="q3">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q3" hidden><summary>看讲解</summary></details>
+</article>
+
+<article id="box-q4" class="qcard">
+  <span class="q-badge transfer">第 4 题 · 无图辨析（整体无关具体长度）</span>
+  <h2>4 · 一根 18 米长的跳绳平均分成 6 段</h2>
+  <p>体育课上，老师把一根长 <strong>18 米</strong> 的长跳绳<strong>平均分成 6 段</strong>。请问：每 1 段是<strong>这根跳绳的几分之几</strong>？</p>
+  <fieldset class="choices" data-q="q4" data-group="0">
+    <legend>① 想一想，决定这个分数的是哪一个数？</legend>
+    <label><input type="radio" name="q4g0" value="0">总长 18 米，所以写 1/18</label>
+    <label><input type="radio" name="q4g0" value="1">平均分成 6 段，只看平均分的份数 6</label>
+    <label><input type="radio" name="q4g0" value="2">每段长 3 米，所以写 1/3</label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q4" data-group="1" data-type="num">
+    <legend>② 写出每段占这根跳绳的分数：</legend>
+    <div class="num-row">
+      <span>每段是这根跳绳的</span>
+      <span class="frac-box">
+        <span class="f-num">1</span>
+        <span class="f-bar"></span>
+        <input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="每段占整根跳绳的分母">
+      </span>
+    </div>
+  </fieldset>
+  <p class="fb" id="fb-q4" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q4">核对本题</button>
+    <button type="button" data-reset="q4">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q4" hidden><summary>看讲解</summary></details>
+</article>
+
+<article id="box-q5" class="qcard">
+  <span class="q-badge">第 5 题 · 补齐虚线找总份数</span>
+  <h2>5 · 正方形花坛里的月季和小雏菊</h2>
+  <p>下图是一整块正方形花坛：左半边一整块种着<strong>月季</strong>；右半边又平均分成 3 条同样大的长条，分别种着小雏菊、薰衣草和满天星。先点按钮补齐虚线看一看，再填出它们各自占<strong>整块花坛</strong>的几分之一。</p>
+  <aside class="try" id="fig-q5">
+    <p class="note">点「把虚线补齐到左边」，把整块花坛切成和小雏菊一样大的小条再数一数。</p>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 274" width="390" role="img" aria-label="正方形花坛左半边月季、右半边平分三条的补线互动图"></svg>
+    <div data-controls></div>
+    <p class="widget-status" data-status aria-live="polite"></p>
+  </aside>
+  <fieldset class="num-field" data-q="q5" data-group="0" data-type="num">
+    <legend>① 左半边的月季，用最简的几分之一表示，占整块花坛的：</legend>
+    <div class="num-row">
+      <span>月季占整块花坛的</span>
+      <span class="frac-box">
+        <span class="f-num">1</span>
+        <span class="f-bar"></span>
+        <input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="月季占整块花坛的分母">
+      </span>
+    </div>
+  </fieldset>
+  <fieldset class="num-field" data-q="q5" data-group="1" data-type="num">
+    <legend>② 右上角的小雏菊，占整块花坛的：</legend>
+    <div class="num-row">
+      <span>小雏菊占整块花坛的</span>
+      <span class="frac-box">
+        <span class="f-num">1</span>
+        <span class="f-bar"></span>
+        <input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="小雏菊占整块花坛的分母">
+      </span>
+    </div>
+  </fieldset>
+  <p class="fb" id="fb-q5" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q5">核对本题</button>
+    <button type="button" data-reset="q5">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q5" hidden><summary>看讲解</summary></details>
+</article>
+
+<article id="box-q6" class="qcard">
+  <span class="q-badge transfer">第 6 题 · 换场景无图迁移</span>
+  <h2>6 · 把一块大披萨再切一刀</h2>
+  <p>这题不看图，在脑海里切一刀！周末聚餐时，一张圆形大披萨先<strong>平均切成 4 大块</strong>。接着小美又把其中 <strong>1 大块</strong>从中间<strong>平均切成 2 小块</strong>，和弟弟一人分 1 小块。</p>
+  <fieldset class="num-field" data-q="q6" data-group="0" data-type="num">
+    <legend>① 没再切之前的 1 大块，占整张披萨的几分之一？</legend>
+    <div class="num-row">
+      <span>1 大块占整张披萨的</span>
+      <span class="frac-box">
+        <span class="f-num">1</span>
+        <span class="f-bar"></span>
+        <input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="1大块占整张披萨的分母">
+      </span>
+    </div>
+  </fieldset>
+  <fieldset class="num-field" data-q="q6" data-group="1" data-type="num">
+    <legend>② 切出来的 1 小块，占整张披萨的几分之一？</legend>
+    <div class="num-row">
+      <span>1 小块占整张披萨的</span>
+      <span class="frac-box">
+        <span class="f-num">1</span>
+        <span class="f-bar"></span>
+        <input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="1小块占整张披萨的分母">
+      </span>
+    </div>
+  </fieldset>
+  <p class="fb" id="fb-q6" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q6">核对本题</button>
+    <button type="button" data-reset="q6">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q6" hidden><summary>看讲解</summary></details>
+</article>
+
+<article id="box-q7" class="qcard">
+  <span class="q-badge review">第 7 题 · 复训回访（三位数减整十退位）</span>
+  <h2>7 · 发出去 80 枚种子签以后</h2>
+  <p>花房准备了 <strong>420</strong> 枚植物介绍签，上午发出去 <strong>80</strong> 枚，还剩多少枚？（算 <code>420－80</code>）</p>
+  <fieldset class="choices" data-q="q7" data-group="0">
+    <legend>① 算十位 20 减 80 不够减时，百位上的 4 要怎么变？</legend>
+    <label><input type="radio" name="q7g0" value="0">百位不用动，还是 4</label>
+    <label><input type="radio" name="q7g0" value="1">向百位借 1 个百，百位 4 退 1 变成 3</label>
+    <label><input type="radio" name="q7g0" value="2">直接用 80 减 20 得 60，写成 460</label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q7" data-group="1" data-type="num">
+    <legend>② 写出准确得数：</legend>
+    <label class="num-row"><span>420 － 80 ＝</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="420减80的得数"><span>枚</span></label>
+  </fieldset>
+  <p class="fb" id="fb-q7" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q7">核对本题</button>
+    <button type="button" data-reset="q7">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q7" hidden><summary>看讲解</summary></details>
+</article>
+
+<article id="box-q8" class="qcard">
+  <span class="q-badge review">第 8 题 · 复训回访（两位数乘一位数进位）</span>
+  <h2>8 · 四排向日葵种子，分步拆着乘</h2>
+  <p>每排育苗盆撒 <strong>45</strong> 粒向日葵籽，一共撒了 <strong>4</strong> 排。把 45 拆成整十和个位分别乘 4，再合起来算 <code>45×4</code>：</p>
+  <fieldset class="num-field" data-q="q8" data-group="0" data-type="num">
+    <legend>① 先算整十部分：</legend>
+    <label class="num-row"><span>40 × 4 ＝</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="40乘4的得数"></label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q8" data-group="1" data-type="num">
+    <legend>② 再算个位部分：</legend>
+    <label class="num-row"><span>5 × 4 ＝</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="5乘4的得数"></label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q8" data-group="2" data-type="num">
+    <legend>③ 两部分合起来：</legend>
+    <label class="num-row"><span>45 × 4 ＝</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="45乘4的得数"><span>粒</span></label>
+  </fieldset>
+  <p class="fb" id="fb-q8" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q8">核对本题</button>
+    <button type="button" data-reset="q8">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q8" hidden><summary>看讲解</summary></details>
+</article>
+
+<footer>
+  <button type="button" class="primary" id="submit-work">交作业</button>
+  <a class="action" href="../glass-garden/">回读故事</a>
+  <a class="action" href="../index.html">返回目录</a>
+</footer>
+</main>
+<script src="../common/report.js"></script>
+<script src="../common/nav.js"></script>
+<script src="../glass-garden/garden-fig.js"></script>
+<script src="questions.js"></script>
+<script src="practice.js"></script>
+</body>
+</html>

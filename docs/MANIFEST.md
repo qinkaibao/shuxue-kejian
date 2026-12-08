@@ -23,4 +23,4 @@
 | `README.md` | 仓库原说明，并增加本资料包入口 | [https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/README.md](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/README.md) |
 | `AGENTS.md` | 给模型的仓库入口 | [https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/AGENTS.md](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/AGENTS.md) |
 
-错题 JSON 中应有 319 个 `items`，`counts.loci` 应为 350。故事索引与首页 `index.html` 保持同步（当前 96 条：故事 47 篇，练习 49 套），并由 `tests/cloud-sync.test.cjs` 自动校验防漏。
+错题 JSON 中应有 319 个 `items`，`counts.loci` 应为 350。故事索引与首页 `index.html` 保持同步（当前 98 条：故事 48 篇，练习 50 套），并由 `tests/cloud-sync.test.cjs` 自动校验防漏。

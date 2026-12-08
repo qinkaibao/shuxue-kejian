@@ -5,12 +5,13 @@
 机器可读：[stories.json](stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）  
 已占用的 id：[reserved-slugs.json](reserved-slugs.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/reserved-slugs.json)）
 
-当前目录共 96 条：故事 47 篇，练习 49 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
+当前目录共 98 条：故事 48 篇，练习 50 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
 
 ## 故事
 
 | id | 日期 | 标题 | 主题（防重复时先看这列） | 页面 |
 |---|---|---|---|---|
+| `glass-garden` | 2026-12-08 | 玻璃花房的拼格图 | 分数的初步认识（认识几分之一）：平均分前提与读作汉字/写作数字规范；等大拼格连涂色块数清总份数；绳子平均分几段无关具体长度；正方形多级切分用补齐等分虚线求 1/2、1/4、1/8、1/6 及同积异形。 | [glass-garden/](https://qinkaibao.github.io/shuxue-kejian/glass-garden/) |
 | `fan-beam` | 2026-12-05 | 松鼠剧场的扇子灯 | 从同一点引出多条射线有序数角（按格数分队 3+2+1=6 与按排头向右配对、∠AOB 与 ∠BOA 不重算）；弯弧不是直边反例；5 条射线生长规律（6+4=10）及无图迁移。 | [fan-beam/](https://qinkaibao.github.io/shuxue-kejian/fan-beam/) |
 | `shade-wedge` | 2026-12-05 | 罩架上的三角口 | 比样角更大看开口不看边长；三角形至少两锐角、直角或钝角最多一个；直线被射线截开时两锐两钝。 | [shade-wedge/](https://qinkaibao.github.io/shuxue-kejian/shade-wedge/) |
 | `gate-range` | 2026-12-04 | 界线门的空框 | 什么时候可以估、什么时候必须精算；空框乘出的整段该看最大还是最小；三位数乘一位数的积只有三位或四位。 | [gate-range/](https://qinkaibao.github.io/shuxue-kejian/gate-range/) |
@@ -63,6 +64,7 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
+| `glass-garden-lianxi` | 2026-12-08 | 玻璃花房的拼格图配套练习 | 8 / glass-garden-lianxi | [glass-garden-lianxi/](https://qinkaibao.github.io/shuxue-kejian/glass-garden-lianxi/) |
 | `fan-beam-lianxi` | 2026-12-05 | 松鼠剧场的扇子灯配套练习 | 8 / fan-beam-lianxi | [fan-beam-lianxi/](https://qinkaibao.github.io/shuxue-kejian/fan-beam-lianxi/) |
 | `shade-wedge-lianxi` | 2026-12-05 | 罩架上的三角口配套练习 | 5 / shade-wedge-lianxi | [shade-wedge-lianxi/](https://qinkaibao.github.io/shuxue-kejian/shade-wedge-lianxi/) |
 | `gate-range-lianxi` | 2026-12-04 | 界线门的空框配套练习 | 5 / gate-range-lianxi | [gate-range-lianxi/](https://qinkaibao.github.io/shuxue-kejian/gate-range-lianxi/) |
