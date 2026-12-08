@@ -3,10 +3,10 @@
   "title": "公开错题线索（脱敏、结构重述）",
   "generated": "2026-12-08",
   "counts": {
-    "unique_ids": 319,
-    "loci": 350,
+    "unique_ids": 321,
+    "loci": 352,
     "in_public_site_bank": 206,
-    "only_in_this_catalog": 113,
+    "only_in_this_catalog": 115,
     "by_topic": {
       "多位数乘一位数": 84,
       "口算数位与进退位": 54,
@@ -18,7 +18,7 @@
       "两级混合运算": 13,
       "线段射线与直线": 6,
       "角的认识": 6,
-      "分数的初步认识": 5,
+      "分数的初步认识": 7,
       "数字编码": 5,
       "间隔与往返": 5,
       "有余数除法": 4,
@@ -29,7 +29,7 @@
       "观察物体": 1
     },
     "by_answer_status": {
-      "recorded_in_source": 316,
+      "recorded_in_source": 318,
       "do_not_grade": 1,
       "confirmed_for_stated_wording": 1,
       "pending_verification": 1
@@ -41,11 +41,11 @@
       "do_not_recast_as_intervals_without_recomputing": 1,
       "wording_sensitive": 2,
       "original_sheet_not_in_package": 1,
-      "pending_verification": 1
+      "pending_verification": 3
     }
   },
   "source_notes": [
-    "对应家庭整理表中 319 个有效错题ID、350 处错误位置。",
+    "本目录有 321 个错题编号、352 处错误位置；家庭整理表现有 356 个有效错题ID、388 处，2026-12-08 十二页作业及本批十二页类待核题未全部写入本目录。",
     "网站既有《错题再练》公开题库只有其中 206 条，不能当作全部。",
     "未收录完整表格、原图、路径、姓名、日期或成绩档案。",
     "题面均为结构重述；原答不是正确依据；旧错不能推断当前掌握。"
@@ -8681,6 +8681,54 @@
       "visible_math": "1/4 再平均分成两份，每一小块是整块的 1/8。",
       "flags": [
         "later_correction_recorded"
+      ],
+      "evidence_boundary": "本条不附原卷照片、文件名、作答日期或成绩。没有原件时不要补写没看到的步骤。旧错题是选题线索，不是病历标签。",
+      "in_public_site_bank": false,
+      "related_stories": [],
+      "topic_story_hints": []
+    },
+    {
+      "id": "M-20261208-352",
+      "grade_term": "三年级上册",
+      "topic": "分数的初步认识",
+      "knowledge": "已知一个图形是整体的几分之一，反推整体（整体＝6个同样的■）",
+      "item_type": "画图",
+      "source_kind": "workbook",
+      "locus_count": 1,
+      "prompt_abstract": "把题意改写成自己的话后再算：一个小正方形■是某个图形的 1/6，在方格纸上画出这个图形（答案不唯一）。 先指出已知量、所求量和单位。",
+      "prompt_note": "以上是保留数学结构的重述，不是原卷影印或逐字转录。",
+      "recorded_response": "方格纸上画了两个2×3（共6格）的长方形：左边一个被红圈圈住、里面有一条斜线，方格纸左侧有一个大红叉；右边一个下方有横线，未见红勾。",
+      "recorded_response_note": "只反映当时写下的式子、数字或选项，不能推断现在会不会，也不能当作正确答案。",
+      "accepted_answer": "画出由6个与■同样大小的小正方形拼成的图形即可，例如2×3或1×6的长方形；■就是其中1个小正方形。答案不唯一。",
+      "answer_status": "recorded_in_source",
+      "answer_note": "资料中的“采用答案”来自整理记录，用于对照当时的写法。它不是孩子当前掌握程度的证明。原答本身不能当作正确依据。",
+      "visible_math": "整体要由 6 个和 ■ 一样大的小正方形组成，例如 2×3 或 1×6 的长方形；图形里面不要再画斜线。",
+      "flags": [
+        "pending_verification"
+      ],
+      "evidence_boundary": "本条不附原卷照片、文件名、作答日期或成绩。没有原件时不要补写没看到的步骤。旧错题是选题线索，不是病历标签。",
+      "in_public_site_bank": false,
+      "related_stories": [],
+      "topic_story_hints": []
+    },
+    {
+      "id": "M-20261208-353",
+      "grade_term": "三年级上册",
+      "topic": "分数的初步认识",
+      "knowledge": "看图判断分数能否表示涂色部分；数清涂色份数",
+      "item_type": "判断（画√）",
+      "source_kind": "workbook",
+      "locus_count": 1,
+      "prompt_abstract": "把题意改写成自己的话后再算：正方形平均分成 4 份，涂色 3 份，判断旁边的 1/4 能否表示涂色部分，能表示的画 √。 先指出已知量、所求量和单位。",
+      "prompt_note": "以上是保留数学结构的重述，不是原卷影印或逐字转录。",
+      "recorded_response": "正方形旁1/4的括号空白，没有画√。",
+      "recorded_response_note": "只反映当时写下的式子、数字或选项，不能推断现在会不会，也不能当作正确答案。",
+      "accepted_answer": "不画√（空白正确）。正方形平均分成4份，涂色3份，涂色部分是3/4，不是1/4。",
+      "answer_status": "recorded_in_source",
+      "answer_note": "资料中的“采用答案”来自整理记录，用于对照当时的写法。它不是孩子当前掌握程度的证明。原答本身不能当作正确依据。",
+      "visible_math": "4 份里涂了 3 份，是 3/4，不是 1/4，所以不画 √。",
+      "flags": [
+        "pending_verification"
       ],
       "evidence_boundary": "本条不附原卷照片、文件名、作答日期或成绩。没有原件时不要补写没看到的步骤。旧错题是选题线索，不是病历标签。",
       "in_public_site_bank": false,
