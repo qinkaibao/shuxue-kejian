@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>发条钟塔的碎星拼图配套练习</title>
+<link rel="stylesheet" href="../common/play.css">
+<link rel="stylesheet" href="practice.css">
+</head>
+<body>
+<main>
+<header class="story-head">
+  <p class="eyebrow">发条钟塔的碎星拼图 · 配套练习</p>
+  <h1>碎星拼图的八道题</h1>
+  <p class="lead">前五题带互动图，练习几分之几、辨析涂色与留白、同大比大小、整体前提与动手拼图还原整体；第 6–7 题收起辅助图换新场景独立推理；第 8 题是口算进退位复训回访。空白不算错；第一次不对只给一句提示，第二次才展开讲解。</p>
+  <p id="prog" class="note">已做对 0 / 8 题</p>
+  <div class="head-links">
+    <a class="action" href="../star-clock/">回读绘本故事</a>
+  </div>
+</header>
+
+<!-- Q1 -->
+<article id="box-q1" class="qcard">
+  <span class="q-badge">第 1 题 · 动手点灯与填数</span>
+  <h2>1 · 亮着四格的长条彩琉璃灯</h2>
+  <p>钟塔二楼的彩琉璃灯板被细铜丝<strong>平均分成了 5 格</strong>。现在有 <strong>4 格</strong>亮着暖金光，最右边 1 格暗着。先点点方格试亮看看，再填出下面两个数。</p>
+  <aside class="try" id="fig-q1">
+    <p class="note">✨ 先猜一猜，再动手试：点击方格可以开关灯，看看全亮满时变成多少！</p>
+    <div class="try-stage">
+      <div class="strip-5" id="q1Strip" role="group" aria-label="五等分发光灯板"></div>
+      <div class="rowbtns">
+        <button type="button" class="tool-btn" id="q1AllLit">点亮全部 5 格</button>
+        <button type="button" class="tool-btn" id="q1ResetFig">恢复亮 4 格</button>
+      </div>
+      <p class="widget-status" id="q1Status" aria-live="polite"></p>
+    </div>
+  </aside>
+  <fieldset class="num-field" data-q="q1" data-group="0" data-type="num">
+    <legend>① 原本亮着的 4 格，占整条灯板的几分之五？</legend>
+    <label class="num-row"><span>占整条灯板的</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="亮着4格的分子"><span>/ 5</span></label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q1" data-group="1" data-type="num">
+    <legend>② 把暗着的那 1 格也点亮后，5 格全亮是 5/5，正好等于整数几？</legend>
+    <label class="num-row"><span>5/5 ＝</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="五分之五等于整数几"></label>
+  </fieldset>
+  <p class="fb" id="fb-q1" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q1">核对本题</button>
+    <button type="button" data-reset="q1">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q1" hidden><summary>看讲解</summary></details>
+</article>
+
+<!-- Q2 -->
+<article id="box-q2" class="qcard">
+  <span class="q-badge">第 2 题 · 辨错与读写规范</span>
+  <h2>2 · 涂色星盘上的两处小马虎</h2>
+  <p>下面这块正六边形星盘被<strong>平均分成了 6 份</strong>，其中 <strong>5 份</strong>涂成了暖金色，只留 <strong>1 份</strong>空白。有位同学在旁边写：“涂色部分占 <code>1/6</code>，读作 <code>6 分之 1</code>。”</p>
+  <aside class="try" id="fig-q2">
+    <p class="note">✨ 点下面按钮分别高亮「涂色部分」和「空白部分」，一眼看清错在哪里。</p>
+    <div class="try-stage">
+      <svg id="q2Svg" viewBox="0 0 260 220" width="260" role="img" aria-label="平均分成6份、涂色5份留白1份的六边形星盘"></svg>
+      <div class="rowbtns">
+        <button type="button" class="tool-btn" id="q2ShowAll" aria-pressed="true">看整块星盘</button>
+        <button type="button" class="tool-btn" id="q2ShowColored" aria-pressed="false">只高亮涂色部分</button>
+        <button type="button" class="tool-btn" id="q2ShowBlank" aria-pressed="false">只高亮空白部分</button>
+      </div>
+      <p class="widget-status" id="q2Status" aria-live="polite"></p>
+    </div>
+  </aside>
+  <fieldset class="choices" data-q="q2" data-group="0">
+    <legend>① 这位同学写得哪里不对？</legend>
+    <label><input type="radio" name="q2g0" value="0">这块星盘没有平均分，根本不能用分数表示</label>
+    <label><input type="radio" name="q2g0" value="1">把空白的那 1 份当成了涂色部分，而且“读作”里混进了数字</label>
+    <label><input type="radio" name="q2g0" value="2">写对了，涂色部分本来就是 1/6</label>
+  </fieldset>
+  <fieldset class="choices" data-q="q2" data-group="1">
+    <legend>② 涂色部分正确的写法和读法是哪一组？</legend>
+    <label><input type="radio" name="q2g1" value="0">写作 1/6，读作六分之一</label>
+    <label><input type="radio" name="q2g1" value="1">写作 5/6，读作五分之六</label>
+    <label><input type="radio" name="q2g1" value="2">写作 5/6，读作六分之五</label>
+  </fieldset>
+  <p class="fb" id="fb-q2" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q2">核对本题</button>
+    <button type="button" data-reset="q2">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q2" hidden><summary>看讲解</summary></details>
+</article>
+
+<!-- Q3 -->
+<article id="box-q3" class="qcard">
+  <span class="q-badge">第 3 题 · 多选查漏（比大小）</span>
+  <h2>3 · 同样大的星饼，哪几组比对了？（可多选）</h2>
+  <p>下面五组分数都是在<strong>同样大的一张饼</strong>里比较的。先用切饼器叠在一起试一试，再勾出<strong>全部正确</strong>的几组。</p>
+  <aside class="try" id="fig-q3">
+    <p class="note">✨ 选一组预设到切饼器里，或点「叠放比一比」，亲眼验证大小关系。</p>
+    <div class="try-stage">
+      <svg id="q3Svg" viewBox="0 0 340 148" width="340" role="img" aria-label="两张同样大的星饼分数对比图"></svg>
+      <div class="rowbtns" id="q3PresetBtns">
+        <button type="button" class="tool-btn" data-pair="1/3,1/6" aria-pressed="true">比 1/3 和 1/6</button>
+        <button type="button" class="tool-btn" data-pair="1/8,1/4" aria-pressed="false">比 1/8 和 1/4</button>
+        <button type="button" class="tool-btn" data-pair="4/7,6/7" aria-pressed="false">比 4/7 和 6/7</button>
+        <button type="button" class="tool-btn" data-pair="5/5,1/1" aria-pressed="false">看 5/5 和 1</button>
+        <button type="button" class="tool-btn" data-pair="2/9,5/9" aria-pressed="false">比 2/9 和 5/9</button>
+        <button type="button" class="tool-btn" id="q3StackToggle" aria-pressed="false">🔍 叠在一起比</button>
+      </div>
+      <p class="widget-status" id="q3Status" aria-live="polite"></p>
+    </div>
+  </aside>
+  <fieldset class="choices" data-q="q3" data-group="0" data-type="multi">
+    <legend>请勾出所有正确的式子（多选）</legend>
+    <label><input type="checkbox" name="q3g0" value="A">A. 1/3 ＞ 1/6</label>
+    <label><input type="checkbox" name="q3g0" value="B">B. 1/8 ＞ 1/4</label>
+    <label><input type="checkbox" name="q3g0" value="C">C. 4/7 ＜ 6/7</label>
+    <label><input type="checkbox" name="q3g0" value="D">D. 5/5 ＝ 1</label>
+    <label><input type="checkbox" name="q3g0" value="E">E. 2/9 ＞ 5/9</label>
+  </fieldset>
+  <p class="fb" id="fb-q3" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q3">核对本题</button>
+    <button type="button" data-reset="q3">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q3" hidden><summary>看讲解</summary></details>
+</article>
+
+<!-- Q4 -->
+<article id="box-q4" class="qcard">
+  <span class="q-badge">第 4 题 · 反例与二次等分</span>
+  <h2>4 · 整体不一样大？再对半切一次呢？</h2>
+  <p>先看看大披萨和小曲奇的对比，再试试把一根 3 等分的长条巧克力其中 1 大块<strong>再平均分成 2 小块</strong>。</p>
+  <aside class="try" id="fig-q4">
+    <p class="note">✨ 点「补齐等分虚线」看看：把 1/3 对半切开后，整根巧克力能切成几小块？</p>
+    <div class="try-stage">
+      <svg id="q4Svg" viewBox="0 0 340 116" width="340" role="img" aria-label="长条巧克力先平均分成3大块，再把右边1大块平分成2小块"></svg>
+      <div class="rowbtns">
+        <button type="button" class="tool-btn" id="q4SplitBtn" aria-pressed="false">补齐等分虚线</button>
+      </div>
+      <p class="widget-status" id="q4Status" aria-live="polite"></p>
+    </div>
+  </aside>
+  <fieldset class="choices" data-q="q4" data-group="0">
+    <legend>① 小乐吃了一整盒大披萨的 1/4，小雨吃了一块小曲奇的 1/2。哪句话说得对？</legend>
+    <label><input type="radio" name="q4g0" value="0">因为 1/2 ＞ 1/4，所以小雨一定比小乐吃得多</label>
+    <label><input type="radio" name="q4g0" value="1">披萨和曲奇原来的整体大小不同，不能只看 1/2 和 1/4 比多少</label>
+    <label><input type="radio" name="q4g0" value="2">两人吃得一定一样多</label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q4" data-group="1" data-type="num">
+    <legend>② 整根巧克力先平均分成 3 大块，再把其中 1 大块平均分成 2 小块，这 1 小块占整根的几分之一？</legend>
+    <label class="num-row"><span>占整根巧克力的 1 /</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="每小块占整根巧克力的分母"></label>
+  </fieldset>
+  <p class="fb" id="fb-q4" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q4">核对本题</button>
+    <button type="button" data-reset="q4">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q4" hidden><summary>看讲解</summary></details>
+</article>
+
+<!-- Q5 -->
+<article id="box-q5" class="qcard">
+  <span class="q-badge">第 5 题 · 图上直接动手拼图</span>
+  <h2>5 · 这一块蓝砖是整体的 1/5，把整块铺回来！</h2>
+  <p>阁楼储物间地板上亮着 1 块带金边的起点蓝砖，铜牌写着：<strong>“它是整块星光板的 1/5。”</strong>旁边挡着一只老木箱。请直接在下方方格图上点亮方砖，拼出一整块<strong>相连的星光板</strong>（形状不限，绕开木箱就行！），拼好后直接点「核对本题」。</p>
+  <aside class="try" id="fig-q5">
+    <p class="note">✨ 先想清楚“整块一共有几块”，再在方格上点一点铺砖（再点一次可取消）。</p>
+    <div class="try-stage">
+      <div class="tile-board-4" id="q5Board" role="grid" aria-label="4乘4星光方格地板"></div>
+      <div class="rowbtns">
+        <button type="button" class="tool-btn" id="q5DemoBtn" hidden>看一种拼法示范</button>
+      </div>
+      <p class="widget-status" id="q5Status" aria-live="polite"></p>
+    </div>
+  </aside>
+  <fieldset class="num-field" data-q="q5" data-group="0" data-type="grid" hidden>
+    <legend>方格铺砖结果</legend>
+  </fieldset>
+  <p class="fb" id="fb-q5" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q5">核对本题</button>
+    <button type="button" data-reset="q5">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q5" hidden><summary>看讲解</summary></details>
+</article>
+
+<!-- Q6 -->
+<article id="box-q6" class="qcard">
+  <span class="q-badge transfer">第 6 题 · 撤图独立算（生活新场景）</span>
+  <h2>6 · 切西瓜与分彩带</h2>
+  <p>现在把辅助图收起来，直接动脑筋想一想！</p>
+  <fieldset class="choices" data-q="q6" data-group="0">
+    <legend>① 妈妈把两个一模一样大的西瓜切开：第一个平均切成 6 块，第二个平均切成 8 块。小美从第一个拿 1 块，弟弟从第二个拿 1 块，谁拿到的那块更大？</legend>
+    <label><input type="radio" name="q6g0" value="0">小美拿的 1/6 更大</label>
+    <label><input type="radio" name="q6g0" value="1">弟弟拿的 1/8 更大</label>
+    <label><input type="radio" name="q6g0" value="2">两人拿的一样大</label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q6" data-group="1" data-type="num">
+    <legend>② 一根彩带平均剪成 7 段，先用去 2 段，又用去 3 段。一共用去了这根彩带的几分之七？</legend>
+    <label class="num-row"><span>一共用去了</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="一共用去彩带的分子"><span>/ 7</span></label>
+  </fieldset>
+  <p class="fb" id="fb-q6" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q6">核对本题</button>
+    <button type="button" data-reset="q6">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q6" hidden><summary>看讲解</summary></details>
+</article>
+
+<!-- Q7 -->
+<article id="box-q7" class="qcard">
+  <span class="q-badge transfer">第 7 题 · 撤图逆向推理</span>
+  <h2>7 · 脑海里还原整板巧克力与 3 米丝带</h2>
+  <p>继续不看图，仔细读清题目问的是什么！</p>
+  <fieldset class="num-field" data-q="q7" data-group="0" data-type="num">
+    <legend>① 小美掰下一块小正方形巧克力，爸爸说：“这一小块，正好是原来整板巧克力的 1/8。”原来一整板巧克力一共有多少块这样的小正方形？</legend>
+    <label class="num-row"><span>原来一整板一共有</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="原来一整板巧克力共有多少块"><span>块</span></label>
+  </fieldset>
+  <fieldset class="choices" data-q="q7" data-group="1">
+    <legend>② 一根长 3 米的丝带，平均剪成 4 段做书签。每一段占整根丝带的几分之几？</legend>
+    <label><input type="radio" name="q7g1" value="0">3/4</label>
+    <label><input type="radio" name="q7g1" value="1">1/3</label>
+    <label><input type="radio" name="q7g1" value="2">1/4</label>
+  </fieldset>
+  <p class="fb" id="fb-q7" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q7">核对本题</button>
+    <button type="button" data-reset="q7">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q7" hidden><summary>看讲解</summary></details>
+</article>
+
+<!-- Q8 -->
+<article id="box-q8" class="qcard">
+  <span class="q-badge review">第 8 题 · 复训回访（退位减法与进位乘法）</span>
+  <h2>8 · 清点钟塔零件小账</h2>
+  <p>钟塔重新敲响后，小美帮管理员核对两笔零件账。先在心里分清退位和进位，再把准确得数填进去。</p>
+  <fieldset class="num-field" data-q="q8" data-group="0" data-type="num">
+    <legend>① 仓库里原来有 420 颗黄铜螺丝，修齿轮用掉了 80 颗，还剩多少颗？</legend>
+    <label class="num-row"><span>420 － 80 ＝</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="420减80等于多少"><span>颗</span></label>
+  </fieldset>
+  <fieldset class="num-field" data-q="q8" data-group="1" data-type="num">
+    <legend>② 每个星光灯盒装 45 颗小星珠，装满 4 盒一共需要多少颗？</legend>
+    <label class="num-row"><span>45 × 4 ＝</span><input type="text" class="num-input" inputmode="numeric" autocomplete="off" aria-label="45乘4等于多少"><span>颗</span></label>
+  </fieldset>
+  <p class="fb" id="fb-q8" aria-live="polite"></p>
+  <div class="buttons">
+    <button type="button" class="primary" data-check="q8">核对本题</button>
+    <button type="button" data-reset="q8">重置本题</button>
+  </div>
+  <details class="ans" id="ans-q8" hidden><summary>看讲解</summary></details>
+</article>
+
+<footer>
+  <button type="button" class="primary" id="submit-work">交作业</button>
+  <a class="action" href="../star-clock/">回读绘本故事</a>
+  <a class="action" href="../index.html">返回目录</a>
+</footer>
+</main>
+<script src="../common/report.js"></script>
+<script src="../common/nav.js"></script>
+<script src="questions.js"></script>
+<script src="practice.js"></script>
+</body>
+</html>

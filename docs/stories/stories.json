@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 98,
-    "stories": 48,
-    "practices": 50
+    "items": 100,
+    "stories": 49,
+    "practices": 51
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "star-clock",
+      "type": "story",
+      "title": "发条钟塔的碎星拼图",
+      "date": "2026-12-09",
+      "path": "star-clock/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/star-clock/",
+      "desc": "雪后的老钟塔停摆在四点半。小美跟着发条猫头鹰嗒嗒闯过四道分数机关，在画册插图与动手拼格里弄懂几分之几、比大小与由 1/6 还原整体。",
+      "theme": "分数的初步认识进阶（绘本画册版）：几分之几与 4/4=1（辨析涂色 3/4 与空白 1/4）；同分子比较（1/4 vs 1/8 叠放与切饼）；整体相同前提（大铜锣 1/8 vs 小纽扣 1/2）与同分母比较（3/8 vs 5/8）；已知 1/6 绕石柱还原 6 块连通图形（同积异形）。",
+      "used_slug": "star-clock"
+    },
+    {
+      "id": "star-clock-lianxi",
+      "type": "practice",
+      "title": "发条钟塔的碎星拼图配套练习",
+      "date": "2026-12-09",
+      "path": "star-clock-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/star-clock-lianxi/",
+      "desc": "八题：彩灯填数、涂色与读法辨错、同大比大小多选、二次等分、动手拼 1/5 还原整体、无图迁移，加一道口算进退位复训回访。",
+      "total": 8,
+      "reportId": "star-clock-lianxi"
+    },
     {
       "id": "glass-garden",
       "type": "story",

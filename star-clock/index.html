@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+<title>发条钟塔的碎星拼图</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="book-bar">
+  <div class="book-bar-inner">
+    <div class="book-brand">
+      <span class="brand-badge" aria-hidden="true">✦</span>
+      <span>发条钟塔的碎星拼图</span>
+    </div>
+    <div class="bar-actions">
+      <button id="modeToggle" class="pill-btn active" type="button">📖 绘本翻页</button>
+      <button id="soundToggle" class="pill-btn" type="button">🔔 音效：开</button>
+    </div>
+  </div>
+  <div class="progress-strip">
+    <div class="chapter-dots" role="tablist" aria-label="章节导航">
+      <button class="chap-dot current" data-chap="1" type="button">第1章</button>
+      <button class="chap-dot" data-chap="2" type="button">第2章</button>
+      <button class="chap-dot" data-chap="3" type="button">第3章</button>
+      <button class="chap-dot" data-chap="4" type="button">第4章</button>
+    </div>
+    <div id="starCounter">已点亮星徽：<strong>0 / 4</strong></div>
+  </div>
+</header>
+
+<main id="book" class="book paged-mode">
+  <!-- Picture-Book Illustrated Cover -->
+  <section class="cover-card" aria-label="绘本封面">
+    <div class="cover-art zoomable" data-cap="雪后的街角老钟塔指针停在四点半，半掩的橡木门里透出琥珀暖光，发条猫头鹰嗒嗒正朝小美挥翅迎客。">
+      <img src="img/01-cover.webp" alt="雪夜暮色中停在四点半的老钟塔，小美站在半掩透出暖光的木门前张望，铜灯架上的发条猫头鹰挥动翅膀迎接。" />
+      <span class="zoom-hint">🔍 点图放大</span>
+    </div>
+    <div class="cover-body">
+      <div class="cover-tag">三年级数学互动绘本 · 分数的初步认识</div>
+      <h1>发条钟塔的碎星拼图</h1>
+      <p class="cover-lead">雪后的老钟塔停摆在四点半。小美跟着发条猫头鹰嗒嗒推开暖光木门——只有亲手解开四道奇怪的分数机关，顶楼的八音盒星穹才会重新转起来。</p>
+      <div class="cover-meta">
+        <div class="meta-pills">
+          <span>🖼️ 7 幅连贯手绘插画</span>
+          <span>🧩 4 道可动手数学机关</span>
+        </div>
+        <button class="start-btn" data-goto="1" type="button">推开木门 · 第 1 章 →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 1 -->
+  <article class="chapter active" id="chap-1" data-chap="1">
+    <div class="chap-header">
+      <span class="chap-capsule">第 1 / 4 章</span>
+      <span class="badge-status" id="status-1">☆ 机关待解开</span>
+    </div>
+    <h2 class="chap-title">一　亮着三格却锁住的彩琉璃门</h2>
+
+    <p class="story-p">推开半掩的橡木门，门廊里暖烘烘的。发条猫头鹰嗒嗒拍拍带齿轮的小翅膀：“嘀嗒！发条松了，塔顶的星穹转不动啦。小美，你能帮我闯过这几道老机关吗？”</p>
+    <p class="story-p">挡在最前面的，是一扇雕着藤蔓的彩琉璃门。正中央的正方形发光晶板，被细铜丝严严实实地<strong>平均分成了 4 块</strong>。小美伸手一拍，三块亮起暖金光，只剩右下角一块暗着。</p>
+    <div class="quote-callout">铜牌上的提示：“请拨出亮着的部分，占整块晶板的几分之几。”</div>
+
+    <figure class="illus-figure">
+      <div class="illus-wrap zoomable" data-cap="彩琉璃门上 4 块同样大的晶格亮着 3 块、暗着 1 块，小美伸手去拨黄铜密码盘，嗒嗒蹲在铜灯架上看着她。">
+        <img src="img/02-ch1-door.webp" alt="小美在彩琉璃门前拨动黄铜密码盘，门上四等分晶板亮着三格、暗着一格，发条猫头鹰蹲在右侧铜灯架上。" />
+        <span class="zoom-hint">🔍 点图放大</span>
+      </div>
+      <figcaption class="illus-caption">图 1 · 整块晶板平均分成 4 格，亮着 3 格、暗着 1 格——该拨 1/4 还是 3/4？</figcaption>
+    </figure>
+
+    <p class="story-p">小美一眼瞟见边上留着 1 块暗格，顺手就把密码盘拨到了 <strong>1/4</strong>——“嗡！”铜门闷闷响了一声，门闩纹丝不动。</p>
+    <p class="story-p">嗒嗒歪着金属小脑袋眨眨眼：“再看清铜牌问的是哪一部分哟。”</p>
+
+    <section class="widget" aria-label="彩琉璃门密码盘互动机关">
+      <div class="widget-prompt">✨ 先猜一猜，再动手试</div>
+      <h3 class="widget-title">机关一：点一点发光晶格，帮小美拨对黄铜密码盘</h3>
+      <div class="widget-stage">
+        <div class="glass-grid" id="glassGrid" role="group" aria-label="四等分发光晶板">
+          <button class="glass-cell lit" data-idx="0" type="button" aria-pressed="true">1/4</button>
+          <button class="glass-cell lit" data-idx="1" type="button" aria-pressed="true">1/4</button>
+          <button class="glass-cell lit" data-idx="2" type="button" aria-pressed="true">1/4</button>
+          <button class="glass-cell dark" data-idx="3" type="button" aria-pressed="false">暗格</button>
+        </div>
+        <div class="stage-meta" id="glassMeta">整块平均分成 <strong>4</strong> 格：亮着 <strong>3</strong> 格，暗着 <strong>1</strong> 格。（点上方方格还能开关灯哦）</div>
+        <div class="btn-row" id="dialButtons">
+          <button class="act-btn" data-val="1" type="button">拨到 1/4</button>
+          <button class="act-btn" data-val="2" type="button">拨到 2/4</button>
+          <button class="act-btn" data-val="3" type="button">拨到 3/4</button>
+          <button class="act-btn" data-val="4" type="button">拨到 4/4</button>
+        </div>
+        <div class="feedback" id="fb1"></div>
+      </div>
+    </section>
+
+    <p class="story-p">小美“噗嗤”笑出声：“哎呀！<strong>暗着的那 1 块</strong>才是 1/4，可人家问的是<strong>亮着的部分</strong>！1 个 1/4、2 个 1/4、3 个 1/4——合在一起就是<strong>四分之三（3/4）</strong>！”</p>
+    <p class="story-p">铜门“咔嗒”弹开了。临进门前，她顺手把最后一块暗格也点亮——四块全亮，小灯跳出 <strong>4/4 ＝ 1</strong>！</p>
+
+    <div class="insight-box">
+      <div class="insight-label">小美的发现</div>
+      <div>几分之几，就是<strong>数清楚取了几个“几分之一”</strong>。4 份里亮 3 份是 3/4；要是 4 份全亮满，<strong>4/4 ＝ 1</strong>，就变回完整的一整块啦！</div>
+    </div>
+
+    <div class="chap-nav">
+      <button class="nav-btn" type="button" disabled>← 上一章</button>
+      <button class="nav-btn next" data-goto="2" type="button">翻到第 2 章 →</button>
+    </div>
+  </article>
+
+  <!-- CHAPTER 2 -->
+  <article class="chapter" id="chap-2" data-chap="2">
+    <div class="chap-header">
+      <span class="chap-capsule">第 2 / 4 章</span>
+      <span class="badge-status" id="status-2">☆ 机关待解开</span>
+    </div>
+    <h2 class="chap-title">二　凹槽里晃荡的小块星饼</h2>
+
+    <p class="story-p">门后是一条悬在深蓝星空里的廊桥，正中央断开了。石台上摆着两块<strong>一模一样大</strong>的圆形蜂蜜星饼，中间闪着一道扇形能量凹槽。</p>
+    <p class="story-p">“从左右两块一样大的星饼里，<strong>选出更大的一块碎片</strong>放进凹槽，光桥就能接起来！”嗒嗒说。</p>
+
+    <figure class="illus-figure">
+      <div class="illus-wrap zoomable" data-cap="星光断桥前的石台上，左边蜂蜜星饼平均切成 4 块，右边同样大的星饼平均切成 8 块，正中间有一个发光扇形凹槽。">
+        <img src="img/03-ch2-bridge.webp" alt="深蓝星空断桥前，小美在石台边比较两块同样大的蜂蜜星饼，左边平分四份，右边平分八份，中间有发光凹槽。" />
+        <span class="zoom-hint">🔍 点图放大</span>
+      </div>
+      <figcaption class="illus-caption">图 2 · 两块同样大的星饼：左饼平分 4 份（1/4），右饼平分 8 份（1/8），哪一块更大？</figcaption>
+    </figure>
+
+    <p class="story-p">“8 比 4 大那么多，<strong>1/8</strong> 肯定比 <strong>1/4</strong> 大！”小美捏起右边那块 1/8 放进凹槽——可饼片在槽底空荡荡地晃了两下，断桥滋滋闪了两颗火星又暗了下去。</p>
+    <p class="story-p">“咦？怎么填不满呀？”嗒嗒笑着推过左边的 1/4：“别光看数字，把两块叠在一起比一比嘛！”</p>
+
+    <section class="widget" aria-label="星饼断桥比较互动机关">
+      <div class="widget-prompt">✨ 先猜一猜，再动手试</div>
+      <h3 class="widget-title">机关二：把星饼放进凹槽，再叠在一起或自己切切看</h3>
+      <div class="widget-stage">
+        <svg id="pieSvg" viewBox="0 0 360 190" width="100%" style="max-width:360px;height:auto;" role="img" aria-label="两块相同大小的星饼与发光扇形凹槽">
+          <g transform="translate(76, 86)">
+            <circle r="54" fill="#FFF3D6" stroke="#C58B32" stroke-width="2.2" />
+            <line x1="-54" y1="0" x2="54" y2="0" stroke="#C58B32" stroke-width="1.6" />
+            <line x1="0" y1="-54" x2="0" y2="54" stroke="#C58B32" stroke-width="1.6" />
+            <path d="M 0 0 L 0 -54 A 54 54 0 0 1 54 0 Z" fill="#F6B84C" stroke="#9B6215" stroke-width="2" />
+            <text x="0" y="76" text-anchor="middle" font-size="13" font-weight="700" fill="#1E2B45">左饼：平分 4 份 (1/4)</text>
+          </g>
+          <g transform="translate(180, 122)">
+            <rect x="-36" y="-82" width="72" height="92" rx="12" fill="#1E2B45" stroke="#E8C070" stroke-width="2" />
+            <text x="0" y="-65" text-anchor="middle" font-size="11" fill="#FFE4A3" font-weight="700">能量凹槽</text>
+            <g transform="translate(-26, -6)">
+              <path d="M 0 0 L 0 -50 A 50 50 0 0 1 50 0 Z" fill="rgba(255,224,140,0.16)" stroke="#FFE4A3" stroke-width="2" stroke-dasharray="4 3" />
+              <g id="slotFill"></g>
+            </g>
+          </g>
+          <g transform="translate(284, 86)">
+            <circle r="54" fill="#FFF3D6" stroke="#C58B32" stroke-width="2.2" />
+            <line x1="-54" y1="0" x2="54" y2="0" stroke="#C58B32" stroke-width="1.4" />
+            <line x1="0" y1="-54" x2="0" y2="54" stroke="#C58B32" stroke-width="1.4" />
+            <line x1="-38.2" y1="-38.2" x2="38.2" y2="38.2" stroke="#C58B32" stroke-width="1.4" />
+            <line x1="38.2" y1="-38.2" x2="-38.2" y2="38.2" stroke="#C58B32" stroke-width="1.4" />
+            <path d="M 0 0 L 0 -54 A 54 54 0 0 1 38.18 -38.18 Z" fill="#5BA5E8" stroke="#1F5388" stroke-width="2" />
+            <text x="0" y="76" text-anchor="middle" font-size="13" font-weight="700" fill="#1E2B45">右饼：平分 8 份 (1/8)</text>
+          </g>
+        </svg>
+
+        <div class="btn-row">
+          <button class="act-btn" id="try18Btn" type="button">放入右边 1/8</button>
+          <button class="act-btn" id="try14Btn" type="button">放入左边 1/4</button>
+          <button class="act-btn soft" id="stackBtn" type="button">🔍 叠在一起比一比</button>
+        </div>
+
+        <div style="width:100%;border-top:1px dashed #E5D7BE;padding-top:10px;text-align:center;">
+          <div style="font-size:13.5px;color:var(--ink-muted);margin-bottom:6px;">动手切切看：同样大的饼，切得份数越多，每 1 份会怎样？</div>
+          <div class="btn-row" id="cutButtons">
+            <button class="act-btn soft" data-n="2" type="button">平分 2 份 (1/2)</button>
+            <button class="act-btn soft selected" data-n="4" type="button">平分 4 份 (1/4)</button>
+            <button class="act-btn soft" data-n="6" type="button">平分 6 份 (1/6)</button>
+            <button class="act-btn soft" data-n="8" type="button">平分 8 份 (1/8)</button>
+          </div>
+          <div style="margin-top:8px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">
+            <svg id="cutSvg" viewBox="0 0 110 110" width="96" height="96"></svg>
+            <div id="cutNote" style="font-size:14px;color:var(--navy);text-align:left;max-width:220px;"></div>
+          </div>
+        </div>
+        <div class="feedback" id="fb2"></div>
+      </div>
+    </section>
+
+    <p class="story-p">两块一叠，答案藏不住了——<strong>2 块 1/8 拼在一起才刚好盖住 1 块 1/4</strong>！小美把大大的 1/4 放进凹槽，暖金光桥“唰”地稳稳接上对岸。</p>
+
+    <div class="insight-box">
+      <div class="insight-label">小美的发现</div>
+      <div>同样大的东西，都只拿 1 份时，<strong>平均分的份数越多，每一份切得越碎、反而越小</strong>！所以 <strong>1/2 ＞ 1/4 ＞ 1/6 ＞ 1/8</strong>。</div>
+    </div>
+
+    <div class="chap-nav">
+      <button class="nav-btn" data-goto="1" type="button">← 回到第 1 章</button>
+      <button class="nav-btn next" data-goto="3" type="button">翻到第 3 章 →</button>
+    </div>
+  </article>
+
+  <!-- CHAPTER 3 -->
+  <article class="chapter" id="chap-3" data-chap="3">
+    <div class="chap-header">
+      <span class="chap-capsule">第 3 / 4 章</span>
+      <span class="badge-status" id="status-3">☆ 机关待解开</span>
+    </div>
+    <h2 class="chap-title">三　铜锣饼和纽扣饼的玩笑</h2>
+
+    <p class="story-p">走过光桥，旋转木梯旁立着一架黄铜天平。嗒嗒调皮地拍拍翅膀，在左右托盘里变出两块星饼，考小美哪边更重：</p>
+    <p class="story-p">左边，是从<strong>大铜锣那么宽的巨型星饼</strong>上切下来的 <strong>1/8</strong>；右边，是从<strong>大衣纽扣那么小的迷你星饼</strong>上切下来的 <strong>1/2</strong>！</p>
+
+    <figure class="illus-figure">
+      <div class="illus-wrap zoomable" data-cap="黄铜天平上出现了搞笑的反差：左盘巨型铜锣星饼的 1/8 沉沉压低天平，右盘迷你纽扣星饼的 1/2 只有指甲盖那么小！">
+        <img src="img/04-ch3-gong-vs-button.webp" alt="黄铜天平上，左盘放着一大块巨型铜锣星饼的八分之一沉沉压低，右盘放着指甲盖大小的迷你纽扣星饼二分之一，小美笑着停住了手。" />
+        <span class="zoom-hint">🔍 点图放大</span>
+      </div>
+      <figcaption class="illus-caption">图 3 · 大铜锣的 1/8 遇上小纽扣的 1/2——光看数字“1/2 ＞ 1/8”还灵吗？</figcaption>
+    </figure>
+
+    <p class="story-p">小美刚脱口说出“1/2 大”，手却在半空笑得停住了：“哈哈，你这是逗我呢！大铜锣的 1/8 比我巴掌还宽，当然比小纽扣的 1/2 重得多！”</p>
+
+    <section class="widget" aria-label="铜锣饼和纽扣饼天平小实验">
+      <div class="widget-prompt">✨ 先破嗒嗒的小玩笑</div>
+      <h3 class="widget-title">机关 3A：猜猜天平会往哪一边沉下去？</h3>
+      <div class="widget-stage">
+        <svg viewBox="0 0 360 175" width="100%" style="max-width:340px;height:auto;" role="img" aria-label="大铜锣八分之一与小纽扣二分之一天平">
+          <rect x="132" y="158" width="96" height="9" rx="4.5" fill="#9A6D29" />
+          <path d="M 164 158 L 172 138 L 188 138 L 196 158 Z" fill="#C49240" />
+          <rect x="175" y="36" width="10" height="104" rx="4" fill="#B8832E" />
+          <circle cx="180" cy="34" r="7.5" fill="#E8C070" stroke="#8C5D18" stroke-width="2" />
+          <g id="beamA" style="transition: transform 0.6s cubic-bezier(.34,1.4,.64,1); transform-origin: 180px 44px;">
+            <rect x="64" y="40" width="232" height="8" rx="4" fill="#D4A24C" stroke="#8C5D18" stroke-width="1.5" />
+            <g id="panAL" style="transition: transform 0.6s cubic-bezier(.34,1.4,.64,1); transform-origin: 76px 44px;">
+              <line x1="76" y1="46" x2="48" y2="106" stroke="#9A6D29" stroke-width="1.8" />
+              <line x1="76" y1="46" x2="104" y2="106" stroke="#9A6D29" stroke-width="1.8" />
+              <path d="M 38 106 Q 76 126 114 106 Z" fill="#C9963F" stroke="#7E5314" stroke-width="1.8" />
+              <g transform="translate(76, 102)">
+                <path d="M -22 0 L -22 -42 A 44 44 0 0 1 16 -26 Z" fill="#F2B142" stroke="#8C5312" stroke-width="2" />
+                <text x="0" y="28" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E2B45">大铜锣的 1/8</text>
+              </g>
+            </g>
+            <g id="panAR" style="transition: transform 0.6s cubic-bezier(.34,1.4,.64,1); transform-origin: 284px 44px;">
+              <line x1="284" y1="46" x2="256" y2="106" stroke="#9A6D29" stroke-width="1.8" />
+              <line x1="284" y1="46" x2="312" y2="106" stroke="#9A6D29" stroke-width="1.8" />
+              <path d="M 246 106 Q 284 126 322 106 Z" fill="#C9963F" stroke="#7E5314" stroke-width="1.8" />
+              <g transform="translate(284, 102)">
+                <path d="M -10 -4 A 10 10 0 0 1 10 -4 Z" fill="#5BA5E8" stroke="#1E4F80" stroke-width="1.8" />
+                <text x="0" y="28" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E2B45">小纽扣的 1/2</text>
+              </g>
+            </g>
+          </g>
+        </svg>
+        <div class="btn-row">
+          <button class="act-btn" id="guessGongLeft" type="button">左边（铜锣的 1/8）更重</button>
+          <button class="act-btn" id="guessBtnRight" type="button">右边（纽扣的 1/2）更重</button>
+        </div>
+        <div class="feedback" id="fb3a"></div>
+      </div>
+    </section>
+
+    <p class="story-p">嗒嗒笑得齿轮咯咯响，翅膀一挥，把两盘换成了从<strong>一模一样大的星饼</strong>上切下来的小块——两边都平均切成了 8 份，左盘摆着 <strong>3 份（3/8）</strong>，右盘摆着 <strong>5 份（5/8）</strong>。</p>
+
+    <figure class="illus-figure">
+      <div class="illus-wrap zoomable" data-cap="换成两张同样大、都平分成 8 份的星饼后，左盘放着 3/8，右盘放着 5/8，右盘稳稳沉了下去。">
+        <img src="img/05-ch3-scale-eighths.webp" alt="黄铜天平上换成同样大的八等分星饼，左盘三块、右盘五块，右盘稳稳压下，小美开心指向答案。" />
+        <span class="zoom-hint">🔍 点图放大</span>
+      </div>
+      <figcaption class="illus-caption">图 4 · 整体一样大、每小份都是 1/8：3 份和 5 份，一眼就能分出高下！</figcaption>
+    </figure>
+
+    <section class="widget" aria-label="同分母分数天平互动机关">
+      <div class="widget-prompt">✨ 自由增减份数，看天平怎么歪</div>
+      <h3 class="widget-title">机关 3B：调一调两盘的 1/8 份数，按下更重一边的铜钮</h3>
+      <div class="widget-stage">
+        <svg viewBox="0 0 360 185" width="100%" style="max-width:350px;height:auto;" role="img" aria-label="同大八等分星饼天平">
+          <rect x="132" y="166" width="96" height="10" rx="5" fill="#9A6D29" />
+          <path d="M 164 166 L 172 144 L 188 144 L 196 166 Z" fill="#C49240" />
+          <rect x="175" y="40" width="10" height="108" rx="4" fill="#B8832E" />
+          <circle cx="180" cy="38" r="8" fill="#E8C070" stroke="#8C5D18" stroke-width="2" />
+          <g id="beamB" style="transition: transform 0.6s cubic-bezier(.34,1.4,.64,1); transform-origin: 180px 50px;">
+            <rect x="64" y="46" width="232" height="8" rx="4" fill="#D4A24C" stroke="#8C5D18" stroke-width="1.5" />
+            <g id="panBL" style="transition: transform 0.6s cubic-bezier(.34,1.4,.64,1); transform-origin: 76px 50px;">
+              <line x1="76" y1="52" x2="48" y2="112" stroke="#9A6D29" stroke-width="1.8" />
+              <line x1="76" y1="52" x2="104" y2="112" stroke="#9A6D29" stroke-width="1.8" />
+              <path d="M 38 112 Q 76 132 114 112 Z" fill="#C9963F" stroke="#7E5314" stroke-width="1.8" />
+              <g id="panBLContent" transform="translate(76, 108)"></g>
+            </g>
+            <g id="panBR" style="transition: transform 0.6s cubic-bezier(.34,1.4,.64,1); transform-origin: 284px 50px;">
+              <line x1="284" y1="52" x2="256" y2="112" stroke="#9A6D29" stroke-width="1.8" />
+              <line x1="284" y1="52" x2="312" y2="112" stroke="#9A6D29" stroke-width="1.8" />
+              <path d="M 246 112 Q 284 132 322 112 Z" fill="#C9963F" stroke="#7E5314" stroke-width="1.8" />
+              <g id="panBRContent" transform="translate(284, 108)"></g>
+            </g>
+          </g>
+        </svg>
+
+        <div class="btn-row">
+          <span style="font-size:14px;font-weight:700;color:var(--navy);align-self:center;">左盘：</span>
+          <button class="act-btn soft" id="leftMinus" type="button">− 1份</button>
+          <strong id="leftFracTxt" style="align-self:center;min-width:34px;text-align:center;color:var(--brass);">3/8</strong>
+          <button class="act-btn soft" id="leftPlus" type="button">+ 1份</button>
+          <span style="width:8px;"></span>
+          <span style="font-size:14px;font-weight:700;color:var(--navy);align-self:center;">右盘：</span>
+          <button class="act-btn soft" id="rightMinus" type="button">− 1份</button>
+          <strong id="rightFracTxt" style="align-self:center;min-width:34px;text-align:center;color:var(--star-blue);">5/8</strong>
+          <button class="act-btn soft" id="rightPlus" type="button">+ 1份</button>
+        </div>
+        <div class="btn-row">
+          <button class="act-btn primary" id="pressHeavierBtn" type="button">按下更重一边的铜钮（3/8 vs 5/8）</button>
+        </div>
+        <div class="feedback" id="fb3b"></div>
+      </div>
+    </section>
+
+    <div class="insight-box">
+      <div class="insight-label">小美的发现</div>
+      <div>比分数大小，<strong>第一步先看整体一不一样大</strong>！整体一样大时：都拿 1 份，分得越碎越小（1/2 ＞ 1/8）；切得一样碎，拿的份数越多就越大（<strong>5/8 ＞ 3/8</strong>）。</div>
+    </div>
+
+    <div class="chap-nav">
+      <button class="nav-btn" data-goto="2" type="button">← 回到第 2 章</button>
+      <button class="nav-btn next" data-goto="4" type="button">翻到第 4 章 →</button>
+    </div>
+  </article>
+
+  <!-- CHAPTER 4 -->
+  <article class="chapter" id="chap-4" data-chap="4">
+    <div class="chap-header">
+      <span class="chap-capsule">第 4 / 4 章</span>
+      <span class="badge-status" id="status-4">☆ 机关待解开</span>
+    </div>
+    <h2 class="chap-title">四　被石柱挡住的第六块方砖</h2>
+
+    <p class="story-p">爬上旋转木梯，顶楼的星穹屋顶挂满了静静悬着的黄铜星星。地板正中孤零零亮着<strong>一块冰蓝方砖</strong>，旁边立着最后一块铜牌：</p>
+    <div class="quote-callout">“这一块小方砖，是一整块星光板的 1/6。请把整块星光板铺回来。”</div>
+
+    <p class="story-p">“它是整块板的 <strong>1/6</strong>，意思就是整块板一共有 <strong>6 块</strong>这样大的方砖！”小美想摆个 2×3 的长方形，可“咚”地撞上了屋子中央的老石柱！</p>
+    <p class="story-p">嗒嗒点点铜牌：“铜牌上写了必须是长方形吗？”小美豁然开朗——她把蓝方砖绕着石柱拐了个弯，横着 4 块、竖着 2 块，拼成一把漂亮的 L 形，不多不少正好 <strong>6 块</strong>！</p>
+
+    <figure class="illus-figure">
+      <div class="illus-wrap zoomable" data-cap="顶楼阁楼里，地上绕开老石柱已经连着铺好了 5 块冰蓝方砖，小美正把最后第 6 块稳稳放进 L 形空位。">
+        <img src="img/06-ch4-six-tiles.webp" alt="钟塔顶楼阁楼挂满黄铜星星，中央老石柱旁地上正好排着五块冰蓝发光方砖，小美微笑着放下第六块拼成L形，猫头鹰在木凳上观看。" />
+        <span class="zoom-hint">🔍 点图放大</span>
+      </div>
+      <figcaption class="illus-caption">图 5 · 伸手数一数：地上 5 块加上小美手里第 6 块——绕开石柱拼成 L 形，原来那 1 块照样是整块板的 1/6！</figcaption>
+    </figure>
+
+    <section class="widget" aria-label="星光地板 1/6 还原拼图机关">
+      <div class="widget-prompt">✨ 轮到你来设计形状啦</div>
+      <h3 class="widget-title">机关四：绕开老石柱，拼出 6 块相连的星光板（形状不限！）</h3>
+      <div class="widget-stage">
+        <div class="stage-meta" id="tileCounter">已铺亮：<strong>1</strong> / 6 块（还差 <strong>5</strong> 块）</div>
+        <div class="tile-board" id="tileBoard" role="grid" aria-label="5列4行星光方格地板"></div>
+        <div class="btn-row">
+          <button class="act-btn primary" id="checkTilesBtn" type="button">通电试一试！</button>
+          <button class="act-btn soft" id="resetTilesBtn" type="button">清空重拼</button>
+          <button class="act-btn soft" id="demoShapeBtn" type="button">换种拼法参考</button>
+        </div>
+        <div class="feedback" id="fb4"></div>
+      </div>
+    </section>
+
+    <p class="story-p">最后一块蓝砖落进格子里，“叮咚——”八音盒的清亮旋律瞬间充满阁楼！粗大的黄铜发条重新转动，大钟“当、当、当、当、当”敲响了迟到的五点钟声。</p>
+
+    <figure class="illus-figure">
+      <div class="illus-wrap zoomable" data-cap="暖金晚霞铺满雪后的街角，老钟塔指针走到了五点并飘起星光，围巾别着黄铜星徽的小美蹦跳着挥手告别。">
+        <img src="img/07-epilogue.webp" alt="暖金晚霞下的雪夜街角老钟塔，钟面指向五点并闪耀星光，小美围巾上别着星徽开心回头挥手，发条猫头鹰在塔窗挥翅道别。" />
+        <span class="zoom-hint">🔍 点图放大</span>
+      </div>
+      <figcaption class="illus-caption">图 6 · 指针回到五点，星光重新转动！今天晚饭前，小美还要拿披萨考考爸爸妈妈呢。</figcaption>
+    </figure>
+
+    <div class="insight-box">
+      <div class="insight-label">小美的发现</div>
+      <div>已知一小块是整体的 <strong>1/6</strong>，反过来还原整体时，<strong>形状可以千变万化（同积异形）</strong>——只要把同样大小的 6 块连成一个整体，原来那 1 块就稳稳占着整体的 1/6！</div>
+    </div>
+
+    <div class="celebrate-box" id="celebrateBox">
+      <div style="font-size:19px;font-weight:800;margin-bottom:6px;">✦ 恭喜！四枚发条星徽全部点亮 ✦</div>
+      <div style="font-size:14.5px;color:#F5E2B8;">老钟塔的八音盒星穹重新转起来啦！你和小美一起闯过了全部四道分数机关。</div>
+    </div>
+
+    <details class="chat-card">
+      <summary>💬 读完聊一句（饭桌或散步时的生活延伸）</summary>
+      <div class="chat-body">
+        下次切西瓜、分披萨或者掰排块巧克力时，可以随口聊聊：把同一块披萨平均分给 4 个人还是 8 个人，每人拿到的是几分之一？变大了还是变小了？如果只给你看其中一小块巧克力，告诉你它是整块的 <strong>1/5</strong>，原来的整块可能长成哪些不一样的形状呢？
+      </div>
+    </details>
+
+    <div class="practice-cta">
+      <a class="nav-btn next" href="../star-clock-lianxi/">📝 读完去做配套练习（8 道题）→</a>
+    </div>
+
+    <div class="chap-nav">
+      <button class="nav-btn" data-goto="3" type="button">← 回到第 3 章</button>
+      <button class="nav-btn next" data-goto="1" type="button">↺ 回到第 1 章重读</button>
+    </div>
+  </article>
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="插画大图预览">
+  <img id="lightboxImg" src="" alt="" />
+  <div class="lightbox-cap" id="lightboxCap"></div>
+</div>
+
+<script src="../common/nav.js"></script>
+<script src="story.js"></script>
+</body>
+</html>
