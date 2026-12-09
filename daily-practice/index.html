@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<title>每日一练 · 三年级上册数学</title>
+<link rel="stylesheet" href="../common/play.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dp-wrap">
+  <header class="dp-hero">
+    <div class="dp-hero-top">
+      <span class="dp-kicker">📅 三年级上册 · 数学课外专项</span>
+      <span class="dp-streak" id="dpStreak">🏅 已打卡 0 / 60 天 · 累计做对 0 题</span>
+    </div>
+    <h1>每日一练</h1>
+    <p>60 天完整混搭打卡（每天 18 题，覆盖 5 大类）＋ 960 题专项题库 ＋ 自动错题本 ＋ 6 天晨读晚默公式卡。支持逐题核对与整页批量核对；空白不算错，首错给提示，两错看讲解。</p>
+  </header>
+
+  <nav class="dp-tabs" role="tablist" aria-label="每日一练分类">
+    <button type="button" class="dp-tab active" data-tab="today">📅 今日打卡 (18题)</button>
+    <button type="button" class="dp-tab" data-tab="calc">🔢 计算基本功</button>
+    <button type="button" class="dp-tab" data-tab="struct">🌿 混合运算结构</button>
+    <button type="button" class="dp-tab" data-tab="unit">📏 单位换算</button>
+    <button type="button" class="dp-tab" data-tab="geo">📐 线与角</button>
+    <button type="button" class="dp-tab" data-tab="word">🧩 解决问题</button>
+    <button type="button" class="dp-tab" data-tab="formula">🌅 公式晨读卡</button>
+    <button type="button" class="dp-tab" data-tab="wrong">📕 我的错题本<span class="tab-count" id="wrongTabCount" style="display:none;">0</span></button>
+  </nav>
+
+  <main id="dpContent" aria-live="polite"></main>
+
+  <footer class="dp-footer">
+    <div style="display:flex;gap:10px;flex-wrap:wrap;"><button type="button" class="btn primary" id="submitWorkBtn">交作业</button><a class="btn" href="../index.html" style="text-decoration:none;">🏠 返回数学课件总目录</a></div>
+    <span style="font-size:13.5px;color:#6C5B47;">全部 960 题均已完成自动重算验算与错印校对</span>
+  </footer>
+  
+</div>
+<script src="../common/report.js"></script>
+<script src="../common/nav.js"></script>
+<script src="bank.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

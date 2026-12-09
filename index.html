@@ -280,6 +280,11 @@
     box-shadow: 0 2px 0 #d97b00;
   }
 
+  .guide-daily {
+    background: #1e2b45;
+    color: #ffe4a3;
+  }
+
   .guide-btn:active {
     transform: translateY(2px);
     box-shadow: 0 0 0 #e0a800;
@@ -614,6 +619,7 @@
 <nav class="home-bar" aria-label="快速开始">
   <a class="guide-btn guide-story" href="#stories">📖 读故事</a>
   <a class="guide-btn guide-practice" href="#practice">✏️ 做练习</a>
+  <a class="guide-btn guide-daily" href="#daily">📅 每日一练</a>
   <button type="button" class="guide-btn guide-reload" id="reloadHome">🔄 刷新</button>
   <p class="sum-line" id="sumLine">练习星还没点亮</p>
 </nav>
@@ -641,6 +647,103 @@
   </section>
 
   <main class="catalog">
+    <section class="section" id="daily" aria-labelledby="dailyTitle">
+      <div class="section-head">
+        <h2 id="dailyTitle">每日一练</h2>
+        <span class="count">8 个入口</span>
+      </div>
+      <div class="deck">
+      <a class="card" href="daily-practice/#today" aria-label="每日一练：60 天完整打卡（18 题/天）">
+        <div class="cover tone-a">
+          <span class="cover-emoji" aria-hidden="true">📅</span>
+          <span class="cover-kind">每日一练</span>
+        </div>
+        <div class="card-body">
+          <h3>60 天完整打卡（18 题/天）</h3>
+          <time class="date" datetime="2026-12-09">2026-12-09</time>
+          <p class="desc">每天 18 题，覆盖 5 大类。</p>
+        </div>
+      </a>
+      <a class="card" href="daily-practice/#calc" aria-label="每日一练：计算基本功（600 题）">
+        <div class="cover tone-b">
+          <span class="cover-emoji" aria-hidden="true">🔢</span>
+          <span class="cover-kind">每日一练</span>
+        </div>
+        <div class="card-body">
+          <h3>计算基本功（600 题）</h3>
+          <time class="date" datetime="2026-12-09">2026-12-09</time>
+          <p class="desc">混合运算口算 360 + 三位数竖式 120 + 加减混合 120</p>
+        </div>
+      </a>
+      <a class="card" href="daily-practice/#struct" aria-label="每日一练：混合运算结构（120 题）">
+        <div class="cover tone-c">
+          <span class="cover-emoji" aria-hidden="true">🌿</span>
+          <span class="cover-kind">每日一练</span>
+        </div>
+        <div class="card-body">
+          <h3>混合运算结构（120 题）</h3>
+          <time class="date" datetime="2026-12-09">2026-12-09</time>
+          <p class="desc">树杈型 30 + 二合一 36 + 表格型 24 + 看图列算式 30</p>
+        </div>
+      </a>
+      <a class="card" href="daily-practice/#unit" aria-label="每日一练：单位换算（160 题）">
+        <div class="cover tone-d">
+          <span class="cover-emoji" aria-hidden="true">📏</span>
+          <span class="cover-kind">每日一练</span>
+        </div>
+        <div class="card-body">
+          <h3>单位换算（160 题）</h3>
+          <time class="date" datetime="2026-12-09">2026-12-09</time>
+          <p class="desc">长度/质量/时间/跨单位加减各 40 题</p>
+        </div>
+      </a>
+      <a class="card" href="daily-practice/#geo" aria-label="每日一练：线与角（40 题）">
+        <div class="cover tone-e">
+          <span class="cover-emoji" aria-hidden="true">📐</span>
+          <span class="cover-kind">每日一练</span>
+        </div>
+        <div class="card-body">
+          <h3>线与角（40 题）</h3>
+          <time class="date" datetime="2026-12-09">2026-12-09</time>
+          <p class="desc">11 重难考点 + 6 道点子图互动画角</p>
+        </div>
+      </a>
+      <a class="card" href="daily-practice/#word" aria-label="每日一练：解决问题（40 题）">
+        <div class="cover tone-a">
+          <span class="cover-emoji" aria-hidden="true">🧩</span>
+          <span class="cover-kind">每日一练</span>
+        </div>
+        <div class="card-body">
+          <h3>解决问题（40 题）</h3>
+          <time class="date" datetime="2026-12-09">2026-12-09</time>
+          <p class="desc">估算、归一归总、分数应用、重叠推理</p>
+        </div>
+      </a>
+      <a class="card" href="daily-practice/#formula" aria-label="每日一练：公式晨读晚默卡（6 天）">
+        <div class="cover tone-b">
+          <span class="cover-emoji" aria-hidden="true">🌅</span>
+          <span class="cover-kind">每日一练</span>
+        </div>
+        <div class="card-body">
+          <h3>公式晨读晚默卡（6 天）</h3>
+          <time class="date" datetime="2026-12-09">2026-12-09</time>
+          <p class="desc">6 天公式晨读晚默卡。</p>
+        </div>
+      </a>
+      <a class="card" href="daily-practice/#wrong" aria-label="每日一练：我的错题本（自动收集）">
+        <div class="cover tone-c">
+          <span class="cover-emoji" aria-hidden="true">📕</span>
+          <span class="cover-kind">每日一练</span>
+        </div>
+        <div class="card-body">
+          <h3>我的错题本（自动收集）</h3>
+          <time class="date" datetime="2026-12-09">2026-12-09</time>
+          <p class="desc">做错的题会自动收进来。</p>
+        </div>
+      </a>
+      </div>
+    </section>
+
     <section class="section" id="stories" aria-labelledby="storiesTitle">
       <div class="section-head">
         <h2 id="storiesTitle">数学小故事</h2>
