@@ -608,6 +608,97 @@
     html { scroll-behavior: auto; }
     .card, .fill { transition: none; }
   }
+
+  .daily-main {
+    border-color: #1e2b45;
+    box-shadow: 0 8px 0 #c8963e, 0 18px 34px rgba(30, 43, 69, .18);
+  }
+  .daily-main .cover {
+    background: linear-gradient(135deg, #2c4068, #1e2b45 62%, #162033);
+  }
+  .daily-main .cover-kind {
+    background: #ffe4a3;
+    border-color: #ffe4a3;
+    color: #1e2b45;
+  }
+  .daily-main h3 {
+    color: #1e2b45;
+  }
+  .daily-go {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    margin-top: 14px;
+    padding: 6px 18px;
+    border-radius: 999px;
+    background: #1e2b45;
+    color: #ffe4a3;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.2;
+    box-shadow: 0 3px 0 #c8963e;
+  }
+  .daily-tools {
+    cursor: default;
+  }
+  .daily-tools:active {
+    transform: none;
+    box-shadow: 0 6px 0 #efc77a, 0 12px 28px rgba(163, 106, 0, .10);
+  }
+  .daily-tools .cover {
+    min-height: 88px;
+    background: linear-gradient(135deg, #ffe7b0, #f0c36a);
+  }
+  .daily-group-label {
+    margin: 14px 0 8px;
+    color: #6b4708;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.4;
+  }
+  .daily-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .daily-pill {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 6px 14px;
+    border: 2px solid #e7c06f;
+    border-radius: 999px;
+    background: #fffdf8;
+    color: #1e2b45;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.25;
+    text-decoration: none;
+    touch-action: manipulation;
+  }
+  .daily-pill:active {
+    transform: translateY(1px);
+    background: #fff4d6;
+  }
+  @media (max-width: 759px) {
+    .daily-pill { min-height: 40px; }
+  }
+  #daily .section-head {
+    flex-wrap: wrap;
+  }
+  #daily .section-head h2 {
+    white-space: nowrap;
+  }
+  @media (min-width: 760px) {
+    #daily {
+      position: sticky;
+      /* 顶栏是 fixed，16px 会把「每日一练」标题压到顶栏下面 */
+      top: calc(var(--home-bar-h, 48px) + 12px);
+      align-self: start;
+    }
+  }
+
 .home-submit{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:16px;line-height:1.5;color:#185b35}.home-submit strong{background:#d9f5e2;color:#14532d;border-radius:8px;padding:3px 9px;font-size:16px}.home-submit span{font-weight:600}
 .filter-bar{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
 .filter-pill{min-height:40px;padding:4px 16px;border:2px solid #e7c06f;border-radius:999px;background:#fffdf8;color:#6b4708;font-size:17px;font-weight:800;cursor:pointer;touch-action:manipulation;transition:background .12s ease,color .12s ease}
@@ -650,97 +741,43 @@
     <section class="section" id="daily" aria-labelledby="dailyTitle">
       <div class="section-head">
         <h2 id="dailyTitle">每日一练</h2>
-        <span class="count">8 个入口</span>
+        <span class="count">每天 18 题 · 960 题总题库</span>
       </div>
       <div class="deck">
-      <a class="card" href="daily-practice/#today" aria-label="每日一练：60 天完整打卡（18 题/天）">
-        <div class="cover tone-a">
+      <a class="card daily-main" href="daily-practice/#today" aria-label="每日一练：60 天完整打卡（18 题/天）">
+        <div class="cover">
           <span class="cover-emoji" aria-hidden="true">📅</span>
-          <span class="cover-kind">每日一练</span>
+          <span class="cover-kind">每天必做</span>
         </div>
         <div class="card-body">
           <h3>60 天完整打卡（18 题/天）</h3>
-          <time class="date" datetime="2026-12-09">2026-12-09</time>
-          <p class="desc">每天 18 题，覆盖 5 大类。</p>
+          <p class="desc">每天 1 套综合卷，涵盖计算、运算结构、单位换算、线与角、解决问题 5 大类 + 当天公式热身，60 天稳步刷完 960 题。</p>
+          <span class="daily-go">开始今日打卡 →</span>
         </div>
       </a>
-      <a class="card" href="daily-practice/#calc" aria-label="每日一练：计算基本功（600 题）">
-        <div class="cover tone-b">
-          <span class="cover-emoji" aria-hidden="true">🔢</span>
-          <span class="cover-kind">每日一练</span>
+      <div class="card daily-tools">
+        <div class="cover">
+          <span class="cover-emoji" aria-hidden="true">🧰</span>
+          <span class="cover-kind">按类加练 / 工具</span>
         </div>
         <div class="card-body">
-          <h3>计算基本功（600 题）</h3>
-          <time class="date" datetime="2026-12-09">2026-12-09</time>
-          <p class="desc">混合运算口算 360 + 三位数竖式 120 + 加减混合 120</p>
+          <h3>专项题库与复习工具</h3>
+          <p class="desc">与每日打卡共用同一套 960 题题库，进度和错题完全互通；薄弱项可点下面按钮单独加练：</p>
+          <p class="daily-group-label">按题型加练：</p>
+          <div class="daily-pills">
+            <a class="daily-pill" href="daily-practice/#calc">🔢 计算基本功 (600)</a>
+            <a class="daily-pill" href="daily-practice/#struct">🌿 混合运算结构 (120)</a>
+            <a class="daily-pill" href="daily-practice/#unit">📏 单位换算 (160)</a>
+            <a class="daily-pill" href="daily-practice/#geo">📐 线与角 (40)</a>
+            <a class="daily-pill" href="daily-practice/#word">🧩 解决问题 (40)</a>
+          </div>
+          <p class="daily-group-label">复习工具：</p>
+          <div class="daily-pills">
+            <a class="daily-pill" href="daily-practice/#formula">🌅 公式晨读晚默卡 (6 天)</a>
+            <a class="daily-pill" href="daily-practice/#wrong">📕 我的错题本（自动收集）</a>
+          </div>
         </div>
-      </a>
-      <a class="card" href="daily-practice/#struct" aria-label="每日一练：混合运算结构（120 题）">
-        <div class="cover tone-c">
-          <span class="cover-emoji" aria-hidden="true">🌿</span>
-          <span class="cover-kind">每日一练</span>
-        </div>
-        <div class="card-body">
-          <h3>混合运算结构（120 题）</h3>
-          <time class="date" datetime="2026-12-09">2026-12-09</time>
-          <p class="desc">树杈型 30 + 二合一 36 + 表格型 24 + 看图列算式 30</p>
-        </div>
-      </a>
-      <a class="card" href="daily-practice/#unit" aria-label="每日一练：单位换算（160 题）">
-        <div class="cover tone-d">
-          <span class="cover-emoji" aria-hidden="true">📏</span>
-          <span class="cover-kind">每日一练</span>
-        </div>
-        <div class="card-body">
-          <h3>单位换算（160 题）</h3>
-          <time class="date" datetime="2026-12-09">2026-12-09</time>
-          <p class="desc">长度/质量/时间/跨单位加减各 40 题</p>
-        </div>
-      </a>
-      <a class="card" href="daily-practice/#geo" aria-label="每日一练：线与角（40 题）">
-        <div class="cover tone-e">
-          <span class="cover-emoji" aria-hidden="true">📐</span>
-          <span class="cover-kind">每日一练</span>
-        </div>
-        <div class="card-body">
-          <h3>线与角（40 题）</h3>
-          <time class="date" datetime="2026-12-09">2026-12-09</time>
-          <p class="desc">11 重难考点 + 6 道点子图互动画角</p>
-        </div>
-      </a>
-      <a class="card" href="daily-practice/#word" aria-label="每日一练：解决问题（40 题）">
-        <div class="cover tone-a">
-          <span class="cover-emoji" aria-hidden="true">🧩</span>
-          <span class="cover-kind">每日一练</span>
-        </div>
-        <div class="card-body">
-          <h3>解决问题（40 题）</h3>
-          <time class="date" datetime="2026-12-09">2026-12-09</time>
-          <p class="desc">估算、归一归总、分数应用、重叠推理</p>
-        </div>
-      </a>
-      <a class="card" href="daily-practice/#formula" aria-label="每日一练：公式晨读晚默卡（6 天）">
-        <div class="cover tone-b">
-          <span class="cover-emoji" aria-hidden="true">🌅</span>
-          <span class="cover-kind">每日一练</span>
-        </div>
-        <div class="card-body">
-          <h3>公式晨读晚默卡（6 天）</h3>
-          <time class="date" datetime="2026-12-09">2026-12-09</time>
-          <p class="desc">6 天公式晨读晚默卡。</p>
-        </div>
-      </a>
-      <a class="card" href="daily-practice/#wrong" aria-label="每日一练：我的错题本（自动收集）">
-        <div class="cover tone-c">
-          <span class="cover-emoji" aria-hidden="true">📕</span>
-          <span class="cover-kind">每日一练</span>
-        </div>
-        <div class="card-body">
-          <h3>我的错题本（自动收集）</h3>
-          <time class="date" datetime="2026-12-09">2026-12-09</time>
-          <p class="desc">做错的题会自动收进来。</p>
-        </div>
-      </a>
+      </div>
       </div>
     </section>
 
