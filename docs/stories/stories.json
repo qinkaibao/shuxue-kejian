@@ -3,12 +3,34 @@
   "generated": "2026-12-09",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 100,
-    "stories": 49,
-    "practices": 51
+    "items": 102,
+    "stories": 50,
+    "practices": 52
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "ink-ticket",
+      "type": "story",
+      "title": "旧电影院的晕墨票根",
+      "date": "2026-12-09",
+      "path": "ink-ticket/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/ink-ticket/",
+      "desc": "多位数乘一位数 · 竖式谜、进位数位与最小积（7 图互动绘本）",
+      "theme": "生活小侦探。人教版三上第四单元《多位数乘一位数》：竖式谜个位尾数突破、进位数位意义、个位双解估算淘汰、四牌排最小积。",
+      "used_slug": "ink-ticket"
+    },
+    {
+      "id": "ink-ticket-lianxi",
+      "type": "practice",
+      "title": "旧电影院的晕墨票根配套练习",
+      "date": "2026-12-09",
+      "path": "ink-ticket-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/ink-ticket-lianxi/",
+      "desc": "八题：个位尾数竖式谜、进位数位意义、双解估算淘汰、四牌排最小积，加一道分数复训回访。",
+      "total": 8,
+      "reportId": "ink-ticket-lianxi"
+    },
     {
       "id": "star-clock",
       "type": "story",

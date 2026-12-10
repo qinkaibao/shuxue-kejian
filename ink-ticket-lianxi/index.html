@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>旧电影院的晕墨票根 · 配套练习</title>
+  <link rel="stylesheet" href="practice.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="hero-badge">🎬 配套互动练习 · 三上多位数乘一位数</div>
+      <h1>《旧电影院的晕墨票根》闯关练习</h1>
+      <p>8 道精选票根谜题：从竖式个位突破、进位数位透视、双解估算淘汰，到动手排牌求最小积与撤图迁移，顺带回访上篇分数本领！</p>
+      <div class="hero-meta">
+        <div class="progress-pill" id="progress-text">已通关 0 / 8 题</div>
+        <div class="progress-dots" id="progress-dots"></div>
+      </div>
+    </header>
+
+    <div class="q-list" id="q-list"></div>
+
+    <footer class="footer-bar">
+      <div class="footer-info" id="footer-info">当前进度：已完成 0 / 8 题</div>
+      <div class="footer-btns">
+        <button type="button" class="btn-summary" id="btn-summary">查看本次练习小结</button>
+      </div>
+    </footer>
+  </main>
+
+  <div class="modal-mask" id="summary-modal" role="dialog" aria-modal="true" aria-labelledby="summary-title">
+    <div class="modal-card">
+      <h3 id="summary-title">🎞️ 票根侦探练习小结</h3>
+      <div class="modal-stat" id="summary-body"></div>
+      <div style="text-align:right;">
+        <button type="button" class="btn-check" id="btn-close-modal">继续加油</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../common/report.js"></script>
+  <script src="../common/nav.js"></script>
+  <script src="questions.js"></script>
+  <script src="practice.js"></script>
+</body>
+</html>

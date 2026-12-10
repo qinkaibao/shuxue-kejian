@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+<title>旧电影院的晕墨票根</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="book-bar">
+  <div class="book-bar-inner">
+    <div class="book-brand">
+      <span class="brand-badge" aria-hidden="true">🎞</span>
+      <span>旧电影院的晕墨票根</span>
+    </div>
+    <div class="bar-actions">
+      <button id="modeToggle" class="pill-btn active" type="button">📖 绘本翻页</button>
+      <button id="soundToggle" class="pill-btn" type="button">🔔 音效：开</button>
+    </div>
+  </div>
+  <div class="progress-strip">
+    <div class="chapter-dots" role="tablist" aria-label="章节导航">
+      <button class="chap-dot current" data-chap="1" type="button">第1章</button>
+      <button class="chap-dot" data-chap="2" type="button">第2章</button>
+      <button class="chap-dot" data-chap="3" type="button">第3章</button>
+      <button class="chap-dot" data-chap="4" type="button">第4章</button>
+    </div>
+    <div id="lockCounter">已打开黄铜匣：<strong>0 / 4</strong></div>
+  </div>
+</header>
+
+<main id="book" class="book paged-mode">
+  <!-- Cover Spread -->
+  <section class="cover-card">
+    <div class="cover-art">
+      <img src="img/01-cover.webp" alt="雨后梧桐巷口的星河老影院，小美举着放大镜与齐爷爷站在售票亭前，窗台摆着四只黄铜密码胶片匣" data-cap="雨后初晴的梧桐巷口，星河老影院的售票亭里，四只黄铜密码匣正等着被打开。" />
+      <span class="zoom-tip">🔍 点插画可放大欣赏</span>
+    </div>
+    <div class="cover-body">
+      <span class="cover-kicker">🎬 三年级上册 · 数学小侦探绘本 · 多位数乘一位数</span>
+      <h1>旧电影院的晕墨票根</h1>
+      <p class="cover-lead">昨夜漏下的四滴雨水，把四张记密码的乘法票根晕成了蓝墨团。离怀旧动画夜开映只剩一小时，小美举起放大镜，准备从竖式里把藏起来的数字一个个“揪”出来！</p>
+      <div class="cover-intro">
+        <p>刚停过一阵晨雨，梧桐巷的青砖地上亮晶晶的，飘着糖炒栗子的甜香和湿泥土的味道。巷口那座有着五十多年历史的“星河老影院”门前，正挂着一串红彤彤的小彩灯——今晚七点，这里要办一场“经典老动画怀旧夜”，整条街的小朋友都早早领了纸门票。</p>
+        <p>头发花白的老放映员齐爷爷正戴着老花镜，手里举着四张泛黄的硬卡纸票根直犯愁。售票窗台上，一排四只黄铜密码胶片匣紧闭着——每只匣子的开锁密码，正是对应票根上的完整乘法得数。小美把帆布包往肩上一甩，摸出蓝头铅笔和放大镜：“齐爷爷别急，只要留着竖式里的线索，咱们一个个把它们‘揪’出来！”</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chapter 1 -->
+  <article class="chapter active" id="chap-1" data-chap="1">
+    <div class="chap-header">
+      <span class="chap-label">第一章 · 突破个位尾数与进位</span>
+      <h2>一　窗台檐下晕开的第一滴蓝墨</h2>
+    </div>
+
+    <figure class="illus">
+      <img src="img/02-ch1-inkblot.webp" alt="售票亭木桌上摊着晕开两团蓝墨点的第一张票根47乘问号等于2问号2，小美举着放大镜细看个位" data-cap="第一张票根上，47 × □ ＝ 2□2 被两团蓝墨盖住了两个数字。" />
+      <figcaption>图 1 · 小美举起放大镜，目光直奔最老实的个位列</figcaption>
+    </figure>
+
+    <p class="story-p">摊开第一张票根，纸面还带着一点湿润的褶皱。上面只露出半道两位数乘一位数的竖式：上面写着 <strong>47</strong>，下面是一位乘数，被一团圆蓝墨严严实实盖住了；横线底下的积露着百位 <strong>2</strong> 和个位 <strong>2</strong>，中间十位上也盖着一团蓝墨——看起来就像 <strong>47 × □ ＝ 2□2</strong>。</p>
+    <p class="story-p">“别从最高位瞎猜，”齐爷爷拿铁夹子把票根压平，指了指最右边对齐的个位，“乘法竖式是一层一层从右边盖起来的，最右边的个位，谁也没法给它送进位，最老实！”</p>
+    <p class="story-p">小美眼睛一亮，把 7 的乘法口诀从头默背了一遍：一七得七、二七十四、三七二十一、四七二十八、五七三十五、<strong>六七四十二</strong>……从一乘到九，只有 <strong>7 × 6 ＝ 42</strong> 的尾数是 2！所以藏在蓝墨底下的乘数一定是 <strong>6</strong>！</p>
+    <p class="story-p">小美顺手一算：十位 4 × 6 ＝ 24，兴冲冲地去拨转轮 2—4—2，铜锁却“咔哒”卡住纹丝不动！她拍了下脑门大笑起来：“刚才算个位 7 × 6 ＝ 42，把满十进上来的 <strong>4</strong> 忘在门外头啦！4 × 6 ＋ 4 ＝ <strong>28</strong>，完整密码是 <strong>282</strong>！”</p>
+
+    <section class="widget-card" id="widget-1">
+      <div class="widget-head">
+        <span class="widget-title">🔐 动手试机关 1 · 一号票根破案盘</span>
+        <span class="lock-badge">🔒 待开 1 号黄铜匣</span>
+      </div>
+      <p class="guess-prompt"><strong>先猜一猜，再动手试：</strong>如果漏加个位进上来的 4，把十位填成 4（密码 242），铜锁会发生什么？先拨动乘数转轮，再补上积的十位吧！</p>
+      <div style="text-align:center;">
+        <div class="ticket-paper">
+          <div class="v-grid">
+            <div class="v-carry"></div><div class="v-carry" id="w1-carry"></div><div class="v-carry"></div><div class="v-carry"></div>
+            <div></div><div></div><div>4</div><div>7</div>
+            <div></div><div class="v-op">×</div><div></div><div><span class="ink-blot" id="w1-blot-mul">?</span></div>
+            <div class="v-line"></div>
+            <div></div><div>2</div><div><span class="ink-blot" id="w1-blot-ten">?</span></div><div>2</div>
+          </div>
+        </div>
+      </div>
+      <div class="live-clue" id="w1-clue">拨动一位乘数转轮，看看 7 乘几的尾数正好是 2！</div>
+      <div class="ctrl-row">
+        <label>一位乘数：<select id="w1-mul" class="dial-select"><option value="">选数字</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option></select></label>
+        <label>积的十位：<select id="w1-ten" class="dial-select"><option value="">选数字</option><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option></select></label>
+        <button type="button" class="w-btn" id="w1-check">拉提手开 1 号匣</button>
+      </div>
+      <div class="feedback" id="w1-fb" aria-live="polite"></div>
+    </section>
+
+    <div class="discovery">
+      <strong>✦ 小美的发现：</strong>破竖式谜先盯住最老实的<strong>个位尾数</strong>，往往能一口咬住乘数；算出乘数后别急着填得数，个位送上去的<strong>进位</strong>一定要稳稳接住！
+    </div>
+
+    <div class="chap-nav">
+      <span></span>
+      <button class="nav-btn next" data-goto="2" type="button">翻到第 2 章 →</button>
+    </div>
+  </article>
+
+  <!-- Chapter 2 -->
+  <article class="chapter" id="chap-2" data-chap="2">
+    <div class="chap-header">
+      <span class="chap-label">第二章 · 进位的数位意义与含进位反推</span>
+      <h2>二　小红圈里的“4”到底住在哪一层</h2>
+    </div>
+
+    <figure class="illus">
+      <img src="img/03-ch2-carry-four.webp" alt="票根背面手写380乘5等于1900且百位头顶红圈标着进位4，旁边摆着四块百格木块" data-cap="380 × 5 ＝ 1900 中，百位头顶红圈里的“小 4”正好对应四块百格木块。" />
+      <figcaption>图 2 · 8 个十 × 5 ＝ 40 个十，刚好打包成 4 个百坐到百位头顶</figcaption>
+    </figure>
+
+    <p class="story-p">拿出一号《小蝌蚪找妈妈》胶片盘，小美看见齐爷爷正在票根背面用红笔圈着一道旧登记单：<strong>380 × 5 ＝ 1900</strong>，百位 3 的头顶写着一个小小的进位数字 <strong>4</strong>。“刚才有小朋友猜它表示 4 个一，又有人猜 4 个十，你猜它住在哪一层？”</p>
+    <p class="story-p">小美沿着数位从右往左一点：“十位上的 8 是 <strong>8 个十</strong>，8 个十乘 5 得 <strong>40 个十</strong>。10 个十就是一个百，40 个十刚好合成 <strong>4 个百（400）</strong>！它坐到百位头顶上，当然代表 4 个百！”</p>
+    <p class="story-p">带着看穿数位与进位的火眼金睛，小美翻开第二张晕墨票根：<strong>3□9 × □ ＝ □□33</strong>。先看个位：9 乘几尾数是 3？只有<strong>七九六十三</strong>，乘数一定是 <strong>7</strong>，并立刻在十位头顶标出进位 <strong>6</strong>！</p>
+    <p class="story-p">推十位时，小美差点凭直觉填 9（以为 7×9 尾数是 3），可看见自己亲手标出的进位 <strong>6</strong> 立刻刹住了车：“得先把进上来的 6 请出来！既然 7 × □ ＋ 6 的尾数是 3，那 7 × □ 的尾数就是 13 － 6 ＝ <strong>7</strong>——<strong>一七得七</strong>，十位一定是 <strong>1</strong>！”顺算一遍：<strong>319 × 7 ＝ 2233</strong>，分毫不差！</p>
+
+    <section class="widget-card" id="widget-2">
+      <div class="widget-head">
+        <span class="widget-title">🔐 动手试机关 2 · 数位透视器 &amp; 二号票根反推板</span>
+        <span class="lock-badge">🔒 待开 2 号黄铜匣</span>
+      </div>
+      <p class="guess-prompt"><strong>先猜一猜，再动手试：</strong>① 380 × 5 中百位头顶的进位小“4”表示几个几？② 推 3□9 × □ ＝ □□33 的十位时，为什么要先减去个位进上来的 6？</p>
+
+      <div style="background:#fff;border:1px solid #e6d5b4;border-radius:12px;padding:10px 12px;margin-bottom:12px;">
+        <div style="font-size:14.5px;font-weight:700;text-align:center;color:#21304a;">热身辨析：380 × 5 ＝ 1900 中，百位头顶红圈里的“4”表示？</div>
+        <div class="w-choices">
+          <button type="button" class="w-choice" data-w2c="one">4 个一（4）</button>
+          <button type="button" class="w-choice" data-w2c="ten">4 个十（40）</button>
+          <button type="button" class="w-choice" data-w2c="hundred">4 个百（400）</button>
+        </div>
+        <div class="bundle-box" id="w2-bundles" style="display:none;">
+          <div class="hundred-block">100</div><div class="hundred-block">100</div><div class="hundred-block">100</div><div class="hundred-block">100</div>
+        </div>
+        <div class="feedback" id="w2-carry-fb" aria-live="polite"></div>
+      </div>
+
+      <div style="text-align:center;">
+        <div class="ticket-paper">
+          <div class="v-grid">
+            <div class="v-carry"></div><div class="v-carry"></div><div class="v-carry" id="w2-carry10"></div><div class="v-carry"></div>
+            <div></div><div>3</div><div><span class="ink-blot" id="w2-blot-mid">?</span></div><div>9</div>
+            <div></div><div class="v-op">×</div><div></div><div><span class="ink-blot" id="w2-blot-mul">?</span></div>
+            <div class="v-line"></div>
+            <div><span class="ink-blot" id="w2-p1">?</span></div><div><span class="ink-blot" id="w2-p2">?</span></div><div>3</div><div>3</div>
+          </div>
+        </div>
+      </div>
+      <div class="live-clue" id="w2-clue">先看个位 9 × □ 尾数是 3，锁死乘数并标出进位！</div>
+      <div class="ctrl-row">
+        <label>一位乘数：<select id="w2-mul" class="dial-select"><option value="">选数字</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option></select></label>
+        <label>被乘数十位：<select id="w2-mid" class="dial-select"><option value="">选数字</option><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option></select></label>
+        <button type="button" class="w-btn" id="w2-check">拉提手开 2 号匣</button>
+      </div>
+      <div class="feedback" id="w2-fb" aria-live="polite"></div>
+    </section>
+
+    <figure class="illus">
+      <img src="img/04-ch2-canister2.webp" alt="二号黄铜密码胶片匣弹开露出银色老电影胶片盘，小美高举蓝铅笔欢呼，齐爷爷欣慰微笑" data-cap="转轮拨到 2—2—3—3，二号黄铜匣清脆弹开，《大闹天宫》银色胶片盘闪闪发亮。" />
+      <figcaption>图 3 · 二号黄铜匣顺利解锁，小美高举蓝铅笔欢呼</figcaption>
+    </figure>
+
+    <div class="discovery">
+      <strong>✦ 小美的发现：</strong>倒推中间藏起来的数位时，千万不能甩开前面送来的<strong>进位</strong>；先从积的尾数里把进位“请出来”，再去对乘法口诀，算完还要顺着从个位到最高位验一遍！
+    </div>
+
+    <div class="chap-nav">
+      <button class="nav-btn" data-goto="1" type="button">← 回到第 1 章</button>
+      <button class="nav-btn next" data-goto="3" type="button">翻到第 3 章 →</button>
+    </div>
+  </article>
+
+  <!-- Chapter 3 -->
+  <article class="chapter" id="chap-3" data-chap="3">
+    <div class="chap-header">
+      <span class="chap-label">第三章 · 个位双解与最高位估算淘汰</span>
+      <h2>三　两把钥匙都能插进同一个锁眼</h2>
+    </div>
+
+    <figure class="illus">
+      <img src="img/05-ch3-two-keys.webp" alt="小美手里拿着刻有数字2和数字7的两把黄铜钥匙仔细权衡，桌上放着晕墨票根与闭合铜匣" data-cap="4 × 2 ＝ 8，4 × 7 ＝ 28——个位同时蹦出了 2 和 7 两把钥匙！" />
+      <figcaption>图 4 · 两把铜钥匙都能对上个位尾数 8，究竟哪把才是真钥匙？</figcaption>
+    </figure>
+
+    <p class="story-p">摊开第三张票根：<strong>6□4 × □ ＝ 4□68</strong>。小美照旧先盯个位 4 × □ 尾数是 8，刚念出“二四得八”，笔尖却悬在半空停住了——<strong>4 × 2 ＝ 8</strong> 尾数是 8，可 <strong>4 × 7 ＝ 28</strong> 尾数也是 8！两把钥匙都能插进个位锁眼！</p>
+    <p class="story-p">正当小美准备挨个硬试时，目光扫到了积最左边清清楚楚的千位数字 <strong>4（四千多）</strong>。“不用盲试啦，拿<strong>估算</strong>给两把钥匙称称分量！”小美指着百位 6 说，“6□4 不到 700，如果乘 <strong>2</strong>，就算往大估成 700 × 2 也才 <strong>1400</strong>，远远冲不到四千多！换 <strong>7</strong> 的话，600 × 7 ＝ 4200，稳稳落在四千多里头！”</p>
+    <p class="story-p">爽快划掉假钥匙 2、锁死真乘数 <strong>7</strong> 后，剩下的一切水到渠成：个位 4 × 7 ＝ 28（写 8 进 2）；十位 7 × □ ＋ 2 尾数是 6 → 7 × □ 尾数为 4 → 唯一解 <strong>2</strong>（2 × 7 ＋ 2 ＝ 16 进 1）；百位 6 × 7 ＋ 1 ＝ 43！完整密码 <strong>624 × 7 ＝ 4368</strong>，三号铜匣弹开，《神笔马良》胶片盘露出了微光。</p>
+
+    <section class="widget-card" id="widget-3">
+      <div class="widget-head">
+        <span class="widget-title">🔐 动手试机关 3 · 双钥匙估算筛选仪</span>
+        <span class="lock-badge">🔒 待开 3 号黄铜匣</span>
+      </div>
+      <p class="guess-prompt"><strong>先猜一猜，再动手试：</strong>面对 6□4 × □ ＝ 4□68，不列竖式先估一估：钥匙 2 和钥匙 7 谁才能冲进「4000+」区间？点一下估算尺试试！</p>
+
+      <div style="text-align:center;">
+        <div class="ticket-paper">
+          <div class="v-grid">
+            <div class="v-carry"></div><div class="v-carry"></div><div class="v-carry" id="w3-carry10"></div><div class="v-carry"></div>
+            <div></div><div>6</div><div><span class="ink-blot" id="w3-blot-mid">?</span></div><div>4</div>
+            <div></div><div class="v-op">×</div><div></div><div><span class="ink-blot" id="w3-blot-mul">?</span></div>
+            <div class="v-line"></div>
+            <div style="color:#b54534;">4</div><div><span class="ink-blot" id="w3-blot-hun">?</span></div><div>6</div><div>8</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="w-choices">
+        <button type="button" class="w-btn soft" id="w3-est-btn">⚖️ 先估最高位称一称</button>
+        <button type="button" class="w-choice" id="w3-key2" data-w3k="2">🔑 试钥匙 2</button>
+        <button type="button" class="w-choice" id="w3-key7" data-w3k="7">🔑 试钥匙 7</button>
+      </div>
+
+      <div class="est-bars" id="w3-est-box" style="display:none;">
+        <div style="font-weight:800;color:#21304a;margin-bottom:6px;">最高位估算尺（黑线位置 ＝ 4000 目标门槛）：</div>
+        <div class="est-row">
+          <div>钥匙 2（往大估 700 × 2 ＝ <strong>1400</strong>，远远够不到 4000 ❌）</div>
+          <div class="est-track"><div class="est-fill bad" style="width:28%;"></div><div class="est-target-line"></div></div>
+        </div>
+        <div class="est-row">
+          <div>钥匙 7（600 × 7 ＝ <strong>4200</strong> ~ 700 × 7 ＝ <strong>4900</strong>，稳稳命中 4000+ ✅）</div>
+          <div class="est-track"><div class="est-fill good" style="width:88%;"></div><div class="est-target-line"></div></div>
+        </div>
+      </div>
+
+      <div class="ctrl-row">
+        <label>被乘数十位：<select id="w3-mid" class="dial-select"><option value="">选数字</option><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option></select></label>
+        <label>积的百位：<select id="w3-hun" class="dial-select"><option value="">选数字</option><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option></select></label>
+        <button type="button" class="w-btn" id="w3-check">拉提手开 3 号匣</button>
+      </div>
+      <div class="feedback" id="w3-fb" aria-live="polite"></div>
+    </section>
+
+    <div class="discovery">
+      <strong>✦ 小美的发现：</strong>当个位尾数蹦出<strong>两把候选钥匙</strong>时，别慌着盲试，抬头瞄一眼<strong>最高位估一估范围</strong>，假钥匙一下子就会露馅！
+    </div>
+
+    <div class="chap-nav">
+      <button class="nav-btn" data-goto="2" type="button">← 回到第 2 章</button>
+      <button class="nav-btn next" data-goto="4" type="button">翻到第 4 章 →</button>
+    </div>
+  </article>
+
+  <!-- Chapter 4 -->
+  <article class="chapter" id="chap-4" data-chap="4">
+    <div class="chap-header">
+      <span class="chap-label">第四章 · 四张铜牌排最小积与怀旧夜开映</span>
+      <h2>四　偏偏要找最轻的那一张铜牌</h2>
+    </div>
+
+    <p class="story-p">只剩最后一只四号铜匣了。四号票根上并没有竖式，只用毛笔写着一行带点调皮的话：</p>
+    <div class="story-quote">“把抽屉里 8、4、3、1 四张铜数字牌全用上，摆成一道‘三位数 × 一位数’。摆出得数最小的那一道，它的得数就是开锁密码！”</div>
+
+    <figure class="illus">
+      <img src="img/06-ch4-four-tiles.webp" alt="暖黄台灯与热桂花茶旁，小美把四张黄铜数字牌排成上排348、下排乘数1的最小积摆法，齐爷爷含笑旁观" data-cap="把最小的 1 放到乘数位，剩下的 3、4、8 从小到大排好队：348 × 1 ＝ 348！" />
+      <figcaption>图 5 · 热桂花茶旁，四张黄铜数字牌摆出了最轻的冠军组合</figcaption>
+    </figure>
+
+    <p class="story-p">小美一开始差点把最小的 <strong>1</strong> 放进百位，摆成 <strong>148 × 3 ＝ 444</strong>。可刚要去拨密码，她灵机一动：“要是把 <strong>1</strong> 挪到一位乘数位，让三位数只乘 1 遍呢？”试摆 438 × 1 ＝ 438，果然比 444 还小！再把上面三张牌从小到大排好队——<strong>348 × 1 ＝ 348</strong>！</p>
+    <p class="story-p">顺手验完其余情况（138 × 4 ＝ 552，134 × 8 ＝ 1072），348 稳坐“最轻冠军”！转轮拨到 3—4—8，“咔哒”一声，最后一只铜匣弹开，《雪孩子》胶片盘安安稳稳躺在绒布垫上。</p>
+
+    <section class="widget-card" id="widget-4">
+      <div class="widget-head">
+        <span class="widget-title">🔐 动手试机关 4 · 四张铜牌最小积拼摆台</span>
+        <span class="lock-badge">🔒 待开 4 号黄铜匣</span>
+      </div>
+      <p class="guess-prompt"><strong>先猜一猜，再动手试：</strong>你觉得把 1 放百位（148 × 3）更小，还是把 1 放乘数位（348 × 1）更小？点按下方四张铜牌，亲手摆出来比比看！</p>
+      <div class="tile-pool" id="w4-pool">
+        <button type="button" class="brass-tile" data-idx="0" data-val="8">8</button>
+        <button type="button" class="brass-tile" data-idx="1" data-val="4">4</button>
+        <button type="button" class="brass-tile" data-idx="2" data-val="3">3</button>
+        <button type="button" class="brass-tile" data-idx="3" data-val="1">1</button>
+      </div>
+      <div class="slot-board" id="w4-slots">
+        <button type="button" class="tile-slot" data-slot="0"><small>百位</small></button>
+        <button type="button" class="tile-slot" data-slot="1"><small>十位</small></button>
+        <button type="button" class="tile-slot" data-slot="2"><small>个位</small></button>
+        <span class="v-op" style="font-size:24px;font-weight:800;">×</span>
+        <button type="button" class="tile-slot" data-slot="3"><small>乘数</small></button>
+      </div>
+      <div class="live-clue" id="w4-live">已放好 0 / 4 张铜牌（点击槽里的牌可退回）</div>
+      <div class="hist-row" id="w4-hist"></div>
+      <div class="ctrl-row">
+        <button type="button" class="w-btn" id="w4-check">用这个最小积开 4 号匣</button>
+        <button type="button" class="w-btn soft" id="w4-reset">清空重摆</button>
+      </div>
+      <div class="feedback" id="w4-fb" aria-live="polite"></div>
+    </section>
+
+    <p class="story-p">傍晚七点，星河老影院的幕布缓缓亮起。暖黄色的光束穿过微凉的夜空，把小蝌蚪、孙悟空、神笔马良和雪孩子投映在白幕上。小美坐在第一排的小木凳上，捧着齐爷爷塞给她的热板栗，看着四张已经晾干、被她用红笔工整补全数字的蓝墨票根夹在笔记本里，忍不住弯起嘴角笑了起来。</p>
+
+    <figure class="illus">
+      <img src="img/07-epilogue.webp" alt="夜幕下的星河露天老影院，暖黄放映光束投向白色大幕布映出小蝌蚪与雪人，小美捧着热板栗和街坊孩子看电影" data-cap="夜空下的星河露天老影院，四盘珍贵动画如约点亮了整条梧桐巷。" />
+      <figcaption>尾声 · 星河老影院的“经典老动画怀旧夜”如约开映</figcaption>
+    </figure>
+
+    <div class="celebrate-box" id="celebrateBox">
+      <div style="font-size:19px;font-weight:800;margin-bottom:6px;">🎞️ 恭喜！四只黄铜密码胶片匣全部解锁 🎞️</div>
+      <div style="font-size:14.5px;color:#f6e2b6;">你和小美一起用个位突破、进位透视、估算淘汰和最小积排牌，护住了整场怀旧电影夜！</div>
+      <a class="practice-cta" href="../ink-ticket-lianxi/index.html">✏️ 去闯 8 题配套练习 →</a>
+    </div>
+
+    <details class="chat-card">
+      <summary>💬 读完聊一句（饭桌或散步时的生活延伸）</summary>
+      <div class="chat-body">
+        下次在超市小票或日历上看到一串数字时，可以和孩子玩个 1 分钟小游戏：随便挑 4 个不同的数字（比如 <strong>7、5、3、2</strong>），不准动笔先猜一猜——如果摆成“三位数 × 一位数”，哪一张放乘数位能让积最小？为什么把最小的数留给一位乘数，往往比把它放在百位更管用？
+      </div>
+    </details>
+
+    <div class="chap-nav">
+      <button class="nav-btn" data-goto="3" type="button">← 回到第 3 章</button>
+      <a class="practice-cta" href="../ink-ticket-lianxi/index.html">✏️ 去闯 8 题配套练习 →</a>
+    </div>
+  </article>
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="插画大图预览">
+  <img id="lightboxImg" src="" alt="" />
+  <div class="lightbox-cap" id="lightboxCap"></div>
+</div>
+
+<script src="../common/nav.js"></script>
+<script src="story.js"></script>
+</body>
+</html>
