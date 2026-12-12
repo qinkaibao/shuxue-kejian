@@ -5,12 +5,13 @@
 机器可读：[stories.json](stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）  
 已占用的 id：[reserved-slugs.json](reserved-slugs.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/reserved-slugs.json)）
 
-当前目录共 104 条：故事 51 篇，练习 53 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
+当前目录共 106 条：故事 52 篇，练习 54 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
 
 ## 故事
 
 | id | 日期 | 标题 | 主题（防重复时先看这列） | 页面 |
 |---|---|---|---|---|
+| `snow-relay` | 2026-12-12 | 雪地接力赛的冰蓝号牌 | 校园日常与好友协作。人教版三上第六单元《分数的初步认识》综合比较（同分母/同分子、平均分反例、不等整体算实际米数）＋ 数字编码固定位段补零复训（`M-20261212-359`~`365`、`M-20261124-292`、`294`）。 | [snow-relay/](https://qinkaibao.github.io/shuxue-kejian/snow-relay/) |
 | `otter-trail` | 2026-12-12 | 芦苇荡里的第二条尾巴 | 动物与自然。录像条上分两步比较、交换左右、等分大小、严格超过与实际秒数。 | [otter-trail/](https://qinkaibao.github.io/shuxue-kejian/otter-trail/) |
 | `ink-ticket` | 2026-12-09 | 旧电影院的晕墨票根 | 生活小侦探。人教版三上第四单元《多位数乘一位数》：竖式谜个位尾数突破、进位数位意义、个位双解估算淘汰、四牌排最小积。覆盖错题线索 `M-20261108-243`、`M-20261108-244`、`M-20261108-245`、`M-20261114-260`、`M-20261124-288`、`M-20261123-276`。 | [ink-ticket/](https://qinkaibao.github.io/shuxue-kejian/ink-ticket/) |
 | `star-clock` | 2026-12-09 | 发条钟塔的碎星拼图 | 分数的初步认识进阶（绘本画册版）：几分之几与 4/4=1（辨析涂色 3/4 与空白 1/4）；同分子比较（1/4 vs 1/8 叠放与切饼）；整体相同前提（大铜锣 1/8 vs 小纽扣 1/2）与同分母比较（3/8 vs 5/8）；已知 1/6 绕石柱还原 6 块连通图形（同积异形）。 | [star-clock/](https://qinkaibao.github.io/shuxue-kejian/star-clock/) |
@@ -67,6 +68,7 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
+| `snow-relay-lianxi` | 2026-12-12 | 雪地接力赛的冰蓝号牌配套练习 | 7 / snow-relay-lianxi | [snow-relay-lianxi/](https://qinkaibao.github.io/shuxue-kejian/snow-relay-lianxi/) |
 | `otter-trail-lianxi` | 2026-12-12 | 芦苇荡里的第二条尾巴配套练习 | 9 / otter-trail-lianxi | [otter-trail-lianxi/](https://qinkaibao.github.io/shuxue-kejian/otter-trail-lianxi/) |
 | `ink-ticket-lianxi` | 2026-12-09 | 旧电影院的晕墨票根配套练习 | 8 / ink-ticket-lianxi | [ink-ticket-lianxi/](https://qinkaibao.github.io/shuxue-kejian/ink-ticket-lianxi/) |
 | `star-clock-lianxi` | 2026-12-09 | 发条钟塔的碎星拼图配套练习 | 8 / star-clock-lianxi | [star-clock-lianxi/](https://qinkaibao.github.io/shuxue-kejian/star-clock-lianxi/) |

@@ -3,12 +3,34 @@
   "generated": "2026-12-12",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 104,
-    "stories": 51,
-    "practices": 53
+    "items": 106,
+    "stories": 52,
+    "practices": 54
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "snow-relay",
+      "type": "story",
+      "title": "雪地接力赛的冰蓝号牌",
+      "date": "2026-12-12",
+      "path": "snow-relay/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/snow-relay/",
+      "desc": "雪后黄昏的校园操场：跟小美和阿禾核对四位补零号牌、五格赛道进度卡、不等距红旗和短长赛道对比。",
+      "theme": "分数的初步认识综合比较（同分母/同分子、平均分前提、不等整体）与数字编码补零复训。",
+      "used_slug": "snow-relay"
+    },
+    {
+      "id": "snow-relay-lianxi",
+      "type": "practice",
+      "title": "雪地接力赛的冰蓝号牌配套练习",
+      "date": "2026-12-12",
+      "path": "snow-relay-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/snow-relay-lianxi/",
+      "desc": "七题：同分母/同分子图上比大小、未平均分反例、不等整体比较、撤图页数迁移，加两道数字编码补零复训。",
+      "total": 7,
+      "reportId": "snow-relay-lianxi"
+    },
     {
       "id": "otter-trail",
       "type": "story",

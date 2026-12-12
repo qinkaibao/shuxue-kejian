@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+<title>雪地接力赛的冰蓝号牌</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="book-bar">
+  <div class="book-bar-inner">
+    <div class="book-brand">
+      <span class="brand-badge" aria-hidden="true">❄</span>
+      <span>雪地接力赛的冰蓝号牌</span>
+    </div>
+    <div class="bar-actions">
+      <button id="modeToggle" class="pill-btn active" type="button">📖 绘本翻页</button>
+      <button id="soundToggle" class="pill-btn" type="button">🔔 音效：开</button>
+    </div>
+  </div>
+  <div class="progress-strip">
+    <div class="chapter-dots" role="tablist" aria-label="章节导航">
+      <button class="chap-dot current" data-chap="1" type="button">第1章</button>
+      <button class="chap-dot" data-chap="2" type="button">第2章</button>
+      <button class="chap-dot" data-chap="3" type="button">第3章</button>
+      <button class="chap-dot" data-chap="4" type="button">第4章</button>
+    </div>
+    <div id="starCounter">已核对关卡：<strong>0 / 4</strong></div>
+  </div>
+</header>
+
+<main id="book" class="book paged-mode">
+  <section class="cover-card" aria-label="绘本封面">
+    <div class="cover-art zoomable" data-cap="雪后黄昏的校园操场，蓝白木头记分亭亮起暖灯，小美拿着记录板和秒表准备核对明早雪地接力赛的装备。">
+      <img src="img/01-cover.webp" alt="雪后黄昏的校园操场与暖灯记分亭，小美拿着记录板和秒表站在挂着三件接力背心的木公告栏前" />
+      <span class="zoom-hint">🔍 点图放大</span>
+    </div>
+    <div class="cover-body">
+      <div class="cover-tag">三年级数学互动绘本 · 分数综合比较 &amp; 数字编码复训</div>
+      <h1>雪地接力赛的冰蓝号牌</h1>
+      <p class="cover-lead">雪刚停，明早全校要办雪地接力趣味赛。小美和阿禾钻进亮着防风灯的记分亭——只有核对完号牌补零、赛道进格、小红旗平均分和不等总长四道关卡，明早的发令枪才能准时打响！</p>
+      <div class="cover-meta">
+        <div class="meta-pills">
+          <span>🖼️ 5 幅扣知识点手绘插画</span>
+          <span>🧩 4 道动手数学机关</span>
+        </div>
+        <button class="start-btn" data-goto="1" type="button">走进记分亭 · 第 1 章 →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 1 -->
+  <article class="chapter active" id="chap-1" data-chap="1">
+    <div class="chap-header">
+      <span class="chap-capsule">第 1 / 4 章</span>
+      <span class="badge-status" id="status-1">☆ 关卡待核对</span>
+    </div>
+    <h2 class="chap-title">一　少写一个零就跑错班的号牌</h2>
+    <p class="story-p">推开木头记分亭的小门，里头暖烘烘的。桌上挂着三件样衣背心，胸口别着印好的冰蓝号牌：<strong>3011</strong>、<strong>3042</strong>、<strong>3123</strong>。</p>
+    <p class="story-p">小美翻开记录本念规则：“全校号牌统一都是<strong>四位数字</strong>——第 1 位代表年级，第 2、3 位代表班级，第 4 位代表接力棒次。”</p>
+    <p class="story-p">轮到补写“三年级 2 班第 4 棒”的号牌时，阿禾刷刷写下 <strong>324</strong>。小美一把按住他的手腕：“班级占着固定的两位，2 班前面得请一个 0 来守住十位空座！”</p>
+    <figure class="illus-figure">
+      <div class="illus-wrap zoomable" data-cap="小美用蓝铅笔点着号牌 3024 里被红圈标出的 0，旁边打叉的 324 少了一位。">
+        <img src="img/02-ch1-bib-code.webp" alt="小美指着冰蓝号牌 3024 里红圈标出的 0，旁边放着打叉的 324 纸卡" />
+        <span class="zoom-hint">🔍 点图放大</span>
+      </div>
+      <figcaption class="illus-caption">图 1 · 为什么“三年级 2 班第 4 棒”要写成 3024，不能省掉中间的 0？</figcaption>
+    </figure>
+    <section class="widget" aria-label="号牌补零互动机关">
+      <div class="widget-prompt">✨ 先猜一猜，再动手试</div>
+      <h3 class="widget-title">机关一：帮“三年级 2 班第 4 棒”挑出正确的四位号牌</h3>
+      <div class="widget-stage">
+        <div class="btn-row">
+          <button class="act-btn" data-w1="324" type="button">324</button>
+          <button class="act-btn" data-w1="3024" type="button">3024</button>
+          <button class="act-btn" data-w1="3204" type="button">3204</button>
+        </div>
+        <div class="feedback" id="fb1"></div>
+      </div>
+    </section>
+    <div class="insight-box">
+      <div class="insight-label">✦ 小美的发现</div>
+      <div>给比赛或物品编数字号牌时，每个信息都有固定位置；位数不够两位时，一定要在前面补上 <strong>0</strong> 占住空位，不能随便省掉！</div>
+    </div>
+    <div class="chap-nav">
+      <span></span>
+      <button class="nav-btn primary" data-goto="2" type="button">下一章：谁的赛道多亮了一格蓝 →</button>
+    </div>
+  </article>
+
+  <!-- CHAPTER 2 -->
+  <article class="chapter" id="chap-2" data-chap="2">
+    <div class="chap-header">
+      <span class="chap-capsule">第 2 / 4 章</span>
+      <span class="badge-status" id="status-2">☆ 关卡待核对</span>
+    </div>
+    <h2 class="chap-title">二　谁的赛道多亮了一格蓝</h2>
+    <p class="story-p">小美抽出两张一模一样长的 200 米赛道进度卡，每张都平均分成了 <strong>5 格</strong>。一班试跑完成了 <strong>3/5</strong>（3 格），二班完成了 <strong>4/5</strong>（4 格）。</p>
+    <figure class="illus-figure">
+      <div class="illus-wrap zoomable" data-cap="两张同样长、都平均分成 5 格的进度卡：左边涂 3 格，右边涂 4 格，红色尖角牌开口朝向格数更多的一边。">
+        <img src="img/03-ch2-same-whole.webp" alt="小美在木桌前用蓝铅笔指着两张五等分赛道进度卡，左边涂三格蓝，右边涂四格蓝" />
+        <span class="zoom-hint">🔍 点图放大</span>
+      </div>
+      <figcaption class="illus-caption">图 2 · 同长赛道都平均分 5 格：3/5 和 4/5 一对齐，右边多出整整 1 格！</figcaption>
+    </figure>
+    <section class="widget" aria-label="同长赛道涂格对比机关">
+      <div class="widget-prompt">✨ 先猜一猜，再动手试</div>
+      <h3 class="widget-title">机关二：点一点方格涂色，再试试左右交换位置</h3>
+      <div class="widget-stage">
+        <div class="bar-wrap">
+          <div class="bar-label"><span id="lblA">一班（请涂 3 格）</span> · 当前 <span id="cntA">0</span>/5</div>
+          <div class="strip" id="barA" role="group" aria-label="上方赛道五等分条">
+            <button class="strip-cell" type="button" aria-pressed="false">1/5</button>
+            <button class="strip-cell" type="button" aria-pressed="false">1/5</button>
+            <button class="strip-cell" type="button" aria-pressed="false">1/5</button>
+            <button class="strip-cell" type="button" aria-pressed="false">1/5</button>
+            <button class="strip-cell" type="button" aria-pressed="false">1/5</button>
+          </div>
+        </div>
+        <div class="bar-wrap">
+          <div class="bar-label"><span id="lblB">二班（请涂 4 格）</span> · 当前 <span id="cntB">0</span>/5</div>
+          <div class="strip" id="barB" role="group" aria-label="下方赛道五等分条">
+            <button class="strip-cell" type="button" aria-pressed="false">1/5</button>
+            <button class="strip-cell" type="button" aria-pressed="false">1/5</button>
+            <button class="strip-cell" type="button" aria-pressed="false">1/5</button>
+            <button class="strip-cell" type="button" aria-pressed="false">1/5</button>
+            <button class="strip-cell" type="button" aria-pressed="false">1/5</button>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="act-btn" id="w2Flip" type="button">⇄ 交换一班和二班位置</button>
+        </div>
+        <div class="feedback" id="fb2"></div>
+      </div>
+    </section>
+    <p class="story-p">阿禾又翻出另外两张 200 米进度卡：左边平分 4 格涂 1 格（<strong>1/4</strong>，每格 50 米），右边平分 5 格涂 1 格（<strong>1/5</strong>，每格 40 米）。上下一叠，平分 4 格的那一格明显更宽！</p>
+    <div class="insight-box">
+      <div class="insight-label">✦ 小美的发现</div>
+      <div>同样长的两条赛道，平均分成的份数一样时，涂的格数越多就越长（4/5 ＞ 3/5）；都只取 1 格时，平均分的份数越少，每一格反而越宽（1/4 ＞ 1/5）！</div>
+    </div>
+    <div class="chap-nav">
+      <button class="nav-btn" data-goto="1" type="button">← 上一章</button>
+      <button class="nav-btn primary" data-goto="3" type="button">下一章：歪掉的三面小旗 →</button>
+    </div>
+  </article>
+
+  <!-- CHAPTER 3 -->
+  <article class="chapter" id="chap-3" data-chap="3">
+    <div class="chap-header">
+      <span class="chap-capsule">第 3 / 4 章</span>
+      <span class="badge-status" id="status-3">☆ 关卡待核对</span>
+    </div>
+    <h2 class="chap-title">三　歪掉的三面小旗能算四分之一吗</h2>
+    <p class="story-p">100 米冲刺道上插了 3 面小红旗，把跑道隔成了 4 段。阿禾差点直接记成“第一段占 1/4”，小美拉直黄色皮尺一量——前两段各 20 米，后两段各 30 米，四段根本不一样长！</p>
+    <figure class="illus-figure">
+      <div class="illus-wrap zoomable" data-cap="100 米黄色皮尺拉直在雪地上，前两面小红旗间距明显很窄，后两段很宽，没有平均分。">
+        <img src="img/04-ch3-unequal-flags.webp" alt="小美蹲在雪地跑道黄色皮尺旁指着间距不等的三面小红旗，阿禾拿着多余红旗露出惊讶表情" />
+        <span class="zoom-hint">🔍 点图放大</span>
+      </div>
+      <figcaption class="illus-caption">图 3 · 虽然插了 3 面旗分成 4 段，但前窄后宽没有平均分，第一段能算 1/4 吗？</figcaption>
+    </figure>
+    <section class="widget" aria-label="平均分重插小旗机关">
+      <div class="widget-prompt">✨ 先猜一猜，再动手试</div>
+      <h3 class="widget-title">机关三：帮小美和阿禾把 100 米冲刺道重插成平均 4 段</h3>
+      <div class="widget-stage">
+        <div id="trackVis" class="strip" style="height:40px;">
+          <div style="width:20%;background:#fdecec;border-right:2px solid #b83b3b;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;">20m</div>
+          <div style="width:20%;background:#fff;border-right:2px solid #b83b3b;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;">20m</div>
+          <div style="width:30%;background:#fff;border-right:2px solid #b83b3b;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;">30m</div>
+          <div style="width:30%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;">30m</div>
+        </div>
+        <div class="btn-row">
+          <button class="act-btn" id="btnUneven" type="button">看插歪的 4 段</button>
+          <button class="act-btn primary" id="btnEven" type="button">按 25m/50m/75m 重插小旗</button>
+        </div>
+        <div class="feedback show warn" id="fb3">这四段是 20m、20m、30m、30m，长短不相等，没有平均分，第一段不能写成 1/4！</div>
+      </div>
+    </section>
+    <div class="insight-box">
+      <div class="insight-label">✦ 小美的发现</div>
+      <div>想用“几分之一”表示一部分和整体的关系，第一条硬规矩就是<strong>平均分</strong>；只要每一份的大小不相等，就不能直接写成几分之一！</div>
+    </div>
+    <div class="chap-nav">
+      <button class="nav-btn" data-goto="2" type="button">← 上一章</button>
+      <button class="nav-btn primary" data-goto="4" type="button">下一章：短道的一半和长道的四分之一 →</button>
+    </div>
+  </article>
+
+  <!-- CHAPTER 4 -->
+  <article class="chapter" id="chap-4" data-chap="4">
+    <div class="chap-header">
+      <span class="chap-capsule">第 4 / 4 章</span>
+      <span class="badge-status" id="status-4">☆ 关卡待核对</span>
+    </div>
+    <h2 class="chap-title">四　短道的一半和长道的四分之一</h2>
+    <p class="story-p">最后一张热身单写着：<strong>短道绕桩赛全程 40 米</strong>，完成了 <strong>1/2</strong>；<strong>长道耐力赛全程 100 米</strong>，完成了 <strong>1/4</strong>。阿禾脱口说出“1/2 大”，小美却把两条按比例剪好的纸条左端一对齐——</p>
+    <figure class="illus-figure">
+      <div class="illus-wrap zoomable" data-cap="木桌上并排对齐的两条纸条：短道 40 米的橙色 1/2（20 米）明显比长道 100 米的蓝色 1/4（25 米）短一截。">
+        <img src="img/05-ch4-diff-whole.webp" alt="小美和阿禾在木桌前对比两条不等长纸条，短纸条的橙色一半比长纸条的蓝色四分之一更短" />
+        <span class="zoom-hint">🔍 点图放大</span>
+      </div>
+      <figcaption class="illus-caption">图 4 · 全程总长不一样时，长道的 1/4（25 米）居然比短道的 1/2（20 米）更长！</figcaption>
+    </figure>
+    <section class="widget" aria-label="不等整体对比机关">
+      <div class="widget-prompt">✨ 先猜一猜，再动手试</div>
+      <h3 class="widget-title">机关四：哪支队伍今晚实际热身跑得更远？</h3>
+      <div class="widget-stage">
+        <div class="btn-row">
+          <button class="act-btn" data-w4="short" type="button">短道队（40 米的 1/2）</button>
+          <button class="act-btn" data-w4="long" type="button">长道队（100 米的 1/4）</button>
+        </div>
+        <div id="w4Vis" style="display:none;margin-top:12px;">
+          <div class="bar-label">短道全程 40 米 → 橙色 1/2 ＝ 20 米</div>
+          <div class="strip" style="width:40%;height:28px;">
+            <div class="strip-cell orange">20m</div>
+            <div class="strip-cell">20m</div>
+          </div>
+          <div class="bar-label" style="margin-top:8px;">长道全程 100 米 → 蓝色 1/4 ＝ 25 米</div>
+          <div class="strip" style="width:100%;height:28px;">
+            <div class="strip-cell blue">25m</div>
+            <div class="strip-cell">25m</div>
+            <div class="strip-cell">25m</div>
+            <div class="strip-cell">25m</div>
+          </div>
+        </div>
+        <div class="feedback" id="fb4"></div>
+      </div>
+    </section>
+    <div class="insight-box">
+      <div class="insight-label">✦ 小美的发现</div>
+      <div>比较两个分数对应的实际长度时，先看<strong>整体一不一样长</strong>；整体不同时，不能只看分数表面大小，要分别算出各自的实际数量再比较！</div>
+    </div>
+
+    <div class="celebrate" id="celebrateBox">
+      <strong>🎉 四道关卡全部核对完毕！</strong>
+      <p style="margin:6px 0 0;">明早的雪地接力赛一切就绪，去配套练习里小试身手吧！</p>
+    </div>
+
+    <details class="chat-card">
+      <summary>💬 读完聊一句（饭桌/散步延伸小问题）</summary>
+      <p>如果爸爸的大保温杯能装满一大杯水，你的小水杯只能装半大杯水，两人都喝了自己水杯的 1/2，谁喝到的水更多？为什么？</p>
+    </details>
+
+    <div class="chap-nav">
+      <button class="nav-btn" data-goto="3" type="button">← 上一章</button>
+      <a class="nav-btn primary" href="../snow-relay-lianxi/">去做配套练习（7 题）→</a>
+    </div>
+  </article>
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="放大查看插画">
+  <img id="lightboxImg" src="" alt="" />
+  <div class="lightbox-cap" id="lightboxCap"></div>
+</div>
+
+<script src="../common/nav.js"></script>
+<script src="story.js"></script>
+</body>
+</html>
