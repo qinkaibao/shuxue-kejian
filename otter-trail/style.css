@@ -1,0 +1,63 @@
+*{box-sizing:border-box}
+:root{--ink:#193b44;--river:#006c70;--reed:#a54921;--line:#c1d6d1;--paper:#fffcf4}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.84 "Microsoft YaHei","PingFang SC",sans-serif}
+main{width:min(92%,720px);margin:auto;padding:0 0 55px}
+.cover{text-align:center;padding:36px 0 22px}
+h1,h2{font-family:"STZhongsong","Songti SC",serif;margin:0;line-height:1.38;text-wrap:balance}
+h1{font-size:clamp(26px,6.7vw,44px);letter-spacing:.025em}
+h2{font-size:clamp(21px,5vw,28px);display:flex;align-items:baseline;gap:12px;margin:0 0 18px;scroll-margin-top:85px}
+h2 span{color:var(--reed);font:italic bold 1.04em Georgia,serif;flex-shrink:0}
+nav{display:flex;justify-content:center;gap:clamp(6px,4vw,32px);margin-top:12px}
+a{color:var(--river);text-underline-offset:5px}
+nav a{font-size:15px;padding:6px 1px}
+section{border-top:1px solid #dbccaf;padding:24px 0 44px}
+section>p{font-size:clamp(19px,3vw,22px);line-height:1.95;margin:1em auto;max-width:29em;letter-spacing:.02em}
+.scene{background:url(marsh.png) no-repeat;background-size:201% 201%;aspect-ratio:3/2;border-radius:4px 30px;box-shadow:0 8px 24px #434b4114;margin:0 0 30px}
+.s1{background-position:right top}.s2{background-position:left bottom}.s3{background-position:right bottom}
+.lab,.chat,.task{background:#eaf4ef;border:1px solid var(--line);border-radius:19px;padding:clamp(14px,4vw,26px);margin:30px 0}
+.lab strong,.tag{color:var(--river);font-weight:bold}
+.lab p,.task p{margin:6px 0 16px}
+.screen{font-size:16px}
+.row,.actions,.pair{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:12px 0}
+.pair{display:grid;grid-template-columns:1fr 1fr}
+button,input,.go{font:inherit;touch-action:manipulation}
+main button,.go{cursor:pointer;border:1px solid #88b4ae;border-radius:11px;color:var(--ink);background:white;padding:8px 13px;line-height:1.46;min-height:46px;font-weight:600}
+main button:hover{border-color:#076b71}
+main button[aria-pressed=true],main .primary,.go{color:white;background:var(--river);border-color:var(--river)}
+main button:disabled{cursor:default}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #dd7828;outline-offset:3px}
+.go{display:block;text-decoration:none;text-align:center;margin:14px auto;width:fit-content;padding:12px 22px}
+.track{display:flex;height:36px;gap:0;border-radius:5px;overflow:hidden;box-shadow:0 0 0 1px #839e9b;margin:6px 0 14px}
+.track i{min-width:0;flex:1;background:#fff;box-shadow:inset -1px 0 #93aeab;display:grid;place-items:center;font:600 14px/1 Arial;color:#536d6b}
+.track .wet,.taps button[aria-pressed=true]{background:var(--river);color:white}
+.track .sun{background:#ae4a23;color:white}
+.track .edge{box-shadow:inset -3px 0 var(--ink)}
+.live,.fb{color:#924018;font-weight:600;line-height:1.65}
+.live:empty,.fb:empty{display:none}
+main .sign{font-size:23px;min-width:58px;padding:5px 10px}
+.expr{font:bold 23px/1.4 Georgia,serif;text-align:center;padding:7px}
+.frac{display:inline-grid;text-align:center;vertical-align:middle;line-height:1.17;font:600 1.06em/1.2 Georgia,serif;margin:3px 2px}
+.frac span:first-child{border-bottom:1.5px solid currentColor;padding:0 .22em}
+.frac i{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.part{margin-top:13px}
+.part:has(.symbols)>div:first-child{font-size:21px}
+summary{font-weight:bold;cursor:pointer}
+.task{background:#fffefa;border-color:#dbd3c4;margin:18px 0;scroll-margin-top:95px}
+.task.done{border-color:var(--river);background:#f4faf6}
+.task h2{font:700 20px/1.6 "Microsoft YaHei",sans-serif;margin-bottom:12px}
+.task input{width:100px;max-width:100%;border:2px solid #73a29d;background:#fff;padding:6px 10px;border-radius:10px;text-align:center;color:var(--ink)}
+.task .tag,.caption,footer{font-size:15px;color:#42655e}
+.task .options{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+.task .options button{text-align:left;flex:1 1 42%}
+.task .options.symbols button{flex:0 1 60px;text-align:center;font-size:22px}
+.task .options.long button{flex:1 1 100%}
+.taps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:10px 0}
+.taps button{padding:5px}
+.done .fb{color:var(--river)}
+.task details{padding:12px 0;border-top:1px dashed var(--line);margin-top:12px}
+.task details[hidden],button[hidden]{display:none}
+#steps{display:flex;align-items:center;gap:6px;justify-content:center;margin:12px auto}
+#steps a{flex:0 1 36px;border-radius:50%;aspect-ratio:1;text-decoration:none;background:#e5eee8;display:grid;place-items:center;font-size:15px}
+#steps a.ok{background:var(--river);color:white}
+@media(max-width:760px){#siteNav .sn-title{display:none}#siteNav .sn-row{gap:4px;flex-wrap:wrap}#siteNav .sn-btn{font-size:13px;padding:0 6px;min-height:36px}#siteNav .sn-prog{font-size:13px}.cover{padding:24px 0 16px}section{padding:20px 0}.scene{margin-bottom:16px}.lab,.task{font-size:17px}main button{padding:8px 10px}}
+@media(max-width:385px){#siteNav #snReload{display:none}nav{gap:12px}}

@@ -807,7 +807,9 @@
   渲染时会自动按 date 从新到旧排序，最近 3 天内的条目自动加「新」徽章。
 */
 const ITEMS = [
+  {type:'story',id:'otter-trail',title:'芦苇荡里的第二条尾巴',date:'2026-12-12',emoji:'🦦',tone:'tone-d',desc:'一只水獭滑进水里，远处怎么还有一条尾巴？跟小美剪录像，先比哪段更长，再把比较符号摆过来。',path:'otter-trail/'},
   {type:'story',id:'ink-ticket',title:'旧电影院的晕墨票根',date:'2026-12-09',emoji:'🎬',tone:'tone-d',desc:'多位数乘一位数 · 竖式谜、进位数位与最小积（7 图互动绘本）',path:'ink-ticket/'},
+  {type:'practice',id:'otter-trail-lianxi',title:'芦苇荡里的第二条尾巴配套练习',date:'2026-12-12',emoji:'📝',tone:'tone-b',desc:'9 题，选长短、摆符号、点格子、找边界，最后练口算和验算。',path:'otter-trail-lianxi/',total:9,reportId:'otter-trail-lianxi'},
   {type:'practice',id:'ink-ticket-lianxi',title:'旧电影院的晕墨票根配套练习',date:'2026-12-09',emoji:'📝',tone:'tone-b',desc:'八题：个位尾数竖式谜、进位数位意义、双解估算淘汰、四牌排最小积，加一道分数复训回访。',path:'ink-ticket-lianxi/',total:8,reportId:'ink-ticket-lianxi'},
   {type:'story',id:'star-clock',title:'发条钟塔的碎星拼图',date:'2026-12-09',emoji:'🕰️',tone:'tone-a',desc:'雪后的老钟塔停摆在四点半。小美跟着发条猫头鹰嗒嗒闯过四道分数机关，在画册插图与动手拼格里弄懂几分之几、比大小与由 1/6 还原整体。',path:'star-clock/'},
   {type:'practice',id:'star-clock-lianxi',title:'发条钟塔的碎星拼图配套练习',date:'2026-12-09',emoji:'📝',tone:'tone-b',desc:'八题：彩灯填数、涂色与读法辨错、同大比大小多选、二次等分、动手拼 1/5 还原整体、无图迁移，加一道口算进退位复训回访。',path:'star-clock-lianxi/',total:8,reportId:'star-clock-lianxi'},
@@ -992,7 +994,7 @@ const ITEMS = [
     type: 'practice', id: 'cuoti-lianxi', title: '错题再练', date: '2026-10-29',
     emoji: '✏️', tone: 'tone-e',
     desc: '把收好的错题再做一次，做对就记已掌握。',
-    path: 'cuoti-lianxi/', total: 206, reportId: 'cuoti-lianxi', omitSummary: true
+    path: 'cuoti-lianxi/', total: 254, reportId: 'cuoti-lianxi', omitSummary: true
   },
   {
     type: 'practice', id: 'changdu-zhuanti', title: '长度换算专题', date: '2026-10-18',

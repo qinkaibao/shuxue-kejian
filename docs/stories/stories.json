@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-09",
+  "generated": "2026-12-12",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 102,
-    "stories": 50,
-    "practices": 52
+    "items": 104,
+    "stories": 51,
+    "practices": 53
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "otter-trail",
+      "type": "story",
+      "title": "芦苇荡里的第二条尾巴",
+      "date": "2026-12-12",
+      "path": "otter-trail/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/otter-trail/",
+      "desc": "一只水獭滑进水里，远处怎么还有一条尾巴？跟小美剪录像，先比哪段更长，再把比较符号摆过来。",
+      "theme": "动物与自然。录像条上分两步比较、交换左右、等分大小、严格超过与实际秒数。",
+      "used_slug": "otter-trail"
+    },
+    {
+      "id": "otter-trail-lianxi",
+      "type": "practice",
+      "title": "芦苇荡里的第二条尾巴配套练习",
+      "date": "2026-12-12",
+      "path": "otter-trail-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/otter-trail-lianxi/",
+      "desc": "9 题，选长短、摆符号、点格子、找边界，最后练口算和验算。",
+      "total": 9,
+      "reportId": "otter-trail-lianxi"
+    },
     {
       "id": "ink-ticket",
       "type": "story",
@@ -1017,7 +1039,7 @@
       "path": "cuoti-lianxi/",
       "page": "https://qinkaibao.github.io/shuxue-kejian/cuoti-lianxi/",
       "desc": "把收好的错题再做一次，做对就记已掌握。",
-      "total": 206,
+      "total": 254,
       "reportId": "cuoti-lianxi",
       "omitSummary": true
     },

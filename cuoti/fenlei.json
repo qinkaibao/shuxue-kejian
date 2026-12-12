@@ -1,7 +1,7 @@
 [
   {
     "分类": "口算数位与进退位",
-    "错题数": 59,
+    "错题数": 62,
     "pages": [
       {
         "名称": "错题练习册",
@@ -9,9 +9,16 @@
         "题数": 4,
         "reportId": "lianxi",
         "localStorageKey": "lianxi_kejian_v1"
+      },
+      {
+        "名称": "芦苇荡里的第二条尾巴",
+        "url": "https://qinkaibao.github.io/shuxue-kejian/otter-trail-lianxi/",
+        "题数": 1,
+        "reportId": "otter-trail-lianxi",
+        "localStorageKey": "kejian-report-v1:otter-trail-lianxi"
       }
     ],
-    "相关练习题数合计": 4
+    "相关练习题数合计": 5
   },
   {
     "分类": "长度单位与换算",
@@ -339,15 +346,31 @@
   },
   {
     "分类": "多位数乘一位数",
-    "错题数": 26,
-    "pages": [],
-    "相关练习题数合计": 0
+    "错题数": 28,
+    "pages": [
+      {
+        "名称": "芦苇荡里的第二条尾巴",
+        "url": "https://qinkaibao.github.io/shuxue-kejian/otter-trail-lianxi/",
+        "题数": 1,
+        "reportId": "otter-trail-lianxi",
+        "localStorageKey": "kejian-report-v1:otter-trail-lianxi"
+      }
+    ],
+    "相关练习题数合计": 1
   },
   {
     "分类": "分数的初步认识",
-    "错题数": 3,
-    "pages": [],
-    "相关练习题数合计": 0
+    "错题数": 9,
+    "pages": [
+      {
+        "名称": "芦苇荡里的第二条尾巴",
+        "url": "https://qinkaibao.github.io/shuxue-kejian/otter-trail-lianxi/",
+        "题数": 7,
+        "reportId": "otter-trail-lianxi",
+        "localStorageKey": "kejian-report-v1:otter-trail-lianxi"
+      }
+    ],
+    "相关练习题数合计": 7
   },
   {
     "分类": "角的认识",

@@ -1,14 +1,14 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-08",
+  "generated": "2026-12-12",
   "counts": {
-    "unique_ids": 321,
-    "loci": 352,
-    "in_public_site_bank": 206,
-    "only_in_this_catalog": 115,
+    "unique_ids": 332,
+    "loci": 364,
+    "in_public_site_bank": 219,
+    "only_in_this_catalog": 113,
     "by_topic": {
-      "多位数乘一位数": 84,
-      "口算数位与进退位": 54,
+      "多位数乘一位数": 86,
+      "口算数位与进退位": 57,
       "长度单位与换算": 34,
       "括号与运算顺序": 26,
       "看图列式与数量关系": 25,
@@ -17,7 +17,7 @@
       "两级混合运算": 13,
       "线段射线与直线": 6,
       "角的认识": 6,
-      "分数的初步认识": 7,
+      "分数的初步认识": 13,
       "数字编码": 5,
       "间隔与往返": 5,
       "有余数除法": 4,
@@ -30,7 +30,7 @@
     "by_answer_status": {
       "recorded_in_source": 318,
       "do_not_grade": 1,
-      "confirmed_for_stated_wording": 1,
+      "confirmed_for_stated_wording": 12,
       "pending_verification": 1
     },
     "by_flag": {
@@ -40,12 +40,12 @@
       "do_not_recast_as_intervals_without_recomputing": 1,
       "wording_sensitive": 2,
       "original_sheet_not_in_package": 1,
-      "pending_verification": 3
+      "pending_verification": 3,
+      "partial_correction": 1
     }
   },
   "source_notes": [
-    "本目录有 321 个错题编号、352 处错误位置；家庭整理表现有 356 个有效错题ID、388 处，2026-12-08 十二页作业及本批十二页类待核题未全部写入本目录。",
-    "网站既有《错题再练》公开题库只有其中 206 条，不能当作全部。",
+    "创作目录 332 个编号、364 处。网站错题本 254 个编号，其中 219 个与创作目录重合。两库按编号去重共 367 个。待核线索不能当作已判错。",
     "未收录完整表格、原图、路径、姓名、日期或成绩档案。",
     "题面均为结构重述；原答不是正确依据；旧错不能推断当前掌握。"
   ],

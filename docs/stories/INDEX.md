@@ -5,12 +5,13 @@
 机器可读：[stories.json](stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）  
 已占用的 id：[reserved-slugs.json](reserved-slugs.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/reserved-slugs.json)）
 
-当前目录共 102 条：故事 50 篇，练习 52 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
+当前目录共 104 条：故事 51 篇，练习 53 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
 
 ## 故事
 
 | id | 日期 | 标题 | 主题（防重复时先看这列） | 页面 |
 |---|---|---|---|---|
+| `otter-trail` | 2026-12-12 | 芦苇荡里的第二条尾巴 | 动物与自然。录像条上分两步比较、交换左右、等分大小、严格超过与实际秒数。 | [otter-trail/](https://qinkaibao.github.io/shuxue-kejian/otter-trail/) |
 | `ink-ticket` | 2026-12-09 | 旧电影院的晕墨票根 | 生活小侦探。人教版三上第四单元《多位数乘一位数》：竖式谜个位尾数突破、进位数位意义、个位双解估算淘汰、四牌排最小积。覆盖错题线索 `M-20261108-243`、`M-20261108-244`、`M-20261108-245`、`M-20261114-260`、`M-20261124-288`、`M-20261123-276`。 | [ink-ticket/](https://qinkaibao.github.io/shuxue-kejian/ink-ticket/) |
 | `star-clock` | 2026-12-09 | 发条钟塔的碎星拼图 | 分数的初步认识进阶（绘本画册版）：几分之几与 4/4=1（辨析涂色 3/4 与空白 1/4）；同分子比较（1/4 vs 1/8 叠放与切饼）；整体相同前提（大铜锣 1/8 vs 小纽扣 1/2）与同分母比较（3/8 vs 5/8）；已知 1/6 绕石柱还原 6 块连通图形（同积异形）。 | [star-clock/](https://qinkaibao.github.io/shuxue-kejian/star-clock/) |
 | `glass-garden` | 2026-12-08 | 玻璃花房的拼格图 | 分数的初步认识（认识几分之一）：平均分前提与读作汉字/写作数字规范；等大拼格连涂色块数清总份数；绳子平均分几段无关具体长度；正方形多级切分用补齐等分虚线求 1/2、1/4、1/8、1/6 及同积异形。 | [glass-garden/](https://qinkaibao.github.io/shuxue-kejian/glass-garden/) |
@@ -66,6 +67,7 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
+| `otter-trail-lianxi` | 2026-12-12 | 芦苇荡里的第二条尾巴配套练习 | 9 / otter-trail-lianxi | [otter-trail-lianxi/](https://qinkaibao.github.io/shuxue-kejian/otter-trail-lianxi/) |
 | `ink-ticket-lianxi` | 2026-12-09 | 旧电影院的晕墨票根配套练习 | 8 / ink-ticket-lianxi | [ink-ticket-lianxi/](https://qinkaibao.github.io/shuxue-kejian/ink-ticket-lianxi/) |
 | `star-clock-lianxi` | 2026-12-09 | 发条钟塔的碎星拼图配套练习 | 8 / star-clock-lianxi | [star-clock-lianxi/](https://qinkaibao.github.io/shuxue-kejian/star-clock-lianxi/) |
 | `glass-garden-lianxi` | 2026-12-08 | 玻璃花房的拼格图配套练习 | 8 / glass-garden-lianxi | [glass-garden-lianxi/](https://qinkaibao.github.io/shuxue-kejian/glass-garden-lianxi/) |
@@ -113,7 +115,7 @@
 | `wangfan` | 2026-10-19 | 来来回回走了多远 | 10 / wangfan | [wangfan/](https://qinkaibao.github.io/shuxue-kejian/wangfan/) |
 | `tiehuan` | 2026-10-19 | 铁环扣在一起有多长 | 6 / tiehuan | [tiehuan/](https://qinkaibao.github.io/shuxue-kejian/tiehuan/) |
 | `cuoti` | 2026-10-29 | 错题本 |  | [cuoti/](https://qinkaibao.github.io/shuxue-kejian/cuoti/) |
-| `cuoti-lianxi` | 2026-10-29 | 错题再练 | 206 / cuoti-lianxi | [cuoti-lianxi/](https://qinkaibao.github.io/shuxue-kejian/cuoti-lianxi/) |
+| `cuoti-lianxi` | 2026-10-29 | 错题再练 | 254 / cuoti-lianxi | [cuoti-lianxi/](https://qinkaibao.github.io/shuxue-kejian/cuoti-lianxi/) |
 | `changdu-zhuanti` | 2026-10-18 | 长度换算专题 | 27 / changdu-zhuanti | [changdu-zhuanti/](https://qinkaibao.github.io/shuxue-kejian/changdu-zhuanti/) |
 | `danwei-lianxi` | 2026-10-18 | 长度单位换算 | 26 / danwei-lianxi | [danwei-lianxi/](https://qinkaibao.github.io/shuxue-kejian/danwei-lianxi/) |
 | `lianxi` | 2026-10-16 | 错题练习册 | 31 / lianxi | [lianxi/](https://qinkaibao.github.io/shuxue-kejian/lianxi/) |
