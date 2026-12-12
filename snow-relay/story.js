@@ -1,11 +1,41 @@
 (function () {
+  var currentChap = 1;
+  var bookEl = document.getElementById('book');
+
   if (window.SiteNav && typeof window.SiteNav.mount === 'function') {
     window.SiteNav.mount({
       title: '雪地接力赛的冰蓝号牌',
       pageId: 'snow-relay',
       reading: true,
-      dir: '../index.html'
+      dir: '../index.html',
+      home: function () {
+        goToChapter(1, false);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      },
+      progress: function () {
+        if (!bookEl || bookEl.classList.contains('paged-mode')) {
+          return '第 ' + currentChap + ' / 4 章';
+        }
+        var chaps = Array.prototype.slice.call(document.querySelectorAll('.chapter'));
+        var idx = 0;
+        chaps.forEach(function (c, i) {
+          if (c.getBoundingClientRect().top <= 220) idx = i;
+        });
+        return '第 ' + (idx + 1) + ' / 4 章';
+      }
     });
+    var snSheet = document.getElementById('snSheet');
+    if (snSheet) {
+      snSheet.addEventListener('click', function (e) {
+        var btn = e.target && e.target.closest ? e.target.closest('button[data-go]') : null;
+        if (!btn) return;
+        var targetEl = document.getElementById(btn.getAttribute('data-go'));
+        var chapEl = targetEl && targetEl.closest ? targetEl.closest('.chapter') : null;
+        if (chapEl && chapEl.getAttribute('data-chap')) {
+          goToChapter(Number(chapEl.getAttribute('data-chap')), true);
+        }
+      }, true);
+    }
   }
 
   var soundOn = true;
@@ -38,7 +68,6 @@
   }
 
   var solved = { 1: false, 2: false, 3: false, 4: false };
-  var bookEl = document.getElementById('book');
   var modeBtn = document.getElementById('modeToggle');
   var soundBtn = document.getElementById('soundToggle');
   var starCounter = document.getElementById('starCounter');
@@ -65,15 +94,21 @@
     }
   }
 
-  function goToChapter(n) {
+  function refreshSiteNavProgress() {
+    try { window.dispatchEvent(new Event('scroll')); } catch (e) {}
+  }
+
+  function goToChapter(n, shouldScroll) {
+    currentChap = n;
     document.querySelectorAll('.chap-dot').forEach(function (d) {
       d.classList.toggle('current', Number(d.getAttribute('data-chap')) === n);
     });
     document.querySelectorAll('.chapter').forEach(function (c) {
       c.classList.toggle('active', Number(c.getAttribute('data-chap')) === n);
     });
+    refreshSiteNavProgress();
     var target = document.getElementById('chap-' + n);
-    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (shouldScroll !== false && target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   document.querySelectorAll('.chap-dot').forEach(function (btn) {
@@ -89,6 +124,7 @@
       var isPaged = bookEl.classList.toggle('paged-mode');
       modeBtn.classList.toggle('active', isPaged);
       modeBtn.textContent = isPaged ? '📖 绘本翻页' : '📜 全文滚动';
+      refreshSiteNavProgress();
     });
   }
   if (soundBtn) {
@@ -144,10 +180,18 @@
     document.getElementById('cntB').textContent = b2;
     var targetA = w2Flip ? 4 : 3;
     var targetB = w2Flip ? 3 : 4;
+    var nameA = w2Flip ? '二班' : '一班';
+    var nameB = w2Flip ? '一班' : '二班';
     if (b1 === targetA && b2 === targetB) {
       var sign = w2Flip ? '＞' : '＜';
-      showFb('fb2', 'ok', '核对成功！左边 ' + b1 + '/5 ' + sign + ' 右边 ' + b2 + '/5，大嘴巴永远朝向格数更多的那一边！');
+      showFb('fb2', 'ok', '核对成功！' + nameA + ' ' + b1 + '/5 ' + sign + ' ' + nameB + ' ' + b2 + '/5，不管怎么交换位置，大嘴巴永远朝向格数更多的那一边！');
       markSolved(2);
+    } else {
+      var fb = document.getElementById('fb2');
+      if (fb) {
+        fb.className = 'feedback';
+        fb.textContent = '';
+      }
     }
   }
   document.querySelectorAll('#barA .strip-cell, #barB .strip-cell').forEach(function (cell) {
@@ -162,16 +206,24 @@
   if (flipBtn) {
     flipBtn.addEventListener('click', function () {
       playClick();
+      var cellsA = Array.prototype.slice.call(document.querySelectorAll('#barA .strip-cell'));
+      var cellsB = Array.prototype.slice.call(document.querySelectorAll('#barB .strip-cell'));
+      var stateA = cellsA.map(function (c) { return c.classList.contains('blue'); });
+      var stateB = cellsB.map(function (c) { return c.classList.contains('blue'); });
+      cellsA.forEach(function (c, i) {
+        var on = !!stateB[i];
+        c.classList.toggle('blue', on);
+        c.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      cellsB.forEach(function (c, i) {
+        var on = !!stateA[i];
+        c.classList.toggle('blue', on);
+        c.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
       w2Flip = !w2Flip;
       document.getElementById('lblA').textContent = w2Flip ? '二班（请涂 4 格）' : '一班（请涂 3 格）';
       document.getElementById('lblB').textContent = w2Flip ? '一班（请涂 3 格）' : '二班（请涂 4 格）';
-      document.querySelectorAll('#barA .strip-cell, #barB .strip-cell').forEach(function (c) {
-        c.classList.remove('blue');
-        c.setAttribute('aria-pressed', 'false');
-      });
-      document.getElementById('cntA').textContent = '0';
-      document.getElementById('cntB').textContent = '0';
-      document.getElementById('fb2').className = 'feedback';
+      updateW2();
     });
   }
 

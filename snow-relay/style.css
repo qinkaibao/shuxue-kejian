@@ -195,6 +195,7 @@ body {
   padding: 20px 18px 22px;
   margin-bottom: 20px;
   box-shadow: var(--shadow);
+  scroll-margin-top: calc(var(--sn-h, 46px) + 96px);
 }
 .book.paged-mode .chapter { display: none; }
 .book.paged-mode .chapter.active { display: block; }
