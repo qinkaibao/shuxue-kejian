@@ -5,12 +5,13 @@
 机器可读：[stories.json](stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）  
 已占用的 id：[reserved-slugs.json](reserved-slugs.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/reserved-slugs.json)）
 
-当前目录共 106 条：故事 52 篇，练习 54 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
+当前目录共 108 条：故事 53 篇，练习 55 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
 
 ## 故事
 
 | id | 日期 | 标题 | 主题（防重复时先看这列） | 页面 |
 |---|---|---|---|---|
+| `origami-lamp` | 2026-12-12 | 折纸温室的拼片灯 | 奇幻小机关/解谜。人教版三上第六单元《分数的初步认识》进阶（不等大图形画辅助虚线切等大块、1/4 再对折得 1/8、同分母分数加减分母不变、1 减几分之几变身 8/8、1/2 拆 4/8 凑整 1）＋ 加减互逆验算与整千退位复训（`M-20261208-354`、`M-20261208-319`、`M-20261212-362`、`M-20261208-327`）。 | [origami-lamp/](https://qinkaibao.github.io/shuxue-kejian/origami-lamp/) |
 | `snow-relay` | 2026-12-12 | 雪地接力赛的冰蓝号牌 | 校园日常与好友协作。人教版三上第六单元《分数的初步认识》综合比较（同分母/同分子、平均分反例、不等整体算实际米数）＋ 数字编码固定位段补零复训（`M-20261212-359`~`365`、`M-20261124-292`、`294`）。 | [snow-relay/](https://qinkaibao.github.io/shuxue-kejian/snow-relay/) |
 | `otter-trail` | 2026-12-12 | 芦苇荡里的第二条尾巴 | 动物与自然。录像条上分两步比较、交换左右、等分大小、严格超过与实际秒数。 | [otter-trail/](https://qinkaibao.github.io/shuxue-kejian/otter-trail/) |
 | `ink-ticket` | 2026-12-09 | 旧电影院的晕墨票根 | 生活小侦探。人教版三上第四单元《多位数乘一位数》：竖式谜个位尾数突破、进位数位意义、个位双解估算淘汰、四牌排最小积。覆盖错题线索 `M-20261108-243`、`M-20261108-244`、`M-20261108-245`、`M-20261114-260`、`M-20261124-288`、`M-20261123-276`。 | [ink-ticket/](https://qinkaibao.github.io/shuxue-kejian/ink-ticket/) |
@@ -68,6 +69,7 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
+| `origami-lamp-lianxi` | 2026-12-12 | 折纸温室的拼片灯配套练习 | 8 / origami-lamp-lianxi | [origami-lamp-lianxi/](https://qinkaibao.github.io/shuxue-kejian/origami-lamp-lianxi/) |
 | `snow-relay-lianxi` | 2026-12-12 | 雪地接力赛的冰蓝号牌配套练习 | 7 / snow-relay-lianxi | [snow-relay-lianxi/](https://qinkaibao.github.io/shuxue-kejian/snow-relay-lianxi/) |
 | `otter-trail-lianxi` | 2026-12-12 | 芦苇荡里的第二条尾巴配套练习 | 9 / otter-trail-lianxi | [otter-trail-lianxi/](https://qinkaibao.github.io/shuxue-kejian/otter-trail-lianxi/) |
 | `ink-ticket-lianxi` | 2026-12-09 | 旧电影院的晕墨票根配套练习 | 8 / ink-ticket-lianxi | [ink-ticket-lianxi/](https://qinkaibao.github.io/shuxue-kejian/ink-ticket-lianxi/) |

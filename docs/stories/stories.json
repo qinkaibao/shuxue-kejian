@@ -3,12 +3,34 @@
   "generated": "2026-12-12",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 106,
-    "stories": 52,
-    "practices": 54
+    "items": 108,
+    "stories": 53,
+    "practices": 55
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "origami-lamp",
+      "type": "story",
+      "title": "折纸温室的拼片灯",
+      "date": "2026-12-12",
+      "path": "origami-lamp/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/origami-lamp/",
+      "desc": "冬至前夜的玻璃折纸温室：跟小美和小纸雀折折画辅助虚线切等大块、贴六瓣灯罩、把 1 折成 8/8，点亮冬至大莲花灯。",
+      "theme": "分数的初步认识进阶（不等大图形切等大块、同分母加减与 1 减几分之几）与加减验算退位复训。",
+      "used_slug": "origami-lamp"
+    },
+    {
+      "id": "origami-lamp-lianxi",
+      "type": "practice",
+      "title": "折纸温室的拼片灯配套练习",
+      "date": "2026-12-12",
+      "path": "origami-lamp-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/origami-lamp-lianxi/",
+      "desc": "八题：画虚线切等大块、异块组合数分数、同分母加减辨错与填数、分步算 1 减分数、撤图迁移，加两道加减互逆与整千退位复训。",
+      "total": 8,
+      "reportId": "origami-lamp-lianxi"
+    },
     {
       "id": "snow-relay",
       "type": "story",
