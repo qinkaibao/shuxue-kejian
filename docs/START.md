@@ -7,6 +7,6 @@
 3. 打开 [errors/items.json](errors/items.json) 和 [errors/README.md](errors/README.md)，按“错题攻坚 + 隔周螺旋回访”双轨选定一个**有原件结构、能自己重算**的窄切口。跳过 `do_not_grade`、`pending_verification` 里无法核实的答案。
 4. 对照 [stories/INDEX.md](stories/INDEX.md) 与首页 `index.html`，绝不只换场景重复刚写过的主线。互动按掌握度分层（具象操作对比 / 先猜后验反转）；配套练习先列覆盖对照表（核心方法落地、错题弱项与反例、撤图新数迁移、按需 0–2 题复训回访），避免整套纯单选复述故事原数，混用图上操作、填数、多选与单选，后 1–2 题撤去辅助图换新场景检验迁移。
 5. 用 [curriculum/grade3-autumn.md](curriculum/grade3-autumn.md) 看印刷页和覆盖边界，不要上传课文扫描或整章原题。
-6. 按 [site-conventions.md](site-conventions.md) 做页面和练习，跑通脚本重算与 `node tests/cloud-sync.test.cjs`，并核对 `total` 在练习页、首页 `index.html`、`INDEX.md` 和 `stories.json` 中一致。先本地预览，得到明确的发布许可再上线，上线时同步登记 `INDEX.md`、`stories.json` 和 `reserved-slugs.json`。
+6. **不凭记忆手写接口**：按 [site-conventions.md](site-conventions.md) 先核对 `common/nav.js`、`common/report.js` 与现成样板（如 `origami-lamp/`、`origami-lamp-lianxi/`、`snow-relay/`）的真实骨架，只换内容不改底座。跑通脚本重算与 `node tests/cloud-sync.test.cjs`，并核对 `total` 在练习页、首页 `index.html`、`INDEX.md` 和 `stories.json` 中一致。先本地预览（注意屏蔽测试上报，不写线上假数据），得到明确的发布许可再上线，上线时同步登记 `index.html`、`INDEX.md`、`stories.json`、`reserved-slugs.json` 与 `STATUS.md`。
 
 直接开写或修订时，请同时给出：题名与 id、选题依据（题号、自己的重算、教材页）、题目覆盖对照表、故事正文、可操作插图和配套练习。

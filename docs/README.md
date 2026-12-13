@@ -13,10 +13,19 @@
 3. [errors/README.md](https://github.com/qinkaibao/shuxue-kejian/blob/main/docs/errors/README.md) 与 [errors/items.json](https://github.com/qinkaibao/shuxue-kejian/blob/main/docs/errors/items.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/errors/items.json)）——332 条脱敏线索。
 4. [stories/INDEX.md](https://github.com/qinkaibao/shuxue-kejian/blob/main/docs/stories/INDEX.md) 与 [stories/stories.json](https://github.com/qinkaibao/shuxue-kejian/blob/main/docs/stories/stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）——已有主题，避免重复。
 5. [curriculum/README.md](https://github.com/qinkaibao/shuxue-kejian/blob/main/docs/curriculum/README.md) ——教材页码与覆盖边界（无扫描件）。
-6. [site-conventions.md](https://github.com/qinkaibao/shuxue-kejian/blob/main/docs/site-conventions.md) ——页面脚本、唯一 id、预览与发布。
+6. [site-conventions.md](https://github.com/qinkaibao/shuxue-kejian/blob/main/docs/site-conventions.md)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/site-conventions.md)）——`SiteNav` / `KejianReport` 真实签名、可直接复用的页面骨架、机关避坑与 5 处发布索引。
 7. [errata-status.md](https://github.com/qinkaibao/shuxue-kejian/blob/main/docs/errata-status.md) ——哪些旧问题已经改过，哪些仍不能猜。
 
 完整清单见 [MANIFEST.md](https://github.com/qinkaibao/shuxue-kejian/blob/main/docs/MANIFEST.md)。
+
+## 样板源码与底座（raw 可直接读取）
+
+写新页面时**先读真实骨架，只换内容不改底座**，不要凭记忆猜 `SiteNav` / `KejianReport` 参数：
+
+- 共用底座（只读勿改）：[common/nav.js](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/common/nav.js) · [common/report.js](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/common/report.js)
+- 故事样板：全文滚动 [origami-lamp/story.js](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/origami-lamp/story.js) · 翻页模式 [snow-relay/story.js](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/snow-relay/story.js)
+- 练习样板：标准单选/填数/分步 [origami-lamp-lianxi/practice.js](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/origami-lamp-lianxi/practice.js) · 多步涂格与 `updatePageExtras` [otter-trail-lianxi/practice.js](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/otter-trail-lianxi/practice.js)
+- 全站回归测试：[tests/cloud-sync.test.cjs](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/tests/cloud-sync.test.cjs)
 
 ## 然后你可以做什么
 
