@@ -16,15 +16,15 @@ window.BerryCaseQuestions = [
         var y = 14 + row * 44;
         var fill = i < 2 ? '#fde3d8' : '#fffdf8';
         var dots =
-          '<circle cx="' + (x + 20) + '" cy="' + (y + 16) + '" r="4.5" fill="#d94f4f"/>' +
-          '<circle cx="' + (x + 36) + '" cy="' + (y + 16) + '" r="4.5" fill="#d94f4f"/>' +
-          '<circle cx="' + (x + 20) + '" cy="' + (y + 30) + '" r="4.5" fill="#d94f4f"/>' +
-          '<circle cx="' + (x + 36) + '" cy="' + (y + 30) + '" r="4.5" fill="#d94f4f"/>';
+          '<circle cx="' + (x + 25) + '" cy="' + (y + 13) + '" r="4.5" fill="#d94f4f"/>' +
+          '<circle cx="' + (x + 45) + '" cy="' + (y + 13) + '" r="4.5" fill="#d94f4f"/>' +
+          '<circle cx="' + (x + 25) + '" cy="' + (y + 27) + '" r="4.5" fill="#d94f4f"/>' +
+          '<circle cx="' + (x + 45) + '" cy="' + (y + 27) + '" r="4.5" fill="#d94f4f"/>';
         cells += '<rect x="' + x + '" y="' + y + '" width="70" height="40" rx="5" fill="' + fill + '" stroke="#58698c" stroke-width="2"/>' + dots;
       }
-      return '<svg viewBox="0 0 280 154" width="265" aria-label="36颗草莓平均装在9格，每格4颗，其中2格涂浅红表示吃掉的2/9">' +
+      return '<svg viewBox="0 0 280 172" width="265" aria-label="36颗草莓平均装在9格，每格4颗，其中2格涂浅红表示吃掉的2/9">' +
         cells +
-        '<text x="140" y="148" text-anchor="middle" font-size="12" fill="#41506b" font-weight="700">共 36 颗 · 平均 9 格 · 阴影为 2/9</text>' +
+        '<text x="140" y="162" text-anchor="middle" font-size="12" fill="#41506b" font-weight="700">共 36 颗 · 平均 9 格 · 阴影为 2/9</text>' +
         '</svg>';
     },
     answer: 8,
@@ -75,11 +75,11 @@ window.BerryCaseQuestions = [
       for (var j = 0; j < 9; j++) {
         bot += '<rect x="' + (20 + j * 26) + '" y="62" width="26" height="24" fill="#dce7fb" stroke="#3d5a99" stroke-width="2"/>';
       }
-      return '<svg viewBox="0 0 280 102" width="272" aria-label="4支共28元与9支共多少元的条形对比图">' +
+      return '<svg viewBox="0 0 280 114" width="272" aria-label="4支共28元与9支共多少元的条形对比图">' +
         top +
         '<text x="132" y="35" font-size="12.5" fill="#9a5010" font-weight="800">4 支共 28 元</text>' +
         bot +
-        '<text x="137" y="99" text-anchor="middle" font-size="12.5" fill="#2c4c7e" font-weight="800">9 支共 ？元</text>' +
+        '<text x="137" y="105" text-anchor="middle" font-size="12.5" fill="#2c4c7e" font-weight="800">9 支共 ？元</text>' +
         '</svg>';
     },
     answer: 63,

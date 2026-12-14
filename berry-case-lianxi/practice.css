@@ -49,6 +49,7 @@ body {
 .back-link { color: #ffe4a8; font-weight: 700; text-decoration: none; }
 
 .q-card {
+  scroll-margin-top: calc(var(--sn-h, 48px) + 12px);
   background: var(--paper);
   border: 1.5px solid var(--border);
   border-radius: 16px;

@@ -93,7 +93,7 @@
   function renderW1() {
     var cells = '';
     var berries = '';
-    var colW = 64, rowH = 62, x0 = 22, y0 = 14;
+    var colW = 64, rowH = 62, x0 = 42, y0 = 14;
     for (var r = 0; r < 2; r++) {
       for (var c = 0; c < 4; c++) {
         var idx = r * 4 + c; // 0..7
@@ -124,12 +124,12 @@
       ? '整盒一共 24 颗蓝莓（还没分格）'
       : (w1Step === 1
         ? '平均分成 8 格：每格 24 ÷ 8 ＝ 3 颗！'
-        : '试吃 1 格(3颗) ＋ 留样 3 格(9颗) ＝ 12 颗；正装剩 4 格！');
+        : '试吃1格(3颗)＋留样3格(9颗)＝12颗，正装剩4格！');
     w1Stage.innerHTML =
-      '<svg viewBox="0 0 300 166" width="290" aria-label="24颗蓝莓平均分8格示意图">' +
-      '<rect x="20" y="12" width="260" height="128" rx="6" fill="#fffdf8" stroke="#6c4524" stroke-width="3.5"/>' +
+      '<svg viewBox="0 0 340 172" width="325" aria-label="24颗蓝莓平均分8格示意图">' +
+      '<rect x="40" y="12" width="260" height="128" rx="6" fill="#fffdf8" stroke="#6c4524" stroke-width="3.5"/>' +
       cells + berries +
-      '<text x="150" y="156" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1f3550">' + caption + '</text>' +
+      '<text x="170" y="160" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1f3550">' + caption + '</text>' +
       '</svg>';
     w1SplitBtn.disabled = w1Step >= 1;
     w1MarkBtn.disabled = w1Step !== 1;
@@ -279,29 +279,29 @@
     var rightSameDim = (w3Step >= 1);
     var rightExtraHl = (w3Step >= 1);
 
-    var svg = '<svg viewBox="0 0 300 162" width="290" aria-label="两台台秤对比：左秤1箱3罐重7千克，右秤1箱4罐重9千克">';
+    var svg = '<svg viewBox="0 0 340 168" width="325" aria-label="两台台秤对比：左秤1箱3罐重7千克，右秤1箱4罐重9千克">';
     // Left scale
-    svg += '<rect x="16" y="16" width="124" height="114" rx="12" fill="#fffdf8" stroke="#c8b38c" stroke-width="2"/>';
-    svg += '<text x="78" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#1f3550">左秤：7 千克</text>';
-    svg += '<rect x="34" y="66" width="88" height="26" rx="4" fill="#c99c66" stroke="#6e471b" stroke-width="2" opacity="' + (leftBoxDim ? '0.28' : '1') + '"/>';
-    svg += '<text x="78" y="83" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" opacity="' + (leftBoxDim ? '0.35' : '1') + '">空木箱</text>';
-    svg += drawJar(40, 44, leftJarsDim, false) + drawJar(69, 44, leftJarsDim, false) + drawJar(98, 44, leftJarsDim, false);
-    svg += '<text x="78" y="114" text-anchor="middle" font-size="11.5" font-weight="700" fill="#596778">' + (w3Step === 2 ? '7 − 6 ＝ 1 千克！' : '1 箱 ＋ 3 罐') + '</text>';
+    svg += '<rect x="12" y="14" width="146" height="118" rx="12" fill="#fffdf8" stroke="#c8b38c" stroke-width="2"/>';
+    svg += '<text x="85" y="32" text-anchor="middle" font-size="12" font-weight="800" fill="#1f3550">左秤：7 千克</text>';
+    svg += '<rect x="41" y="68" width="88" height="26" rx="4" fill="#c99c66" stroke="#6e471b" stroke-width="2" opacity="' + (leftBoxDim ? '0.28' : '1') + '"/>';
+    svg += '<text x="85" y="85" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" opacity="' + (leftBoxDim ? '0.35' : '1') + '">空木箱</text>';
+    svg += drawJar(47, 44, leftJarsDim, false) + drawJar(76, 44, leftJarsDim, false) + drawJar(105, 44, leftJarsDim, false);
+    svg += '<text x="85" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#596778">' + (w3Step === 2 ? '7 − 6 ＝ 1 千克！' : '1 箱 ＋ 3 罐') + '</text>';
 
     // Right scale
-    svg += '<rect x="158" y="16" width="128" height="114" rx="12" fill="#fffdf8" stroke="#c8b38c" stroke-width="2"/>';
-    svg += '<text x="222" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#1f3550">右秤：9 千克</text>';
-    svg += '<rect x="172" y="66" width="100" height="26" rx="4" fill="#c99c66" stroke="#6e471b" stroke-width="2" opacity="' + (rightSameDim ? '0.28' : '1') + '"/>';
-    svg += '<text x="222" y="83" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" opacity="' + (rightSameDim ? '0.35' : '1') + '">空木箱</text>';
-    svg += drawJar(174, 44, rightSameDim, false) + drawJar(197, 44, rightSameDim, false) + drawJar(220, 44, rightSameDim, false) + drawJar(245, 44, false, rightExtraHl);
-    svg += '<text x="222" y="114" text-anchor="middle" font-size="11.5" font-weight="700" fill="' + (rightExtraHl ? '#c93b2b' : '#596778') + '">' + (rightExtraHl ? '多 1 罐 ＝ 9−7 ＝ 2 千克' : '1 箱 ＋ 4 罐') + '</text>';
+    svg += '<rect x="172" y="14" width="156" height="118" rx="12" fill="#fffdf8" stroke="#c8b38c" stroke-width="2"/>';
+    svg += '<text x="250" y="32" text-anchor="middle" font-size="12" font-weight="800" fill="#1f3550">右秤：9 千克</text>';
+    svg += '<rect x="200" y="68" width="100" height="26" rx="4" fill="#c99c66" stroke="#6e471b" stroke-width="2" opacity="' + (rightSameDim ? '0.28' : '1') + '"/>';
+    svg += '<text x="250" y="85" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" opacity="' + (rightSameDim ? '0.35' : '1') + '">空木箱</text>';
+    svg += drawJar(202, 44, rightSameDim, false) + drawJar(225, 44, rightSameDim, false) + drawJar(248, 44, rightSameDim, false) + drawJar(273, 44, false, rightExtraHl);
+    svg += '<text x="250" y="116" text-anchor="middle" font-size="11" font-weight="700" fill="' + (rightExtraHl ? '#c93b2b' : '#596778') + '">' + (rightExtraHl ? '多1罐＝9−7＝2千克' : '1 箱 ＋ 4 罐') + '</text>';
 
     var cap = w3Step === 0
       ? '左右两台秤差了什么？点上方按钮消元试试！'
       : (w3Step === 1
         ? '抵消相同部分：1 罐蜂蜜 ＝ 9 − 7 ＝ 2 千克！'
-        : '左秤 3 罐重 3×2＝6 千克，空木箱 ＝ 7−6 ＝ 1 千克 ＝ 1000 克！');
-    svg += '<text x="150" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#1f3550">' + cap + '</text></svg>';
+        : '左秤3罐＝6千克，空木箱＝7−6＝1千克＝1000克！');
+    svg += '<text x="170" y="155" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1f3550">' + cap + '</text></svg>';
 
     w3Stage.innerHTML = svg;
     w3CancelBtn.disabled = w3Step >= 1;
