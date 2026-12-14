@@ -14,7 +14,7 @@ If you are asked to write a new math story, start with the public writing kit (r
 
 Kit index: [docs/README.md](docs/README.md)
 
-Rules in short: about 20 minutes of story reading (estimate, not a measured claim), focus on mathematical thinking, no real names/photos/scores, do not republish textbook scans, do not auto-publish without an explicit request, do not reuse reserved slugs, do not modify `common/*.js` or existing stories unless asked. **Never guess `SiteNav` or `KejianReport` signatures from memory** — read [docs/site-conventions.md](docs/site-conventions.md), `common/nav.js`, `common/report.js`, and the canonical reference templates (`origami-lamp/`, `snow-relay/`, `origami-lamp-lianxi/`) first, reuse the verified glue skeleton, and run `node tests/cloud-sync.test.cjs` before shipping.
+Rules in short: about 20 minutes of story reading (estimate, not a measured claim), focus on mathematical thinking, no real names/photos/scores, do not republish textbook scans, do not auto-publish without an explicit request, do not reuse reserved slugs, do not modify `common/*.js` or existing stories unless asked. **Never guess `SiteNav` or `KejianReport` signatures from memory** — read [docs/site-conventions.md](docs/site-conventions.md), `common/nav.js`, `common/report.js`, and the canonical reference templates (`origami-lamp/`, `snow-relay/`, `origami-lamp-lianxi/`) first, reuse the verified glue skeleton, and run `node tests/cloud-sync.test.cjs` **and** audit every `<svg>` (across all interactive widget steps and all practice questions) for text-border overlap, horizontal/vertical `viewBox` clipping, and sticky-header `scroll-margin-top` on chapters and `.q-card` before shipping.
 
 ## 每次续做
 
