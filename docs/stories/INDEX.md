@@ -5,12 +5,13 @@
 机器可读：[stories.json](stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）  
 已占用的 id：[reserved-slugs.json](reserved-slugs.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/reserved-slugs.json)）
 
-当前目录共 108 条：故事 53 篇，练习 55 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
+当前目录共 110 条：故事 54 篇，练习 56 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
 
 ## 故事
 
 | id | 日期 | 标题 | 主题（防重复时先看这列） | 页面 |
 |---|---|---|---|---|
+| `berry-case` | 2026-12-14 | 雾晨站台的蓝莓案 | 生活小侦探。结合近期每日一练与人教版三上第六单元压轴及错题线索：求一个整体的几分之几（24 颗分 8 格）、归一与归总、连箱称重差量倒推与千克换克、树杈/二合一综合算式添小括号（`M-20261028-180`、`M-20261029-190`、`M-20261014-086/096`、`M-20260927-050`、`M-20261029-189`）。 | [berry-case/](https://qinkaibao.github.io/shuxue-kejian/berry-case/) |
 | `origami-lamp` | 2026-12-12 | 折纸温室的拼片灯 | 奇幻小机关/解谜。人教版三上第六单元《分数的初步认识》进阶（不等大图形画辅助虚线切等大块、1/4 再对折得 1/8、同分母分数加减分母不变、1 减几分之几变身 8/8、1/2 拆 4/8 凑整 1）＋ 加减互逆验算与整千退位复训（`M-20261208-354`、`M-20261208-319`、`M-20261212-362`、`M-20261208-327`）。 | [origami-lamp/](https://qinkaibao.github.io/shuxue-kejian/origami-lamp/) |
 | `snow-relay` | 2026-12-12 | 雪地接力赛的冰蓝号牌 | 校园日常与好友协作。人教版三上第六单元《分数的初步认识》综合比较（同分母/同分子、平均分反例、不等整体算实际米数）＋ 数字编码固定位段补零复训（`M-20261212-359`~`365`、`M-20261124-292`、`294`）。 | [snow-relay/](https://qinkaibao.github.io/shuxue-kejian/snow-relay/) |
 | `otter-trail` | 2026-12-12 | 芦苇荡里的第二条尾巴 | 动物与自然。录像条上分两步比较、交换左右、等分大小、严格超过与实际秒数。 | [otter-trail/](https://qinkaibao.github.io/shuxue-kejian/otter-trail/) |
@@ -69,6 +70,7 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
+| `berry-case-lianxi` | 2026-12-14 | 雾晨站台的蓝莓案配套练习 | 8 / berry-case-lianxi | [berry-case-lianxi/](https://qinkaibao.github.io/shuxue-kejian/berry-case-lianxi/) |
 | `origami-lamp-lianxi` | 2026-12-12 | 折纸温室的拼片灯配套练习 | 8 / origami-lamp-lianxi | [origami-lamp-lianxi/](https://qinkaibao.github.io/shuxue-kejian/origami-lamp-lianxi/) |
 | `snow-relay-lianxi` | 2026-12-12 | 雪地接力赛的冰蓝号牌配套练习 | 7 / snow-relay-lianxi | [snow-relay-lianxi/](https://qinkaibao.github.io/shuxue-kejian/snow-relay-lianxi/) |
 | `otter-trail-lianxi` | 2026-12-12 | 芦苇荡里的第二条尾巴配套练习 | 9 / otter-trail-lianxi | [otter-trail-lianxi/](https://qinkaibao.github.io/shuxue-kejian/otter-trail-lianxi/) |

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>雾晨站台的蓝莓案 · 三年级上册数学互动绘本</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="book-bar">
+    <div class="book-bar-inner">
+      <div class="book-brand">
+        <span class="brand-badge">探</span>
+        <span>雾晨站台的蓝莓案</span>
+      </div>
+      <div class="bar-actions">
+        <button type="button" class="pill-btn" id="fontToggle">大字阅读</button>
+      </div>
+    </div>
+    <div class="progress-strip">
+      <span id="solvedCounter">已破解线索：0 / 4</span>
+      <div class="chapter-dots" role="navigation" aria-label="章节跳转">
+        <button type="button" class="chap-dot current" data-jump="ch1">第 1 章</button>
+        <button type="button" class="chap-dot" data-jump="ch2">第 2 章</button>
+        <button type="button" class="chap-dot" data-jump="ch3">第 3 章</button>
+        <button type="button" class="chap-dot" data-jump="ch4">第 4 章</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="book">
+    <section class="cover-card">
+      <div class="cover-art">
+        <img src="images/01-cover.webp" alt="冬日雾晨的银杏镇小火车站站台，小美和林阿姨在木柜台前核对蓝莓礼盒、红绳中国结、台秤蜂蜜罐与黄铜密码盒" data-zoom="1" />
+        <span class="zoom-hint">点击放大看插画</span>
+      </div>
+      <div class="cover-body">
+        <span class="cover-tag">三年级上册 · 分数应用 × 归一归总 × 差量倒推 × 括号算式 · 生活小侦探</span>
+        <h1>雾晨站台的蓝莓案</h1>
+        <p class="cover-lead">冬月大雾笼罩了银杏镇小火车站，一位下错站的老爷爷把蓝莓礼盒、蜂蜜箱和密码盒落在了站台驿站。小美背着小侦探包，要在返程慢车进站前，一口气破解四道连环数学谜题！</p>
+        <div class="cover-meta">
+          <div class="clue-rack" id="clueRack">
+            <span class="clue-badge" data-clue="1">① 蓝莓分格</span>
+            <span class="clue-badge" data-clue="2">② 红绳归一</span>
+            <span class="clue-badge" data-clue="3">③ 台秤消元</span>
+            <span class="clue-badge" data-clue="4">④ 括号密码</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article class="story-card">
+      <p>冬月里的头一场大雾，把银杏镇的小火车站罩得像一只暖烘烘的蒸笼。木质雨棚底下，几盏圆滚滚的暖黄站台灯还亮着，把湿漉漉的青石板照出一层浅金色的反光。</p>
+      <p>几片迟迟没落的银杏叶打着旋儿飘下来，正好贴在墨绿色慢车的车窗玻璃上。远处铁轨冒着细白的蒸汽，空气里飘着烤红薯和淡淡木头的香味。</p>
+      <p>小美裹紧鹅黄色棉衣，把红围巾往鼻尖拉了拉，斜挎着她最宝贝的帆布小侦探包，一蹦一跳地穿过检票口。今天周六，外婆坐早班慢车回来，离进站还有半个钟头，小美最爱先到站台边的“果篮驿站”木柜台前凑热闹。</p>
+      <p>柜台后头，穿着深蓝制服的林阿姨正对着一只敞开的木礼盒发愁：“小美，你背着侦探包来得可太巧啦！刚才周爷爷下错站，赶换乘车时把蓝莓礼盒、蜂蜜箱和取件密码盒落在这儿了。他半小时后搭返程车来取，托我先核对四件事，免得路上弄错、弄少！”</p>
+      <p>小美眼睛亮得像雨棚下的小灯泡，从帆布包里摸出放大镜和圆珠笔：“林阿姨别急，咱们一件一件查，保准一颗蓝莓、一克蜂蜜都不差！”</p>
+    </article>
+
+    <!-- 第 1 章 -->
+    <article class="story-card" id="ch1">
+      <span class="chap-pill">第 1 / 4 章</span>
+      <h2>一　二十四颗蓝莓少了哪几格</h2>
+      <p>林阿姨掀开松木盒盖，里面用细木条横一刀、竖三刀，严严实实地隔成了 2 行 4 列——正好 <strong>8 个一样大的小木格</strong>。每格里都躺着 3 颗裹着白霜的饱满蓝莓，一整盒刚好 <strong>24 颗</strong>。</p>
+      <p>礼盒边压着一张被雾气濡湿了边角的寄件纸条：“整盒 24 颗，其中 <strong>1/8</strong> 放进试吃小袋，<strong>3/8</strong> 放进留样蓝袋，其余全部装进正装礼盒。请核对正装礼盒里应该剩多少颗。”</p>
+      <p>小美歪着头，凭直觉嘀咕了一句：“咦？1/8 是不是拿走 1 颗，3/8 是不是拿走 3 颗呀？那 24 － 1 － 3，应该剩 20 颗吧？”</p>
+      <p>话刚出口，她自己先愣住了，拿起放大镜凑近木盒：“不对不对！要是只拿走 1 颗和 3 颗，那分母那个 <strong>8</strong> 干嘛用呢？整盒一共 24 颗，又不是分成 24 份！”</p>
+
+      <figure class="story-fig">
+        <img src="images/02-ch1-frac-grid.webp" alt="24颗蓝莓平均分在2行4列共8个木格中，每格3颗；1格贴纸签，3格围蓝丝带，其余4格沐浴晨光" data-zoom="1" />
+        <figcaption>把 24 颗蓝莓按分母 8 平均分成 8 格，每格 3 颗：试吃 1 格、留样 3 格，一眼看清剩下 4 格！</figcaption>
+      </figure>
+
+      <div class="widget-box" id="widget1">
+        <span class="widget-kicker">动手机关 1 · 把 24 颗蓝莓按分母分格</span>
+        <p class="widget-prompt">先猜一猜，再动手试：24 颗蓝莓的 1/8 和 3/8 到底各是几颗？一步步分格、标记，再选出正装礼盒应剩的颗数！</p>
+        <div class="svg-stage" id="w1Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" id="w1Split">① 按分母 8 平均分成 8 格</button>
+          <button type="button" class="w-btn amber" id="w1Mark" disabled>② 标出试吃 1/8 和留样 3/8</button>
+          <button type="button" class="w-btn" id="w1Reset">复原蓝莓盒</button>
+        </div>
+        <div class="w-btn-row" id="w1Choices">
+          <button type="button" class="w-btn" data-ans="20">正装应剩 20 颗</button>
+          <button type="button" class="w-btn" data-ans="12">正装应剩 12 颗</button>
+          <button type="button" class="w-btn" data-ans="9">正装应剩 9 颗</button>
+        </div>
+        <div class="w-status" id="w1Status">第一步：先按分母 8 把 24 颗蓝莓平均分成 8 格，算出每格有几颗！</div>
+      </div>
+
+      <p>林阿姨笑着指了指木隔板：“按分母 8 平均分，24 ÷ 8 ＝ <strong>3 颗</strong>，每一格都是整盒的 1/8！”</p>
+      <p>小美一下子豁然开朗：“原来试吃装的 1/8 是 1 格（<strong>3 颗</strong>），留样装的 3/8 是 3 格（3 × 3 ＝ <strong>9 颗</strong>）！拿走 3 ＋ 9 ＝ 12 颗，正装礼盒里应该剩 24 － 12 ＝ <strong>12 颗</strong>！”</p>
+      <p>她又得意地换了一条路验算：“直接看格子也一样！8 格里拿走 1 格和 3 格，还剩 <strong>4 格（4/8）</strong>，4 × 3 ＝ 12 颗！”林阿姨端到灯下一点，不多不少正好 12 颗，一颗没少。</p>
+
+      <div class="insight-box">
+        <strong>✦ 小美的发现：</strong>求一个整体的几分之几是多少，千万别把分子直接当成个数！先按分母把总数平均分，算出“1 份有多少个”，再乘分子；问“还剩多少”时，既可以用总数减，也可以先算剩几份再乘每份数。
+      </div>
+    </article>
+
+    <!-- 第 2 章 -->
+    <article class="story-card" id="ch2">
+      <span class="chap-pill">第 2 / 4 章</span>
+      <h2>二　红绳截完，还够系五个结吗</h2>
+      <p>蓝莓盒盖好，却发现原来绑在盒外的平安中国结散了线。林阿姨抱出一卷喜庆的大红编织绳：“刚才给 <strong>3 个</strong>同样的礼盒编中国结，一共用了 <strong>24 分米</strong>红绳。台面上还有 <strong>5 个</strong>礼盒要重系，这卷红绳只剩 <strong>40 分米</strong>，够不够呢？”</p>
+      <p>小美没急着乱猜，而是把红绳平摊在木工作台上：“3 个结用 24 分米，咱们先用木珠把绳子平均分成 3 等段，量出 <strong>1 个结</strong>到底要多长！”</p>
+
+      <figure class="story-fig">
+        <img src="images/03-ch2-unitary-bars.webp" alt="上方3个中国结对应3等段红绳，下方5个中国结对应5等段同样长度的红绳，旁边有木尺和剪刀" data-zoom="1" />
+        <figcaption>先算出 1 个中国结用 8 分米（归一），再顺着同一把尺子接出 5 段，40 分米不多不少刚刚好！</figcaption>
+      </figure>
+
+      <div class="widget-box" id="widget2">
+        <span class="widget-kicker">动手机关 2 · 先求 1 份，再接 5 个中国结</span>
+        <p class="widget-prompt">先猜一猜，再动手试：3 个中国结用 24 分米，先量出 1 个结的长度，再逐个接上 5 个结，看看 40 分米红绳够不够！</p>
+        <div class="svg-stage" id="w2Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" id="w2Unit">① 先除以 3，量出 1 个结的长度</button>
+          <button type="button" class="w-btn amber" id="w2Add" disabled>＋ 接上 1 个中国结</button>
+          <button type="button" class="w-btn" id="w2Reset">重量红绳</button>
+        </div>
+        <div class="w-btn-row" id="w2Choices">
+          <button type="button" class="w-btn" data-ans="short">不够（需要 45 分米）</button>
+          <button type="button" class="w-btn" data-ans="exact">恰好够（需要 40 分米）</button>
+          <button type="button" class="w-btn" data-ans="extra">绰绰有余（只需要 32 分米）</button>
+        </div>
+        <div class="w-status" id="w2Status">第一步：先算出 1 个中国结要用多少分米红绳！</div>
+      </div>
+
+      <p>“24 ÷ 3 ＝ <strong>8 分米</strong>！每个平安结用 8 分米，5 个同样的结就是 8 × 5 ＝ <strong>40 分米</strong>——手边这卷 40 分米不多一分、不少一分，刚刚好够！”</p>
+      <p>林阿姨又从抽屉里拿出另一卷红绳：“这卷绳子如果每条截 6 分米，刚好可以截成 8 条；现在想改截成每条 8 分米，一共能截几条？”</p>
+      <p>小美眨眨眼就想通了：“这次整卷绳子的<strong>总长没变</strong>！先算总长 6 × 8 ＝ <strong>48 分米</strong>，再按每条 8 分米去分，48 ÷ 8 ＝ <strong>6 条</strong>！刚才那题是每份数不变（先求 1 份），这题是总数不变（先求一共），原来是一对双胞胎呀！”</p>
+
+      <div class="insight-box">
+        <strong>✦ 小美的发现：</strong>遇到“照这样计算”的题，先找准哪个量始终没变——每份数不变就先用除法算出“1 份是多少”（归一），总数不变就先用乘法算出“一共是多少”（归总），再算第二步就不迷路。
+      </div>
+    </article>
+
+    <!-- 第 3 章 -->
+    <article class="story-card" id="ch3">
+      <span class="chap-pill">第 3 / 4 章</span>
+      <h2>三　多放一罐蜂蜜，秤盘跳了两格</h2>
+      <p>货运小推车的铃铛响了。托运员小陈推来一只贴着封条的蜂蜜木箱：“这箱蜂蜜不能拆封，可过磅单要填清楚<strong>空木箱净重多少克</strong>。刚才只留了两张称重记录！”</p>
+      <p>记录卡上画着两台一模一样的老式台秤：左秤放着 <strong>1 只木箱 ＋ 3 罐蜂蜜</strong>，指针指着 <strong>7 千克</strong>；右秤放着 <strong>1 只同样的木箱 ＋ 4 罐蜂蜜</strong>，指针指着 <strong>9 千克</strong>。</p>
+      <p>小美刚拿起笔差点被绕进去：“7 除以 3 除不尽呀！箱子和蜂蜜混在一起称，又不能拆开单独称，这可怎么办？”</p>
+
+      <figure class="story-fig">
+        <img src="images/04-ch3-scale-diff.webp" alt="两台老式台秤并排：左秤1箱3罐指着7，右秤1箱4罐指着9，多出的第4罐蜂蜜有暖金虚线框高亮" data-zoom="1" />
+        <figcaption>把两台台秤并排一比：相同的“1 箱 ＋ 3 罐”抵消掉，多出来的 1 罐正好让指针从 7 跳到 9！</figcaption>
+      </figure>
+
+      <div class="widget-box" id="widget3">
+        <span class="widget-kicker">动手机关 3 · 两秤并排消元推空箱</span>
+        <p class="widget-prompt">先猜一猜，再动手试：点击按钮消掉两台秤上相同的部分，算出 1 罐蜂蜜和空木箱的净重（注意看清最后问的单位哦！）</p>
+        <div class="svg-stage" id="w3Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" id="w3Cancel">① 消掉相同的「1 箱＋3 罐」</button>
+          <button type="button" class="w-btn amber" id="w3Sub" disabled>② 从左秤减掉 3 罐蜂蜜</button>
+          <button type="button" class="w-btn" id="w3Reset">复原两台秤</button>
+        </div>
+        <div class="w-btn-row" id="w3Choices">
+          <button type="button" class="w-btn" data-ans="1g">空木箱重 1 克</button>
+          <button type="button" class="w-btn" data-ans="1000g">空木箱重 1000 克</button>
+          <button type="button" class="w-btn" data-ans="2000g">空木箱重 2000 克</button>
+        </div>
+        <div class="w-status" id="w3Status">第一步：对比左右两台台秤，把相同的部分先消掉看看！</div>
+      </div>
+
+      <p>小美把两张图并排一对齐，眼睛瞬间亮了：“左右都有 1 只木箱和 3 罐蜂蜜，唯独右边多放了 <strong>1 罐蜂蜜</strong>！指针从 7 跳到 9，说明 1 罐蜂蜜净重 9 － 7 ＝ <strong>2 千克</strong>！”</p>
+      <p>“那左秤上的 3 罐蜂蜜就是 3 × 2 ＝ 6 千克，空木箱净重 7 － 6 ＝ <strong>1 千克</strong>！”她笔尖刚要写下“1”，猛地刹住车：“差点中招！托运单后面印的单位是<strong>克</strong>！1 千克 ＝ <strong>1000 克</strong>，空木箱应该填 1000 克！”</p>
+
+      <div class="insight-box">
+        <strong>✦ 小美的发现：</strong>连箱、连桶一起称重拆不开时，别硬除！把两次称重排在一起比一比，消掉相同的部分，多出的重量正好对应多出的那几罐，倒推出空箱重后，一定要睁大眼睛核对单位！
+      </div>
+    </article>
+
+    <!-- 第 4 章 -->
+    <article class="story-card" id="ch4">
+      <span class="chap-pill">第 4 / 4 章</span>
+      <h2>四　雾水打湿的小括号</h2>
+      <p>只剩最后那只黄铜密码盒了！盒边夹着一张被晨雾打湿的树杈提示卡：最上层是 <strong>45 － 9</strong>，两条斜线汇进圆圈 <strong>36</strong>；圆圈 36 再和右边的 <strong>÷ 4</strong> 汇进最底下的圆圈 <strong>9</strong>。</p>
+      <p>密码盒要求把这两步合成一行综合算式才能开锁。实习生小陆顺手敲了一行 <code>45 － 9 ÷ 4</code>，结果密码盒亮起红灯“嘀嘀”报错！</p>
+
+      <figure class="story-fig">
+        <img src="images/05-ch4-bracket-tree.webp" alt="侦探笔记本上的算式树杈图：45减9被一对发光的金色小括号紧紧抱住，汇成36，再除以4汇成9，旁边是打开的黄铜密码盒" data-zoom="1" />
+        <figcaption>给要先算的 45 － 9 戴上一对金色小括号，变成 (45 － 9) ÷ 4 ＝ 9，黄铜密码盒“咔哒”弹开！</figcaption>
+      </figure>
+
+      <div class="widget-box" id="widget4">
+        <span class="widget-kicker">动手机关 4 · 戴上金色小括号解锁密码盒</span>
+        <p class="widget-prompt">先猜一猜，再动手试：先试试不加括号为什么会报错，再给要先算的减法戴上小括号，观察运算顺序怎么变！</p>
+        <div class="svg-stage" id="w4Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn" id="w4NoParen">试试不加括号：45 − 9 ÷ 4</button>
+          <button type="button" class="w-btn primary" id="w4AddParen">✨ 给 45 − 9 戴上小括号</button>
+          <button type="button" class="w-btn" id="w4Reset">重置密码机</button>
+        </div>
+        <div class="w-btn-row" id="w4Choices">
+          <button type="button" class="w-btn" data-ans="no">45 − 9 ÷ 4 ＝ 9</button>
+          <button type="button" class="w-btn" data-ans="yes">(45 − 9) ÷ 4 ＝ 9</button>
+          <button type="button" class="w-btn" data-ans="right">45 − (9 ÷ 4) ＝ 9</button>
+        </div>
+        <div class="w-status" id="w4Status">先点上方两个按钮，亲眼看看有没有小括号时，密码机会先算哪一步！</div>
+      </div>
+
+      <p>“没有小括号时，算式里既有减法又有除法，机器会按规矩先算 <code>9 ÷ 4</code>，当然除不尽报错啦！”小美用金水彩笔把 <code>45 － 9</code> 抱进一对弯弯的小括号里，“写成 <strong>(45 － 9) ÷ 4</strong>，先算括号里得 36，再算 36 ÷ 4 ＝ 9！”</p>
+      <p>“咔哒——！”密码盒清脆弹开，露出“9 号接驳口 · 周先生”的行李牌。恰好晨雾散尽，暖金阳光穿过银杏树梢洒在站台上，返程慢车缓缓停稳。</p>
+
+      <figure class="story-fig">
+        <img src="images/06-epilogue.webp" alt="晨雾散尽的银杏镇站台，白发周爷爷笑着接过系着红中国结的蓝莓礼盒与蜂蜜箱，小美和林阿姨站在墨绿色火车旁挥手道别" data-zoom="1" />
+        <figcaption>晨雾散去，周爷爷笑眯眯地接回完好无损的蓝莓礼盒与蜂蜜箱，小美也牵着外婆的手踏上回家的路。</figcaption>
+      </figure>
+
+      <p>白发慈祥的周爷爷笑着接过系着崭新中国结的蓝莓礼盒和蜂蜜箱，连声道谢。小美牵起刚下车的外婆的手，仰起脸眨眨眼：“外婆，回家路上我给你出个站台谜题——装满水的桶连桶重 12 千克，倒出一半水还重 7 千克，你猜空桶有多重？”</p>
+
+      <div class="insight-box">
+        <strong>✦ 小美的发现：</strong>把两步分步算式或树杈图合成综合算式时，先找准哪一步必须先算；如果要先算的是加减法、后算的是乘除法，一定要给先算的加减法戴上小括号，顺序才不会跑偏！
+      </div>
+    </article>
+
+    <details class="chat-card">
+      <summary>💬 读完聊一句（饭桌或散步时随口聊聊）</summary>
+      <p>如果家里买回一盒 18 颗装的樱桃，分出整盒的 2/6 给爷爷奶奶，再分出 1/6 给小美自己，先不急着拿笔算——用手指比画一下“每 1 份有几颗”，看看盘子里还会剩下多少颗樱桃？</p>
+    </details>
+
+    <section class="next-card">
+      <div>
+        <h3>站台四桩小悬案全部告破！</h3>
+        <p>趁热打铁去做 8 道换数互动小练（含撤图迁移与 1 道含 0 连续退位复训回访）。</p>
+      </div>
+      <a class="next-link" href="../berry-case-lianxi/">去做配套练习 →</a>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="插画大图预览">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="关闭预览">×</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="../common/nav.js"></script>
+  <script src="story.js"></script>
+</body>
+</html>

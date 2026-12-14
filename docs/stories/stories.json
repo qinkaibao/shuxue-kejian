@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-12",
+  "generated": "2026-12-14",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 108,
-    "stories": 53,
-    "practices": 55
+    "items": 110,
+    "stories": 54,
+    "practices": 56
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "berry-case",
+      "type": "story",
+      "title": "雾晨站台的蓝莓案",
+      "date": "2026-12-14",
+      "path": "berry-case/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/berry-case/",
+      "desc": "薄雾清晨的慢车站台：跟小美和站长老陈用八格篮算清整体的几分之几、用彩绳破归一与归总、借双秤抵消空箱并换算克数，再给树杈图添上救命小括号。",
+      "theme": "求一个整体的几分之几（单元压轴）、归一与归总、连箱称重差量倒推与千克换克、树杈图合并综合算式添小括号。",
+      "used_slug": "berry-case"
+    },
+    {
+      "id": "berry-case-lianxi",
+      "type": "practice",
+      "title": "雾晨站台的蓝莓案配套练习",
+      "date": "2026-12-14",
+      "path": "berry-case-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/berry-case-lianxi/",
+      "desc": "八题：求整体的几分之几与逆向求剩下部分、归一与归总辨析、连箱称重与千克换克、树杈图综合算式添括号，加桶水撤图迁移与中间带 0 连续退位复训。",
+      "total": 8,
+      "reportId": "berry-case-lianxi"
+    },
     {
       "id": "origami-lamp",
       "type": "story",
