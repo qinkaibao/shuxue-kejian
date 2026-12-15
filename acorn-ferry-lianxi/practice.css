@@ -1,0 +1,129 @@
+/* 松果渡口的橡果船 · 配套练习样式 */
+:root {
+  --bg: #f3f1e9;
+  --paper: #fffdf8;
+  --soft: #f5f2e8;
+  --ink: #22302a;
+  --muted: #586962;
+  --pine: #1e4638;
+  --stream: #2f6380;
+  --amber: #c67a1e;
+  --amber-soft: #fff2dc;
+  --ok: #227248;
+  --ok-bg: #e7f6ee;
+  --warn: #a6520e;
+  --warn-bg: #fff4e3;
+  --err: #b83b3b;
+  --err-bg: #fdecec;
+  --border: #d9d3c2;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16.5px/1.75 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  padding-bottom: 72px;
+}
+.wrap { max-width: 740px; margin: 16px auto 0; padding: 0 14px; }
+.hero {
+  background: linear-gradient(135deg, #17382c, #2f6350);
+  color: #fffaf0;
+  border-radius: 20px;
+  padding: 20px 18px;
+  margin-bottom: 18px;
+  border: 2px solid #e0b363;
+}
+.hero h1 { margin: 4px 0 6px; font-size: 22px; }
+.hero p { margin: 0 0 10px; font-size: 14.5px; opacity: 0.93; }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; font-size: 13.8px; }
+.back-link { color: #ffe4a8; font-weight: 700; text-decoration: none; }
+
+.q-card {
+  scroll-margin-top: calc(var(--sn-h, 48px) + 12px);
+  background: var(--paper);
+  border: 1.5px solid var(--border);
+  border-radius: 16px;
+  padding: 18px 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 6px 18px rgba(30, 70, 56, 0.06);
+}
+.q-card.done { border-color: #6bbf91; background: #f6fcf8; }
+.q-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.q-left { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+.q-num { background: var(--pine); color: #ffe4a8; font-size: 12.8px; font-weight: 800; padding: 2px 10px; border-radius: 999px; }
+.q-tag { font-size: 12.2px; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: var(--amber-soft); color: var(--warn); }
+.q-tag.no-fig { background: #e6eff5; color: #24516b; }
+.q-status { font-size: 13px; font-weight: 700; color: var(--muted); }
+.q-status.ok { color: var(--ok); }
+.q-stem { font-weight: 700; margin: 6px 0 12px; }
+
+.fig-box {
+  background: var(--soft);
+  border: 1.5px dashed #b9c4b8;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+.fig-box svg { max-width: 100%; height: auto; display: block; margin: 0 auto 4px; }
+
+.opts { display: flex; flex-direction: column; gap: 8px; margin: 10px 0; }
+.opt-btn {
+  text-align: left;
+  padding: 10px 12px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+.opt-btn.picked { border-color: var(--amber); background: var(--amber-soft); font-weight: 700; }
+
+.inp-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; font-weight: 700; }
+.num-inp {
+  width: 78px;
+  padding: 7px 10px;
+  border: 1.8px solid #aebdb4;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 16px;
+  text-align: center;
+}
+.num-inp.wide { width: 112px; }
+
+.btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.act-btn {
+  border: 1.5px solid var(--stream);
+  background: #fff;
+  color: var(--pine);
+  font: inherit;
+  font-size: 14.5px;
+  font-weight: 700;
+  padding: 7px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.act-btn.primary { background: var(--pine); color: #ffe5a8; border-color: var(--pine); }
+
+.fb { display: none; margin-top: 10px; padding: 10px 12px; border-radius: 10px; font-size: 14.5px; font-weight: 600; }
+.fb.show { display: block; }
+.fb.ok { background: var(--ok-bg); color: var(--ok); }
+.fb.warn { background: var(--warn-bg); color: var(--warn); }
+.fb.err { background: var(--err-bg); color: var(--err); }
+
+.submit-bar {
+  margin-top: 20px;
+  background: var(--paper);
+  border: 1.5px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}

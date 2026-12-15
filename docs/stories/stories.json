@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 110,
-    "stories": 54,
-    "practices": 56
+    "items": 112,
+    "stories": 55,
+    "practices": 57
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "acorn-ferry",
+      "type": "story",
+      "title": "松果渡口的橡果船",
+      "date": "2026-12-15",
+      "path": "acorn-ferry/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/acorn-ferry/",
+      "desc": "冬日清溪边的松果渡口：跟小美和护林员陆叔叔用 12 颗橡果分清份数与颗数、用薄荷糕叠比同分子与同分母、装填六格松子船舱破 1 减分数，再把 18 颗榛子分装红蓝帆船。",
+      "theme": "分数的初步认识综合巩固：整体的几分之几（份数 vs 个数）、同分母/同分子比大小、同分母加减与 1 减几分之几、求整体的几分之几及已知 1 份反推整体。",
+      "used_slug": "acorn-ferry"
+    },
+    {
+      "id": "acorn-ferry-lianxi",
+      "type": "practice",
+      "title": "松果渡口的橡果船配套练习",
+      "date": "2026-12-15",
+      "path": "acorn-ferry-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/acorn-ferry-lianxi/",
+      "desc": "八题：读写汉字与平均分、整体几分之几（份数与个数辨析）、同分母/同分子比大小、同分母加法辨错、1 减几分之几填分子分母，加两道撤图求具体颗数与反推整体。",
+      "total": 8,
+      "reportId": "acorn-ferry-lianxi"
+    },
     {
       "id": "berry-case",
       "type": "story",

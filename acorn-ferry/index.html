@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>松果渡口的橡果船 · 三年级上册数学互动绘本</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="book-bar">
+    <div class="book-bar-inner">
+      <div class="book-brand">
+        <span class="brand-badge">船</span>
+        <span>松果渡口的橡果船</span>
+      </div>
+      <div class="bar-actions">
+        <button type="button" class="pill-btn" id="fontToggle">大字阅读</button>
+      </div>
+    </div>
+    <div class="progress-strip">
+      <span id="solvedCounter">已发船任务：0 / 4</span>
+      <div class="chapter-dots" role="navigation" aria-label="章节跳转">
+        <button type="button" class="chap-dot current" data-jump="ch1">第 1 章</button>
+        <button type="button" class="chap-dot" data-jump="ch2">第 2 章</button>
+        <button type="button" class="chap-dot" data-jump="ch3">第 3 章</button>
+        <button type="button" class="chap-dot" data-jump="ch4">第 4 章</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="book">
+    <section class="cover-card">
+      <div class="cover-art">
+        <img src="images/01-cover.webp" alt="冬日晴朗的清溪松果渡口，小美和护林员叔叔站在木码头旁，小松鼠和小水獭正围着装满橡果和松果的小木船" data-zoom="1" />
+        <span class="zoom-hint">点击放大看插画</span>
+      </div>
+      <div class="cover-body">
+        <span class="cover-tag">三年级上册 · 分数的初步认识综合巩固 · 动物与自然探险</span>
+        <h1>松果渡口的橡果船</h1>
+        <p class="cover-lead">冬日晴朗的午后，清溪边的松果渡口热闹极了！护林员叔叔正准备给对岸的小动物发冬粮船，小美蹲在木码头边帮忙分盒、比糕、填舱、点篮，一口气把分数的四道难关全看透！</p>
+        <div class="cover-meta">
+          <div class="clue-rack" id="clueRack">
+            <span class="clue-badge" data-clue="1">① 橡果分格</span>
+            <span class="clue-badge" data-clue="2">② 薄荷叠比</span>
+            <span class="clue-badge" data-clue="3">③ 六格船舱</span>
+            <span class="clue-badge" data-clue="4">④ 竹篮点船</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article class="story-card">
+      <p>冬至刚过，雪后的松林晒着暖洋洋的太阳。清溪水面蓝莹莹的，几根细长的松针打着旋儿，顺着亮晶晶的水纹漂过木码头。</p>
+      <p>码头木桩上挂着一盏暖黄小油灯，旁边钉着一块画着橡果的小木牌——这里就是松林里最热闹的“松果渡口”。每到晴天下午，对岸的小松鼠、小水獭和小山雀都会划着巴掌大的木船来领过冬口粮。</p>
+      <p>小美戴着米白毛线帽，裹紧鹅黄色棉衣和红围巾，跟着护林员陆叔叔蹲在码头边。三只小木船轻轻晃在水面上，船头挤着毛茸茸的小脑袋，连小水獭都把两只湿漉漉的前爪搭在船帮上，直盯着岸上的木盒。</p>
+      <p>陆叔叔笑着拍了拍手上的木屑：“小美，今天风小水稳，正适合发冬粮船！不过小动物们眼睛尖得很，分不匀、算不清可不肯开船。咱们一共要过四道关——橡果盒、薄荷糕、松子舱和榛子篮，你当我的副船长好不好？”</p>
+      <p>小美用力点点头，把小木棒往手里一握：“副船长报到！今天保证分得清清楚楚，一只小动物也不偏心！”</p>
+    </article>
+
+    <!-- 第 1 章 -->
+    <article class="story-card" id="ch1">
+      <span class="chap-pill">第 1 / 4 章</span>
+      <h2>一　三颗橡果怎么只算一格？</h2>
+      <p>最先搬上木桌的，是一只敞开的松木长盒。里面用三块薄木板隔成了 <strong>4 个一模一样大的方格</strong>，每个格子里都稳稳躺着 3 颗油亮亮的大橡果，一整盒一共 <strong>12 颗</strong>。</p>
+      <p>陆叔叔在最左边那一格绑了一条米白色细丝带，指着发船单说：“先送给桥洞小松鼠这盒橡果的 <strong>四分之一</strong>，写作 <strong>1/4</strong>。副船长，你点点看要拿几颗？”</p>
+      <p>小美盯着绑着丝带的第一格，眉头一下子拧成了小麻花：“咦？陆叔叔，这里头明明躺着 <strong>3 颗</strong>橡果呀！为什么标签上写的是 <strong>1/4</strong>，不是 <strong>3/4</strong> 呢？”</p>
+      <p>旁边蹲在木桩上的小松鼠也歪起脑袋，尾巴一甩一甩的，好像也在替小美犯嘀咕。</p>
+
+      <figure class="story-fig">
+        <img src="images/02-ch1-acorn-grid.webp" alt="松木长盒被平均分成4个方格，每格里有3颗饱满的橡果共12颗，最左边1格绑着米白色丝带" data-zoom="1" />
+        <figcaption>一整盒 12 颗橡果平均分成 4 格，绑丝带的那 1 格里有 3 颗——它到底该叫 1/4 还是 3/4？</figcaption>
+      </figure>
+
+      <div class="widget-box" id="widget1">
+        <span class="widget-kicker">动手机关 1 · 12 颗橡果切格分装器</span>
+        <p class="widget-prompt">先猜一猜，再动手试：把 12 颗橡果看作一个整体，切换不同分法、点击选几份，看看分子和分母到底在数“份数”还是数“颗数”！</p>
+        <div class="svg-stage" id="w1Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn active" id="w1Div4">平均分 4 份（每份 3 颗）</button>
+          <button type="button" class="w-btn" id="w1Div3">平均分 3 份（每份 4 颗）</button>
+          <button type="button" class="w-btn" id="w1Div6">平均分 6 份（每份 2 颗）</button>
+        </div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn amber" id="w1TakeMore">＋ 多选 1 份</button>
+          <button type="button" class="w-btn" id="w1Reset">重置为 1 份</button>
+        </div>
+        <div class="w-btn-row" id="w1Choices">
+          <button type="button" class="w-btn" data-ans="3/4">占整盒的 3/4（因为有 3 颗）</button>
+          <button type="button" class="w-btn" data-ans="1/4">占整盒的 1/4（4 份里的 1 份）</button>
+          <button type="button" class="w-btn" data-ans="1/3">占整盒的 1/3（每份有 3 颗）</button>
+        </div>
+        <div class="w-status" id="w1Status">先切一切分法、点几份看看，再帮小美选出“4 格里的 1 格”该写哪个分数！</div>
+      </div>
+
+      <p>陆叔叔拿小木棒轻轻敲了敲四块隔板：“你看，分母 <strong>4</strong> 问的是‘整盒平均分成了几<strong>份</strong>’，分子 <strong>1</strong> 问的是‘拿了其中的几<strong>份</strong>’。这一格虽然装着 3 颗橡果，但它只是 4 份里的 <strong>1 份</strong>，所以它占整盒的四分之一，写作 1/4！”</p>
+      <p>“哦——我明白了！”小美拍了一下大腿，“分数数的是<strong>份</strong>，不是直接数<strong>颗</strong>！要是拿走 2 格（6 颗），才是 4 份里的 2 份，也就是 <strong>2/4</strong>；反过来，如果把这 12 颗重新平均分成 3 份，每份 4 颗，拿 1 份就是 <strong>1/3</strong>！”</p>
+      <p>小美顺手在纸签上工工整整写下“读作：<strong>四分之一</strong>，写作：<strong>1/4</strong>”，还特意提醒自己：“读作写汉字，写作写数字，这次绝不混！”</p>
+
+      <div class="insight-box">
+        <strong>✦ 小美的发现：</strong>把一群东西看作一个整体时，分母看“平均分成了几份”，分子看“取了其中的几份”——先数份数，别把每份里的个数直接抄成分子！而且读作要写汉字（四分之一），写作才写数字（1/4）。
+      </div>
+    </article>
+
+    <!-- 第 2 章 -->
+    <article class="story-card" id="ch2">
+      <span class="chap-pill">第 2 / 4 章</span>
+      <h2>二　谁抢走了更长那块薄荷糕？</h2>
+      <p>第一盒橡果刚装上船，木桌边忽然“啾啾”响起来。一只圆滚滚的小山雀落在桌角，小水獭也把脑袋探出水面，两只小家伙盯着桌上两条<strong>一模一样长</strong>的薄荷脆糕直吞口水。</p>
+      <p>陆叔叔拿起木尺，把上面那条薄荷糕平均切成了 <strong>4 块</strong>，推出 1 块说：“这是 <strong>1/4</strong>。”又把下面那条同样长的薄荷糕平均切成了 <strong>6 块</strong>，推出 1 块说：“这是 <strong>1/6</strong>。”</p>
+      <p>小美刚想把 1/6 递给胃口更大的小水獭，手伸到一半突然停住了：“等等！6 比 4 大，可我拿放大镜一照，下面那块 <strong>1/6</strong> 怎么反而比上面那块 <strong>1/4</strong> 短了一截呢？”</p>
+
+      <figure class="story-fig">
+        <img src="images/03-ch2-mint-strips.webp" alt="木桌上两条同样长的薄荷绿脆糕：上条平均切成4大块并推出1块，下条平均切成6小块并推出1块，小美用放大镜对比" data-zoom="1" />
+        <figcaption>同样长的一整条薄荷糕，切成 4 份的 1 份，和切成 6 份的 1 份，哪一块更长？</figcaption>
+      </figure>
+
+      <div class="widget-box" id="widget2">
+        <span class="widget-kicker">动手机关 2 · 双条叠比尺（先猜后验）</span>
+        <p class="widget-prompt">先猜一猜，再动手试：切换三组最容易搞反的分数比较，点“展开看长度”亲眼对比，还可以点“交换左右”练一练开口方向！</p>
+        <div class="svg-stage" id="w2Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn active" id="w2Case1">① 1/4 ○ 1/6（同分子）</button>
+          <button type="button" class="w-btn" id="w2Case2">② 1/4 ○ 1/7（同分子）</button>
+          <button type="button" class="w-btn" id="w2Case3">③ 2/5 ○ 1/5（同分母）</button>
+          <button type="button" class="w-btn" id="w2Case4">④ 4/6 ○ 5/6（同分母）</button>
+        </div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" id="w2Reveal">展开对齐比一比</button>
+          <button type="button" class="w-btn amber" id="w2Swap">⇄ 交换左右顺序</button>
+        </div>
+        <div class="w-btn-row" id="w2Choices">
+          <button type="button" class="w-btn" data-ans=">">左边 ＞ 右边</button>
+          <button type="button" class="w-btn" data-ans="<">左边 ＜ 右边</button>
+          <button type="button" class="w-btn" data-ans="=">左边 ＝ 右边</button>
+        </div>
+        <div class="w-status" id="w2Status">先选一组分数，猜一猜左边大还是右边大，再点「展开对齐比一比」验证！</div>
+      </div>
+
+      <p>小美把两块糕往木尺边一靠，忍不住笑出声：“原来同样长的一条糕，平均分的份数越多，每一块就切得越碎、越小！所以 <strong>1/4 ＞ 1/6</strong>，要是切成 7 块，<strong>1/4 ＞ 1/7</strong> 就更明显啦！”</p>
+      <p>陆叔叔顺势又切了两条五等分的糕：“那如果两条都切成了 5 块，左边拿 <strong>2/5</strong>，右边拿 <strong>1/5</strong>，这回呢？”</p>
+      <p>“这回每块一样大呀！”小美毫不犹豫，“2 块当然比 1 块多，所以 <strong>2/5 ＞ 1/5</strong>！刚才我差点把口诀背串了——原来根本不用死背，看清<strong>谁一样</strong>就行：每份一样大（分母相同）就看拿了几份；都只拿 1 份（分子相同）就看切得有多碎！”</p>
+      <p>说完，小美又想起一件事，眨着眼睛问：“陆叔叔，如果小水獭那篮装 15 颗、小山雀那篮装 9 颗，两只都吃掉各自篮子里的 1/3，吃得一样多吗？”陆叔叔竖起大拇指：“不一样！15 ÷ 3 ＝ 5 颗，9 ÷ 3 ＝ 3 颗——比分数大小，得先看清<strong>整体是不是一样大</strong>！”</p>
+
+      <div class="insight-box">
+        <strong>✦ 小美的发现：</strong>在整体一样大的前提下：分母相同，说明每份一样大，分子越大就越大（如 2/5 ＞ 1/5、4/6 ＜ 5/6）；分子都是 1，说明都只取 1 份，分母越大说明切得越碎，反而越小（如 1/4 ＞ 1/6 ＞ 1/7）。记住开口永远朝向更大的那一边！
+      </div>
+    </article>
+
+    <!-- 第 3 章 -->
+    <article class="story-card" id="ch3">
+      <span class="chap-pill">第 3 / 4 章</span>
+      <h2>三　松子船为什么总差最后一口？</h2>
+      <p>薄荷糕分完，岸边那只圆肚皮的木渡船该装松子了。船舱正中间用木条隔成了 2 行 3 列，整整齐齐正好 <strong>6 个一样大的方舱</strong>。</p>
+      <p>早上陆叔叔先舀进了 <strong>2/6</strong> 舱金黄色的生松子，中午又舀进了 <strong>3/6</strong> 舱深棕色的烤松子。小美蹲在船边拿树枝在木板上算起来：“早上 2/6，中午 3/6，合起来是……2 ＋ 3 ＝ 5，6 ＋ 6 ＝ 12，难道一共装了 <strong>5/12</strong>？”</p>
+      <p>她刚念完，低头一看船舱，自己先“噗嗤”笑出来：“不对呀！船舱明明还是 6 个格子，怎么可能装一装就长出 12 个格子来呢？”</p>
+
+      <figure class="story-fig">
+        <img src="images/04-ch3-six-cabins.webp" alt="木渡船甲板平均分成2行3列共6个方舱，2格装浅金松子，3格装深棕烤松子，还剩1格空着，小美拿木勺准备填满" data-zoom="1" />
+        <figcaption>2 格生松子加 3 格烤松子，船舱总格数还是 6 格！装满整船还差几分之几？</figcaption>
+      </figure>
+
+      <div class="widget-box" id="widget3">
+        <span class="widget-kicker">动手机关 3 · 六格船舱装填器</span>
+        <p class="widget-prompt">先猜一猜，再动手试：把早上 2/6 和中午 3/6 依次装进船舱，看看为什么分母 6 不变，再算算离装满整船「1」还差几分之几！</p>
+        <div class="svg-stage" id="w3Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" id="w3Step1">① 装入早上 2/6 生松子</button>
+          <button type="button" class="w-btn amber" id="w3Step2" disabled>② 再装中午 3/6 烤松子</button>
+          <button type="button" class="w-btn" id="w3Step3" disabled>③ 看空舱：1 − 5/6 ＝ ?</button>
+          <button type="button" class="w-btn" id="w3Reset">清空船舱</button>
+        </div>
+        <div class="w-btn-row" id="w3Choices">
+          <button type="button" class="w-btn" data-ans="5/12">已装 5/12，还差 7/12</button>
+          <button type="button" class="w-btn" data-ans="5/6-1/6">已装 5/6，还差 1/6</button>
+          <button type="button" class="w-btn" data-ans="5/6-2/6">已装 5/6，还差 2/6</button>
+        </div>
+        <div class="w-status" id="w3Status">第一步：先点「装入早上 2/6 生松子」，观察船舱格子怎么变化！</div>
+      </div>
+
+      <p>看着眼前满满当当的 5 个格子，小美彻底懂了：“2 个 1/6 加上 3 个 1/6，就是 5 个 1/6，也就是 <strong>5/6</strong>！分母 6 只是告诉我们每一格有多大，相加的时候格子大小没变，所以<strong>分母不变，只把分子相加</strong>！”</p>
+      <p>那还差多少才能把整船装满呢？小美拿起最后一把木勺，指着那唯一空着的 1 格说：“一整船是 <strong>1</strong>，在这条六格船上，1 就等于 <strong>6/6</strong>！用 6/6 减去已经装好的 5/6，还差 <strong>1/6</strong>！”</p>
+      <p>“哗啦啦——”最后 1/6 舱松子倒进去，6/6 凑成满满的 1 整船，守在船边的小松鼠高兴得直拍小爪子。</p>
+
+      <div class="insight-box">
+        <strong>✦ 小美的发现：</strong>同分母分数相加减，分母代表每份的大小，所以分母不变，只把分子相加或相减；算“1 减几分之几”时，先把 1 变成和减数同分母的分数（比如 6/6、7/7、8/8），再相减就稳稳当当！
+      </div>
+    </article>
+
+    <!-- 第 4 章 -->
+    <article class="story-card" id="ch4">
+      <span class="chap-pill">第 4 / 4 章</span>
+      <h2>四　红帆蓝帆，到底运走了几颗？</h2>
+      <p>压轴登场的是 <strong>18 颗</strong>圆溜溜的大榛子。岸边木板上整整齐齐排着 <strong>6 个同样大的小竹篮</strong>，陆叔叔早把 18 颗榛子平均分进了这 6 个竹篮里。</p>
+      <p>码头边停着一红一蓝两只小帆船。陆叔叔递给小美最后一张调度单：“红帆船运走整批榛子的 <strong>2/6</strong> 去东岸，蓝帆船运走 <strong>3/6</strong> 去西岸，剩下的全留给留守码头的小松鼠。请副船长核对：红帆船、蓝帆船各运走几颗？留守小松鼠还能剩几颗？”</p>
+      <p>这回小美可没有被分子唬住，她先把 6 个竹篮一数：“一共 18 颗，平均分成 6 篮，先用除法算每篮有几颗——<strong>18 ÷ 6 ＝ 3 颗</strong>！”</p>
+
+      <figure class="story-fig">
+        <img src="images/05-ch4-hazelnut-boats.webp" alt="清溪木码头上整齐排着6个小竹篮，每篮装3颗榛子共18颗，水边停着红帆船和蓝帆船，右侧小松鼠抱着第6个竹篮" data-zoom="1" />
+        <figcaption>18 颗榛子平均装在 6 个小竹篮里，每篮 3 颗：红帆 2 篮、蓝帆 3 篮，小松鼠抱走剩下的 1 篮！</figcaption>
+      </figure>
+
+      <div class="widget-box" id="widget4">
+        <span class="widget-kicker">动手机关 4 · 18 颗榛子分船点数台</span>
+        <p class="widget-prompt">先猜一猜，再动手试：先按分母 6 把 18 颗榛子装进竹篮，再分配给红帆 2/6 和蓝帆 3/6，算算一共运走几颗、还剩几颗！</p>
+        <div class="svg-stage" id="w4Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" id="w4Pack">① 按分母 6 平均装篮（每篮几颗？）</button>
+          <button type="button" class="w-btn amber" id="w4Ship" disabled>② 分配红帆 2/6 与蓝帆 3/6</button>
+          <button type="button" class="w-btn" id="w4Reset">重新点数</button>
+        </div>
+        <div class="w-btn-row" id="w4Choices">
+          <button type="button" class="w-btn" data-ans="5-13">运走 5 颗，剩 13 颗</button>
+          <button type="button" class="w-btn" data-ans="15-3">运走 15 颗，剩 3 颗</button>
+          <button type="button" class="w-btn" data-ans="12-6">运走 12 颗，剩 6 颗</button>
+        </div>
+        <div class="w-status" id="w4Status">第一步：先按分母 6 平均分 18 颗榛子，算出每 1 篮（1/6）有多少颗！</div>
+      </div>
+
+      <p>“每一篮都是整批的 1/6，有 3 颗！”小美一边指竹篮一边飞快心算，“红帆船要 2/6，就是 2 篮：<strong>2 × 3 ＝ 6 颗</strong>；蓝帆船要 3/6，就是 3 篮：<strong>3 × 3 ＝ 9 颗</strong>！两只船一共运走了 6 ＋ 9 ＝ <strong>15 颗</strong>！”</p>
+      <p>“那留守小松鼠还剩几颗？”小美笑着抱起最后一个竹篮递过去，“6 篮拿走 2 篮和 3 篮，还剩 <strong>1 篮（1/6）</strong>，正好是 <strong>3 颗</strong>！用 18 － 15 ＝ 3 颗验算，一模一样！”</p>
+      <p>夕阳慢慢落到松林梢头，把清溪照得金光闪闪。三只装得满满当当的小木船解开缆绳，顺着温柔的水波稳稳驶向对岸。小美站在木码头上挥着手，忽然听见陆叔叔考了她最后一个小谜题：“副船长，如果我手里这袋松子倒出 <strong>1/4</strong> 正好是 6 颗，你猜这袋松子原来一共有几颗？”</p>
+      <p>小美眨眨眼，立刻脱口而出：“1 份是 6 颗，一共平均分成了 4 份，那整袋当然是 <strong>6 × 4 ＝ 24 颗</strong>啦！”</p>
+
+      <figure class="story-fig">
+        <img src="images/06-epilogue.webp" alt="金色夕阳下的清溪水面，三只满载橡果、松子和榛子的小木船驶向对岸，小美和护林员叔叔在木码头挥手告别" data-zoom="1" />
+        <figcaption>夕阳把清溪染成金色，三只冬粮船满载出发，小美把分数的秘密全都装进了脑海里。</figcaption>
+      </figure>
+
+      <div class="insight-box">
+        <strong>✦ 小美的发现：</strong>求一个整体的几分之几是多少，先用“总数 ÷ 分母”算出 1 份有几个，再用“每份数 × 分子”算出几份有几个；反过来，如果已经知道 1 份（1/n）有几个，用“每份数 × 分母”就能反推出整袋一共有几个！
+      </div>
+
+      <details class="chat-card">
+        <summary>💬 读完聊一句（给晚饭或散步时的小话题）</summary>
+        <p>今天家里如果切一盘水果（比如 8 块橙子或 12 颗葡萄），可以试试轮流当“小船长”：问问对方“如果平均分成 4 份，其中的 1/4 有几颗？如果改分成 3 份，1/3 又有几颗？”看看同样一盘水果，分法一变，每份的颗数是怎么跟着变的！</p>
+      </details>
+
+      <div class="end-cta">
+        <div>
+          <h3>⚓ 四道渡口任务全部通关！</h3>
+          <p>趁热打铁去做 8 道分数巩固练习，把读写、比大小、加减和求具体颗数一次练稳。</p>
+        </div>
+        <a class="cta-link" href="../acorn-ferry-lianxi/">去做配套练习（8 题）→</a>
+      </div>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="放大查看插画">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="关闭">×</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="../common/report.js"></script>
+  <script src="../common/nav.js"></script>
+  <script src="story.js"></script>
+</body>
+</html>
