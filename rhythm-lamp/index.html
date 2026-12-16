@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>排练室的节拍灯 · 三年级上册数学互动绘本</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="book-bar">
+    <div class="book-bar-inner">
+      <div class="book-brand">
+        <span class="brand-badge">灯</span>
+        <span>排练室的节拍灯</span>
+      </div>
+      <div class="bar-actions">
+        <button type="button" class="pill-btn" id="fontToggle">大字阅读</button>
+      </div>
+    </div>
+    <div class="progress-strip">
+      <span id="solvedCounter">已点亮机关：0 / 4</span>
+      <div class="chapter-dots" role="navigation" aria-label="章节跳转">
+        <button type="button" class="chap-dot current" data-jump="ch1">第 1 章</button>
+        <button type="button" class="chap-dot" data-jump="ch2">第 2 章</button>
+        <button type="button" class="chap-dot" data-jump="ch3">第 3 章</button>
+        <button type="button" class="chap-dot" data-jump="ch4">第 4 章</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="book">
+    <section class="cover-card">
+      <div class="cover-art">
+        <img src="images/01-cover.webp" alt="午后阳光照进学校活动室，小美和两位同学围在木桌旁调试发光的彩色节拍灯板和篮球翻页记分牌" data-zoom="1" />
+        <span class="zoom-hint">点击放大看插画</span>
+      </div>
+      <div class="cover-body">
+        <span class="cover-tag">三年级上册 · 校园日常与好友协作 · 多位数乘法与分数综合巩固</span>
+        <h1>排练室的节拍灯</h1>
+        <p class="cover-lead">校园音乐节和班级篮球赛撞在同一周，三（2）班的活动室热闹翻了天！小美、阿哲和林林要赶在放学前调好节拍灯、核对记分牌、铺平彩带。四道看似简单的小机关，藏着让算式稳稳不翻车的秘密。</p>
+        <div class="cover-meta">
+          <div class="clue-rack" id="clueRack">
+            <span class="clue-badge" data-clue="1">① 六盘灯带</span>
+            <span class="clue-badge" data-clue="2">② 空槽灯板</span>
+            <span class="clue-badge" data-clue="3">③ 倒拨记分</span>
+            <span class="clue-badge" data-clue="4">④ 节拍彩带</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article class="story-card">
+      <p>周五下午最后一节活动课，阳光斜斜地洒进二楼排练室。墙角立着刚拿完年级第一的班级篮球，窗台边摆着一排彩色的节拍灯板——下周的校园英语歌表演，三（2）班要一边合唱一边踩着灯光打节拍。</p>
+      <p>小美套着鹅黄色毛衣和牛仔背带裤，正蹲在木桌边整理器材单。负责音乐的阿哲和负责道具的林林凑过来，把一张写满记录的牛皮纸摊在桌面上。</p>
+      <p>“刚才体育老师和音乐老师一起把器材送来了，”阿哲指着清单说，“四样东西都得在五点前核对完：六盘暖白灯带、七块三格灯板、两场篮球赛的积分牌，还有地上要贴的节拍彩带。”</p>
+      <p>小美眼睛一亮，摸出铅笔在指尖转了半圈：“东西看着挺清楚呀！咱们先别急着往外报数，一样一样摆出来看，保证灯光一开，一个节拍也不乱！”</p>
+    </article>
+
+    <!-- 第 1 章 -->
+    <article class="story-card" id="ch1">
+      <span class="chap-pill">第 1 / 4 章</span>
+      <h2>一　六盘灯带，怎么越算越少了？</h2>
+      <p>木桌上整整齐齐排着 <strong>6 个木托盘</strong>，每个托盘里盘着一卷亮晶晶的灯带，牛皮纸吊牌上写着：<strong>每盘 750 颗灯珠</strong>。</p>
+      <p>林林一边数盘子一边小声心算：“6 盘，每盘 750 颗，那就是 <strong>750 × 6</strong>。75 乘 6 等于 450……好啦，一共 <strong>450 颗</strong>！”说完顺手就要往总表上填。</p>
+      <p>小美刚拿起胶带，手忽然停在半空：“咦？等等！一盘灯带就已经有 <strong>750 颗</strong>了，6 盘合在一起，怎么反而变成 450 颗，连一盘都不够啦？”</p>
+      <p>阿哲扑哧一声笑出来：“是呀，光拿 <strong>2 盘</strong>放在一起，750 加 750 就已经 <strong>1500 颗</strong>了！6 盘肯定比 4000 还要多，450 肯定少带了一个尾巴！”</p>
+
+      <figure class="story-fig">
+        <img src="images/02-ch1-trays.webp" alt="木桌上整齐摆着6个木托盘，每个托盘里盘着一卷暖白色灯带，旁边挂着空白牛皮纸吊牌" data-zoom="1" />
+        <figcaption>6 盘同样的灯带，每盘 750 颗。为什么 75 × 6 算出 450 后，总数却不是 450？</figcaption>
+      </figure>
+
+      <div class="widget-box" id="widget1">
+        <span class="widget-kicker">动手机关 1 · 灯带量级雷达与拆盘器</span>
+        <p class="widget-prompt">先猜一猜，再动手试：先用“两盘估一估”看总数大概在哪个区间，再点“把 75 个十乘 6”，看看末尾的 0 藏在哪里！</p>
+        <div class="svg-stage" id="w1Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn active" id="w1Step0">① 看 6 盘原样</button>
+          <button type="button" class="w-btn" id="w1Step1">② 先估量级（2 盘 = 1500）</button>
+          <button type="button" class="w-btn amber" id="w1Step2">③ 75 个十 × 6 = 450 个十</button>
+        </div>
+        <div class="w-btn-row" id="w1Choices">
+          <button type="button" class="w-btn" data-ans="450">一共 450 颗</button>
+          <button type="button" class="w-btn" data-ans="4500">一共 4500 颗</button>
+          <button type="button" class="w-btn" data-ans="4200">一共 4200 颗</button>
+        </div>
+        <div class="w-feedback" id="w1Fb"></div>
+      </div>
+
+      <p>屏幕上的数轴一亮，林林一拍脑门：“原来我算出的 450 不是 450 颗，是 <strong>450 个十</strong>！750 是 75 个十，6 盘合起来是 450 个十，所以末尾那个 0 必须跟着回家，是 <strong>4500 颗</strong>！”</p>
+      <p>小美笑着把 4500 填进总表，顺口补了一句大白话：<strong>以后算完大数，先拿两盘估个大概，得数要是比一盘还小，准是丢了末尾的 0！</strong></p>
+      <figure class="story-fig">
+        <img src="images/02b-ch1-lit-stage.webp" alt="六盘暖金色灯带沿着排练室木舞台一圈圈点亮，小美、阿哲和林林站在六只空木托盘旁开心地看着亮起来的灯带" data-zoom="1" />
+        <figcaption>六盘灯带一展开，沿着木舞台铺出长长一片暖光——确实是 4500 颗的阵仗</figcaption>
+      </figure>
+    </article>
+
+    <!-- 第 2 章 -->
+    <article class="story-card" id="ch2">
+      <span class="chap-pill">第 2 / 4 章</span>
+      <h2>二　中间那格黑着，能直接跳过去吗？</h2>
+      <p>核完灯带，小美抱起讲台边的木头灯箱。每块灯板都分成<strong>左、中、右三个槽</strong>，正好代表百位、十位和个位。今天要给 <strong>7 排合唱队</strong>各装一块同样的灯板，每块灯板上标着 <strong>207 颗</strong>微型灯珠——百位槽亮着 2 组，个位槽亮着 7 颗，<strong>唯独中间的十位槽黑漆漆的，一颗也没装</strong>。</p>
+      <p>阿哲盯着黑掉的中间槽犯了嘀咕：“十位是 0，啥也没有，算 <strong>207 × 7</strong> 的时候，是不是把 0 省掉，直接算 <strong>27 × 7 = 189</strong> 就行？”</p>
+      <p>小美把灯板轻轻推到阳光下，指着黑漆漆的中间槽说：“不行呀！如果把中间槽拆掉，207 就会塌成 27，百位上的 2 就掉到十位去了。而且个位 <strong>7 × 7 = 49</strong>，满 40 要往十位送 <strong>4 颗进位灯</strong>，中间这个空槽正好得稳稳接住它们！”</p>
+
+      <figure class="story-fig">
+        <img src="images/03-ch2-slot-board.webp" alt="小美指着木桌上的三槽木灯板，左右两个槽里灯泡温暖发亮，中间那个槽暗着空着" data-zoom="1" />
+        <figcaption>百位亮、个位亮，只有中间十位槽是 0。个位满十进上来的数，全靠它稳稳接住！</figcaption>
+      </figure>
+
+      <div class="widget-box" id="widget2">
+        <span class="widget-kicker">动手机关 2 · 三槽数位灯板（207 × 7）</span>
+        <p class="widget-prompt">先猜一猜，再动手试：按从右往左的顺序逐位点亮灯板，看看个位进上来的 4 跑到哪一格去了！</p>
+        <div class="svg-stage" id="w2Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn active" id="w2Step0">① 准备：207 × 7</button>
+          <button type="button" class="w-btn" id="w2Step1">② 算个位：7 × 7 = 49</button>
+          <button type="button" class="w-btn" id="w2Step2">③ 算十位：0 × 7 + 4 = 4</button>
+          <button type="button" class="w-btn amber" id="w2Step3">④ 算百位：2 × 7 = 14</button>
+        </div>
+        <div class="w-btn-row" id="w2Choices">
+          <button type="button" class="w-btn" data-ans="189">189（跳过中间的 0）</button>
+          <button type="button" class="w-btn" data-ans="1409">1409（忘了加进位 4）</button>
+          <button type="button" class="w-btn" data-ans="1449">1449（空槽接住进位 4）</button>
+        </div>
+        <div class="w-feedback" id="w2Fb"></div>
+      </div>
+
+      <p>看着黑槽里稳稳亮起的数字 4，阿哲长舒一口气：“原来 0 在中间不是白占地方，它像一个专门留出来的空座位——<strong>0 乘几虽然得 0，但个位送来的进位必须坐进这个座位里</strong>，合起来是 <strong>1449 颗</strong>！”</p>
+      <figure class="story-fig">
+        <img src="images/03b-ch2-middle-glow.webp" alt="木桌上的三格灯板三格全部暖暖亮起，小美微笑着指着中间亮起的灯槽，阿哲在旁边开心地看着" data-zoom="1" />
+        <figcaption>中间那格一接住个位送来的进位，整块三槽灯板才完整地亮了起来</figcaption>
+      </figure>
+    </article>
+
+    <!-- 第 3 章 -->
+    <article class="story-card" id="ch3">
+      <span class="chap-pill">第 3 / 4 章</span>
+      <h2>三　倒着拨回去，记分牌才算数</h2>
+      <p>调好灯板，大家转到体育器材角，核对班里两场趣味篮球赛的累计积分牌。第一场得了 <strong>417 分</strong>，第二场得了 <strong>78 分</strong>，草稿本上算出的总分是 <strong>495 分</strong>。</p>
+      <p>“为了保险，咱们验算一下 <strong>417 + 78 = 495</strong> 对不对吧。”小美把木头珠算条放到记分牌旁边。林林随手写了一个式子：<code>495 + 78 = 573</code>，抬头说：“看，算得挺顺，应该没问题！”</p>
+      <p>小美歪着头笑了：“林林，你拿总分 495 <strong>又加了一次</strong> 78，算到 573 去了，咱们怎么知道原来的 417 有没有算错呀？真正的验算，得把这截 78 <strong>倒着拨回去</strong>，看剩下的那段是不是刚好严丝合缝回到 417！”</p>
+      <p>话音刚落，阿哲又指着另一张减法草稿喊起来：“快看这张！竖式明明已经订正成 <strong>812</strong> 了，总表横式上还写着原来的 <strong>822</strong>，差点白改啦！”</p>
+
+      <figure class="story-fig">
+        <img src="images/04-ch3-scoreboard.webp" alt="在阳光明亮的体育馆长凳上，小美正把双色木珠算条往回拨，旁边放着篮球翻页记分牌和一颗篮球" data-zoom="1" />
+        <figcaption>验算不是把总分再往上加，而是把加上去的那一段倒着减回来，顺手还要核对横式和竖式一不一样。</figcaption>
+      </figure>
+
+      <div class="widget-box" id="widget3">
+        <span class="widget-kicker">动手机关 3 · 记分牌倒推验算条</span>
+        <p class="widget-prompt">先猜一猜，再动手试：点击切换两种检验方法，看看哪一种才能真正把 495 拉回起点 417！</p>
+        <div class="svg-stage" id="w3Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn active" id="w3Origin">原式：417 + 78 = 495</button>
+          <button type="button" class="w-btn" id="w3Wrong">往后加：495 + 78 = 573</button>
+          <button type="button" class="w-btn amber" id="w3Right">倒推减：495 − 78 = 417</button>
+        </div>
+        <div class="w-btn-row" id="w3Choices">
+          <button type="button" class="w-btn" data-ans="add">用 495 + 78 = 573 就能验算</button>
+          <button type="button" class="w-btn" data-ans="sub">必须用 495 − 78 = 417 倒推回去</button>
+        </div>
+        <div class="w-feedback" id="w3Fb"></div>
+      </div>
+
+      <p>双色灯条往回一退，不多不少正好停在 417 的刻度上。小美又用手指先点了一下竖式的 812，再点了一下总表横式，把 822 改成 812：“<strong>加法用减法倒推，改完竖式立刻顺手核横式</strong>，这样记分牌才真稳当！”</p>
+      <figure class="story-fig">
+        <img src="images/04b-ch3-check-match.webp" alt="在阳光洒满的体育馆长凳旁，小美一手按着草稿本、一手对照着篮球翻页记分牌仔细核对，阿哲抱着篮球在旁微笑" data-zoom="1" />
+        <figcaption>草稿本和记分牌一边一指稳稳对上，抄错数位的小失误就无处藏身</figcaption>
+      </figure>
+    </article>
+
+    <!-- 第 4 章 -->
+    <article class="story-card" id="ch4">
+      <span class="chap-pill">第 4 / 4 章</span>
+      <h2>四　同样长的节拍带，谁的格子更宽？</h2>
+      <p>最后一项任务，是在排练室木地板上铺两条<strong>一模一样长</strong>的彩色纸带，用来提示合唱队的节拍长度。第一条彩带平均分成了 <strong>4 格</strong>，每格占整条的 <strong>1/4</strong>；第二条彩带平均分成了 <strong>7 格</strong>，每格占整条的 <strong>1/7</strong>。</p>
+      <p>阿哲拿起粉笔准备标大小号，嘴里念叨着“分母越大反而越小”，刚给 <strong>1/4 ○ 1/7</strong> 写了符号，转头看见另一组同分母彩带 <strong>2/5 ○ 4/5</strong>，手一快差点也按反方向画了大于号！</p>
+      <p>小美连忙拉住他的袖子，跪在地板上把两条彩带对齐摆平：“别靠背口诀抢跑！咱们先把彩带铺平看眼睛——<strong>先看清是‘分子一样’还是‘分母一样’</strong>。同样长的纸带，分给 4 份的 1 格，肯定比分成 7 份的 1 格宽；可要是大家都平均分成 5 格，格子一样宽，当然是拿 4 格比拿 2 格长呀！”</p>
+
+      <figure class="story-fig">
+        <img src="images/05-ch4-ribbons.webp" alt="小美和同学跪在阳光木地板上，指着两条等长的彩色纸带对比：上面一条平均分成4大格，下面一条平均分成7小格" data-zoom="1" />
+        <figcaption>两条彩带总长完全一样：上面平分 4 格，下面平分 7 格。眼睛一眼就能看出 1/4 比 1/7 宽得多！</figcaption>
+      </figure>
+
+      <div class="widget-box" id="widget4">
+        <span class="widget-kicker">动手机关 4 · 节拍彩带双轨叠比器</span>
+        <p class="widget-prompt">先猜一猜，再动手试：切换“分子相同”与“分母相同”两组彩带，先看清谁相同，再选出正确的大小关系！</p>
+        <div class="svg-stage" id="w4Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn active" id="w4ModeNum">模式 A（分子相同）：1/4 与 1/7</button>
+          <button type="button" class="w-btn" id="w4ModeDen">模式 B（分母相同）：2/5 与 4/5</button>
+          <button type="button" class="w-btn amber" id="w4Align">对齐虚线比长短</button>
+        </div>
+        <div class="w-btn-row" id="w4Choices">
+          <button type="button" class="w-btn" data-ans="gt">左边大（＞）</button>
+          <button type="button" class="w-btn" data-ans="lt">左边小（＜）</button>
+        </div>
+        <div class="w-feedback" id="w4Fb"></div>
+      </div>
+
+      <p>两条彩带一对齐，阿哲忍不住笑起来：“眼睛一看就全明白了！<strong>分子相同比格子宽窄，分得越少越宽；分母相同比拿了几格，拿得越多越长</strong>，再也不会把符号画反啦！”</p>
+      <figure class="story-fig">
+        <img src="images/05b-ch4-stage-rehearsal.webp" alt="傍晚暖色调的排练室里挂满暖金色节拍灯带，木地板上铺着整齐的彩色节拍纸带，小美和两位同学一起拍手彩排" data-zoom="1" />
+        <figcaption>四排节拍灯和彩色节拍带全部就位，排练室响起了整齐轻快的节拍</figcaption>
+      </figure>
+      <p>五点的下课铃声清脆地响起来。小美按开开关，四排节拍灯随着音乐节奏一盏盏暖暖地亮起，倒映在地板的彩色纸带上。四道关全过，大家背起书包，笑着朝操场跑去。</p>
+
+      <details class="chat-card">
+        <summary>读完聊一句（点开看看生活里的小延伸）</summary>
+        <p>下次去超市买整箱零食，或者一家人分同一张披萨时，可以随口考考彼此：买 6 盒、每盒 350 克，先估一估大概几千克，会不会算成几百克？如果同一张饼分别切 4 块和切 8 块，拿 1 块谁更大？</p>
+      </details>
+
+      <div class="end-cta">
+        <p>四个节拍机关都点亮啦！去配套练习试一试，看看换上新数字和新场景，你能不能一次稳稳通关。</p>
+        <a class="cta-link" href="../rhythm-lamp-lianxi/">去做配套练习（共 7 题）→</a>
+      </div>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="../common/nav.js"></script>
+  <script src="story.js"></script>
+</body>
+</html>

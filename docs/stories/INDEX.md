@@ -5,12 +5,13 @@
 机器可读：[stories.json](stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）  
 已占用的 id：[reserved-slugs.json](reserved-slugs.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/reserved-slugs.json)）
 
-当前目录共 112 条：故事 55 篇，练习 57 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
+当前目录共 114 条：故事 56 篇，练习 58 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
 
 ## 故事
 
 | id | 日期 | 标题 | 主题（防重复时先看这列） | 页面 |
 |---|---|---|---|---|
+| `rhythm-lamp` | 2026-12-16 | 排练室的节拍灯 | 校园日常与好友协作。9 岁三年级精简篇幅（1805 字、9 图 4 互动）首篇：末尾有 0 量级估算（`750×6`）、中间有 0 进位占位（`207×7`）、加减互逆验算与竖横式同步核对（`417+78=495` / `812`）、等长彩带比较同分子与同分母分数（`1/4>1/7`、`2/5<4/5`），覆盖 `M-20261208-324/327/336` 与 `M-20261212-359~367`。 | [rhythm-lamp/](https://qinkaibao.github.io/shuxue-kejian/rhythm-lamp/) |
 | `acorn-ferry` | 2026-12-15 | 松果渡口的橡果船 | 动物与自然探险。人教版三上第六单元《分数的初步认识》综合巩固：整体的几分之几（12 颗橡果分清份数与颗数）、同分子与同分母叠比（1/4 vs 1/6、1/4 vs 1/7、2/5 vs 1/5、4/6 vs 5/6）、同分母加减与 1 减几分之几、18 颗榛子求几分之几及已知 1 份反推整体（`M-20261208-315/316/317/352`、`M-20261212-359/360/361/363/364/365`）。 | [acorn-ferry/](https://qinkaibao.github.io/shuxue-kejian/acorn-ferry/) |
 | `berry-case` | 2026-12-14 | 雾晨站台的蓝莓案 | 生活小侦探。结合近期每日一练与人教版三上第六单元压轴及错题线索：求一个整体的几分之几（24 颗分 8 格）、归一与归总、连箱称重差量倒推与千克换克、树杈/二合一综合算式添小括号（`M-20261028-180`、`M-20261029-190`、`M-20261014-086/096`、`M-20260927-050`、`M-20261029-189`）。 | [berry-case/](https://qinkaibao.github.io/shuxue-kejian/berry-case/) |
 | `origami-lamp` | 2026-12-12 | 折纸温室的拼片灯 | 奇幻小机关/解谜。人教版三上第六单元《分数的初步认识》进阶（不等大图形画辅助虚线切等大块、1/4 再对折得 1/8、同分母分数加减分母不变、1 减几分之几变身 8/8、1/2 拆 4/8 凑整 1）＋ 加减互逆验算与整千退位复训（`M-20261208-354`、`M-20261208-319`、`M-20261212-362`、`M-20261208-327`）。 | [origami-lamp/](https://qinkaibao.github.io/shuxue-kejian/origami-lamp/) |
@@ -71,6 +72,7 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
+| `rhythm-lamp-lianxi` | 2026-12-16 | 排练室的节拍灯配套练习 | 7 / rhythm-lamp-lianxi | [rhythm-lamp-lianxi/](https://qinkaibao.github.io/shuxue-kejian/rhythm-lamp-lianxi/) |
 | `acorn-ferry-lianxi` | 2026-12-15 | 松果渡口的橡果船配套练习 | 8 / acorn-ferry-lianxi | [acorn-ferry-lianxi/](https://qinkaibao.github.io/shuxue-kejian/acorn-ferry-lianxi/) |
 | `berry-case-lianxi` | 2026-12-14 | 雾晨站台的蓝莓案配套练习 | 8 / berry-case-lianxi | [berry-case-lianxi/](https://qinkaibao.github.io/shuxue-kejian/berry-case-lianxi/) |
 | `origami-lamp-lianxi` | 2026-12-12 | 折纸温室的拼片灯配套练习 | 8 / origami-lamp-lianxi | [origami-lamp-lianxi/](https://qinkaibao.github.io/shuxue-kejian/origami-lamp-lianxi/) |

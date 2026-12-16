@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 112,
-    "stories": 55,
-    "practices": 57
+    "items": 114,
+    "stories": 56,
+    "practices": 58
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "rhythm-lamp",
+      "type": "story",
+      "title": "排练室的节拍灯",
+      "date": "2026-12-16",
+      "path": "rhythm-lamp/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/rhythm-lamp/",
+      "desc": "校园排练室彩排前：跟小美、阿哲和林林用 2 盘估算打破 750×6 漏零直觉、用三槽灯板接住 207×7 中间 0 的进位、用篮球记分牌倒推验算加减并同步核对竖式与横式，再对齐等长节拍彩带比通同分子与同分母分数。",
+      "theme": "多位数乘一位数（末尾有0量级估算与中间有0进位占位）、加减互逆验算与竖横式核对、分数的初步认识（同分子与同分母比较）。",
+      "used_slug": "rhythm-lamp"
+    },
+    {
+      "id": "rhythm-lamp-lianxi",
+      "type": "practice",
+      "title": "排练室的节拍灯配套练习",
+      "date": "2026-12-16",
+      "path": "rhythm-lamp-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/rhythm-lamp-lianxi/",
+      "desc": "七题：末尾有0乘法量级估算、中间有0数位槽进位、同分子与同分母彩带分数比较、加减互逆验算，以及后段撤图独立算与整千退位复训（单按钮提交答案并接入成绩单反馈）。",
+      "total": 7,
+      "reportId": "rhythm-lamp-lianxi"
+    },
     {
       "id": "acorn-ferry",
       "type": "story",
