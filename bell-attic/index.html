@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>风铃阁的四把铜钥 · 三年级上册数学互动绘本</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="book-bar">
+    <div class="book-bar-inner">
+      <div class="book-brand">
+        <span class="brand-badge">铃</span>
+        <span>风铃阁的四把铜钥</span>
+      </div>
+      <div class="bar-actions">
+        <button type="button" class="pill-btn" id="fontToggle">大字阅读</button>
+      </div>
+    </div>
+    <div class="progress-strip">
+      <span id="solvedCounter">已解开铜锁：0 / 4</span>
+      <div class="chapter-dots" role="navigation" aria-label="章节跳转">
+        <button type="button" class="chap-dot current" data-jump="ch1">第 1 章</button>
+        <button type="button" class="chap-dot" data-jump="ch2">第 2 章</button>
+        <button type="button" class="chap-dot" data-jump="ch3">第 3 章</button>
+        <button type="button" class="chap-dot" data-jump="ch4">第 4 章</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="book">
+    <section class="cover-card">
+      <div class="cover-art">
+        <img src="images/01-cover.webp" alt="冬日傍晚的木头阁楼里，小美穿着鹅黄色毛衣和牛仔背带裤蹲在橡木矮桌前，看着一只挂着四把小铜锁的雕花风铃箱" data-zoom="1" />
+        <span class="zoom-hint">点击放大看插画</span>
+      </div>
+      <div class="cover-body">
+        <span class="cover-tag">三年级上册 · 奇幻小机关 / 解谜 · 混合运算、分数与角的认识</span>
+        <h1>风铃阁的四把铜钥</h1>
+        <p class="cover-lead">冬日傍晚的旧木阁楼里，藏着一只会投影星光的铜风铃箱。箱盖上扣着四把闪亮的小铜锁：半路停住的滑珠轨、纹丝不动的天平盘、带盖的括号木匣，还有卡不住角槽的弯月铜片。小美能一把一把解开它们吗？</p>
+        <div class="cover-meta">
+          <div class="clue-rack" id="clueRack">
+            <span class="clue-badge" data-clue="1">① 双轨滑珠</span>
+            <span class="clue-badge" data-clue="2">② 满盘音条</span>
+            <span class="clue-badge" data-clue="3">③ 括号木匣</span>
+            <span class="clue-badge" data-clue="4">④ 折光角槽</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article class="story-card">
+      <p>下过小雪的傍晚，夕阳把旧木阁楼的天窗染成暖橘色。橘猫团团蜷在靠椅上打呼噜，小美套着鹅黄色毛衣和牛仔背带裤，正帮外公擦拭一只雕着云朵与飞鸟的木箱。</p>
+      <p>“这就是外公小时候最喜欢的风铃箱，”外公笑眯眯地拍拍箱盖，“只要把箱子前头的四把小铜锁全打开，里面的风铃一转，玻璃天窗上就会映出一屋子星光。”</p>
+      <p>小美眼睛一下子亮了：“真的吗？钥匙在哪里？”</p>
+      <p>“钥匙就藏在箱子自带的四个小机关里。”外公指了指木桌上的滑珠盒、铜天平、双层木匣和一块亮晶晶的棱镜，“旧纸条上留着以前记下的数字，可有些地方被改花啦。你慢慢看、亲手试，准能找到真正的密码。”</p>
+    </article>
+
+    <!-- 第 1 章 -->
+    <article class="story-card" id="ch1">
+      <span class="chap-pill">第 1 / 4 章</span>
+      <h2>一　停在半路的铜算盘</h2>
+      <p>第一把铜锁连着一只双轨滑珠盒。盒边压着一张发黄的小纸条，上面写着第一条轨道的指令：<strong>769 － 571 ＋ 164</strong>，后面填着 <strong>198</strong>。</p>
+      <p>小美试着把铜珠拨到 198 的刻度上，锁扣却一动不动。“咦？”她凑近一瞧，伸手顺着指令从左往右划过去，“769 减 571 确实等于 198，可后面还跟着一个 <strong>＋ 164</strong> 呢！怪不得锁不开，铜珠走到半路就歇脚啦！”</p>
+      <p>她顺手把铜珠从 198 接着往右推了 164 格，稳稳停在 <strong>362</strong>。紧接着，她又瞄向第二条轨道：<strong>151 ＋ 844 － 116</strong>，旧纸条上居然写着 <strong>1111</strong>。</p>
+      <p>“哇，151 加 844 是 995，后面是<strong>减</strong> 116，怎么越减越大，跑到 1111 去了？”小美忍不住笑出声，“原来旧纸条把减号看成加号，往反方向推穿轨道啦！995 减 116，退掉十位 1 个十，正好落回 <strong>879</strong>。”</p>
+
+      <figure class="story-fig">
+        <img src="images/02-ch1-tracks.webp" alt="小美凑近观察木桌上的双轨铜滑珠锁，上排铜珠停在半路，桌边放着一张空白小纸签" data-zoom="1" />
+        <figcaption>铜珠停在半路锁就打不开：两步加减一定要走完第二步，还得盯紧方向是加还是减。</figcaption>
+      </figure>
+
+      <div class="widget-box" id="widget1">
+        <span class="widget-kicker">动手机关 1 · 双轨滑珠密码锁</span>
+        <p class="widget-prompt">先猜一猜，再动手试：先走完上轨的两步，再看看下轨如果看错加减号会冲到哪里！</p>
+        <div class="svg-stage" id="w1Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn active" id="w1Step0">① 上轨停在半路（198）</button>
+          <button type="button" class="w-btn amber" id="w1Step1">② 走完第二步 ＋164 → 362</button>
+          <button type="button" class="w-btn" id="w1Step2">③ 看清下轨减号 995－116</button>
+        </div>
+        <div class="w-feedback" id="w1Fb">先看清上轨：算完 769－571＝198 只是走了一半，后面还有 ＋164 没走呢！</div>
+      </div>
+
+      <p>轨道尽头还有一颗微调退位珠：<strong>794 － 455</strong>。旧卡片写着 239，小美拨起算珠细细一查：个位 4 减 5 不够，向十位借 1 变成 14 减 5 得 9；十位 9 被借走 1 剩 8，8 减 5 够减得 3；百位压根儿没被借过，7 减 4 是 3，合起来是 <strong>339</strong>。</p>
+      <p>咔嗒！随着 362、879 和 339 三个刻度同时对齐，第一把小铜锁清脆地弹开了。小美点点头：<strong>两步加减别停在半路，先看清符号方向，退位减法只给真正借过 1 的那一位减 1。</strong></p>
+
+      <figure class="story-fig">
+        <img src="images/02b-ch1-unlock.webp" alt="铜珠稳稳滑进发光槽口，第一把小铜锁弹开，小美在阁楼木桌旁开心微笑" data-zoom="1" />
+        <figcaption>两步走全、符号看清、借位不乱，第一把小铜锁顺利弹开！</figcaption>
+      </figure>
+    </article>
+
+    <!-- 第 2 章 -->
+    <article class="story-card" id="ch2">
+      <span class="chap-pill">第 2 / 4 章</span>
+      <h2>二　谁把“1”剪成了两种铃片？</h2>
+      <p>第二把铜锁旁立着一架小铜天平。左边托盘里拼着一整块分成 8 等份的圆铜盘（<strong>8/8</strong>），右边托盘里拼着一整块分成 9 等份的圆铜盘（<strong>9/9</strong>）。</p>
+      <p>小美先猜：“9 比 8 大，右边会不会更沉一点？”可她一松手，天平横梁稳稳平着，连晃都没晃！</p>
+      <p>她把两个圆盘拿起来一叠，边缘严丝合缝。“噢！”小美拍了下额头，“不管是切 8 份全拿走，还是切 9 份全拿走，拼起来都是满满的 <strong>1 整块</strong>，所以 <strong>8/8 ＝ 9/9 ＝ 1</strong>！同理，把 1 平均分成 5 份，就是 <strong>5 个 1/5</strong>，也就是 <strong>5/5</strong>。”</p>
+      <p>锁扣上还刻着一道减法槽：<strong>1 － 1/2</strong>。小美记得先把 1 换成同分母的 <strong>2/2</strong>，接着真的抽走其中一片 1/2——手里稳稳剩下一片 <strong>1/2</strong>。“幸好没只顾着把 1 改写成 2/2，忘了把那片 1/2 拿走！”</p>
+
+      <figure class="story-fig">
+        <img src="images/03-ch2-scale.webp" alt="阁楼木桌上铜天平两端平放着8等份和9等份的两个同大圆铜盘，旁边摆着三片宽窄不同的铜音条" data-zoom="1" />
+        <figcaption>8/8 和 9/9 切法不同，拼满后都是同一个“1”；三片宽窄不同的音条，该怎么从小到大排？</figcaption>
+      </figure>
+
+      <p>最后一步，要把三片等长的铜音条放进音槽，要求<strong>从小到大</strong>排列：一片是 <strong>1/3</strong>，一片是 <strong>1/6</strong>，一片是 <strong>1/9</strong>。小美刚想按数字 3、6、9 排，拿起铜片一比，立刻停住了手——分母是 9 的那片切得最细，最窄；分母是 3 的那片只切了三刀，最宽！</p>
+
+      <div class="widget-box" id="widget2">
+        <span class="widget-kicker">动手机关 2 · “1”的变身盘与音条排位器</span>
+        <p class="widget-prompt">先猜一猜，再动手试：先比一比 8/8 和 9/9，再抽走 1－1/2，最后把 1/3、1/6、1/9 按宽度排排队！</p>
+        <div class="svg-stage" id="w2Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn active" id="w2Step0">① 满盘叠比：8/8 与 9/9</button>
+          <button type="button" class="w-btn" id="w2Step1">② 1 变 2/2 再减 1/2</button>
+          <button type="button" class="w-btn amber" id="w2Step2">③ 音条排序：1/9 ＜ 1/6 ＜ 1/3</button>
+        </div>
+        <div class="w-feedback" id="w2Fb">8/8 和 9/9 都是满满一整块“1”，所以天平两边一样重！</div>
+      </div>
+
+      <p>小美把三片铜条按 <strong>1/9 ＜ 1/6 ＜ 1/3</strong> 依次嵌进音槽，用小木槌轻轻一敲，发出“叮—咚—当”由细到亮的三声清响，第二把铜锁应声弹开！原来<strong>分子都是 1 时，平均分的份数越多，每一份反而越小</strong>。</p>
+
+      <figure class="story-fig">
+        <img src="images/03b-ch2-strips.webp" alt="三片铜音条由窄到宽排在木质音架里发出暖光，小美轻敲音条，第二把铜锁弹开" data-zoom="1" />
+        <figcaption>切得份数越多，单片越窄；1/9、1/6、1/3 从小到大排齐，清脆的三音解开了第二把锁。</figcaption>
+      </figure>
+    </article>
+
+    <!-- 第 3 章 -->
+    <article class="story-card" id="ch3">
+      <span class="chap-pill">第 3 / 4 章</span>
+      <h2>三　藏在括号盒里的两排铜铃</h2>
+      <p>第三把铜锁后面藏着两只带合页盖的雕花木匣。第一只木匣盖上刻着 <strong>(40 ＋ 5) × 2</strong>，旁边压着的旧纸片上涂涂改改，一会儿写着 250，一会儿又写着 180。</p>
+      <p>小美掀开木匣盖，往里一看笑了：“哪有二百多颗铃铛呀！括号就像这只木匣的盖子，先把匣子里面装的合在一起：40 颗大铃加 5 颗小铃，一匣正好 <strong>45 颗</strong>。这样的木匣有 2 只，45 加 45，一共就是 <strong>90 颗</strong>！”</p>
+      <p>她顺手把第二只木匣也打开。匣盖刻着 <strong>4 × (137 － 122)</strong>，旧纸片上写着 560。“括号里先减，137 减 122 等于 <strong>15</strong>，这步没算错。”小美指着整整齐齐的 4 排小铃铛，“可 4 排每排 15 颗，怎么会变成 560 呢？把 15 拆成 10 和 5：4 个 10 是 40，4 个 5 是 20，合起来清清楚楚是 <strong>60 颗</strong>！”</p>
+
+      <figure class="story-fig">
+        <img src="images/04-ch3-boxes.webp" alt="木桌上打开两只雕花木匣，里面整整齐齐排着亮闪闪的小铜铃，小美拿着空白纸条细心核对" data-zoom="1" />
+        <figcaption>括号就像木匣的盖子：先把匣子里的数算成一个整份，再按份数拆成整十和个位去乘。</figcaption>
+      </figure>
+
+      <div class="widget-box" id="widget3">
+        <span class="widget-kicker">动手机关 3 · 括号木匣拆盒器</span>
+        <p class="widget-prompt">先猜一猜，再动手试：依次掀开两只括号木匣，再用“整十＋个位”核对带进位的两位数乘法！</p>
+        <div class="svg-stage" id="w3Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn active" id="w3Step0">① 掀盖算 (40＋5)×2</button>
+          <button type="button" class="w-btn" id="w3Step1">② 拆数算 4×(137－122)</button>
+          <button type="button" class="w-btn amber" id="w3Step2">③ 进位核对 16×3 与 35×4</button>
+        </div>
+        <div class="w-feedback" id="w3Fb">先算括号里 40＋5＝45，再算 45×2＝90，绝不会算成 250 或 180！</div>
+      </div>
+
+      <p>顺着这个拆数办法，小美连锁芯侧面的两颗校验钮也一并算清了：<strong>16 × 3</strong> 拆成 10×3＝30 加 6×3＝18，等于 <strong>48</strong>（差点忘了加进上来的 1 个十）；<strong>35 × 4</strong> 拆成 30×4＝120 加 5×4＝20，稳稳等于 <strong>140</strong>。咔嗒一声，第三把铜锁也欢快地跳开了！</p>
+
+      <figure class="story-fig">
+        <img src="images/04b-ch3-bells.webp" alt="两排小铜铃在木托盘上发出金色微光，第三把小铜锁弹开，小美高兴地拍手" data-zoom="1" />
+        <figcaption>先合括号里的数，再拆整十与个位相加，90 和 60 让第三把铜锁轻松打开。</figcaption>
+      </figure>
+    </article>
+
+    <!-- 第 4 章 -->
+    <article class="story-card" id="ch4">
+      <span class="chap-pill">第 4 / 4 章</span>
+      <h2>四　弯月片为什么卡不住角槽？</h2>
+      <p>只剩最后一把铜锁了！天窗斜斜透下一束夕阳，穿过桌上的小铜棱镜，在木板上射出 <strong>4 道从同一点出发的金色光束</strong>。旁边摆着一块 V 字形的木角槽和一片半圆形的弯月铜片。</p>
+      <p>小美把弯月铜片的尖端往角槽里塞，怎么塞都晃荡卡不住。“咦，这半圆两边看着挺尖的，难道不是 2 个角吗？”</p>
+      <p>她拿起木三角尺的直边靠上去一比，立刻明白了：角必须由一个顶点引出<strong>两条直直的边</strong>。半圆虽然有一条直边，可另一条边是弯弯的弧线，弯边和直边碰在一起不算角，所以半圆形里藏着的是 <strong>0 个角</strong>！</p>
+      <p>真正的钥匙在桌面的 4 道光束里——锁孔旁写着：“数清这 4 道光一共围出几个角。”小美先数出紧挨着的 3 个小角，差点就要拨数字 3，忽然想起上次折纸的经验：“等等！相邻两格合在一起，不也是大一点的角吗？”</p>
+
+      <figure class="story-fig">
+        <img src="images/05-ch4-prism.webp" alt="阁楼天窗下，小铜棱镜射出四道金色光束，半圆形铜片卡不进木角槽，小美拿着木三角尺仔细观察" data-zoom="1" />
+        <figcaption>弯弧和直边凑不成角；而同一点射出的 4 道光束，除了相邻小角，还有合起来的大角！</figcaption>
+      </figure>
+
+      <div class="widget-box" id="widget4">
+        <span class="widget-kicker">动手机关 4 · 直边验角镜与四射线数角扇</span>
+        <p class="widget-prompt">先猜一猜，再动手试：先检验半圆形有几个角，再一层层点亮 4 条射线围出的全部角！</p>
+        <div class="svg-stage" id="w4Stage"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn active" id="w4Step0">① 半圆有几个角？</button>
+          <button type="button" class="w-btn amber" id="w4Step1">② 4 条射线分层数角（6 个）</button>
+          <button type="button" class="w-btn" id="w4Step2">③ 三角形最多几个直角/钝角</button>
+        </div>
+        <div class="w-feedback" id="w4Fb">用直尺贴近弯月边：弧线不是直边，所以半圆形只有 0 个角！</div>
+      </div>
+
+      <p>她用手指沿着光束分队数：<strong>1 格的小角有 3 个，2 格拼成的角有 2 个，3 格拼成的最大角有 1 个，3 ＋ 2 ＋ 1 ＝ 6 个角！</strong>再顺手把三角棱镜扣进最后一道槽——不管是锐角三角形、直角三角形还是钝角三角形，最少都有 2 个锐角，最多只能有 <strong>1 个</strong>直角或钝角。</p>
+      <p>咔嗒！第四把铜锁弹开，雕花木箱缓缓掀盖。成串的铜风铃轻轻旋起，在微风里发出清亮的叮当声，把漫天金色的星光投上了阁楼的天窗。连睡梦里的橘猫团团也睁开圆眼睛，仰着头看呆了。</p>
+
+      <figure class="story-fig">
+        <img src="images/05b-ch4-starlight.webp" alt="四把铜锁全部打开，风铃箱展开投射出漫天温暖的金色星光和飘浮的风铃，小美和小橘猫仰头欣赏" data-zoom="1" />
+        <figcaption>四把铜锁全部解开，风铃箱在冬日傍晚点亮了一整片会唱歌的星光。</figcaption>
+      </figure>
+    </article>
+
+    <section class="story-card end-card">
+      <h2>四把铜钥，全都记牢啦</h2>
+      <div class="summary-grid">
+        <div class="sum-chip"><strong>① 两步加减不漏步</strong>走完第一步别停脚，看清加减号方向；退位只减真正借过 1 的数位。</div>
+        <div class="sum-chip"><strong>② “1”的变身与排序</strong>8/8＝9/9＝1；1 减几分之几先变身再减；分子都是 1 时，分母越大反而越小。</div>
+        <div class="sum-chip"><strong>③ 括号先算再拆乘</strong>先揭开括号盖算成整份，再把两位数拆成整十加个位去乘，进位不漏加。</div>
+        <div class="sum-chip"><strong>④ 直边验角分层数</strong>弧线不是直边（半圆 0 个角）；4 条射线按 3＋2＋1＝6 有序数角。</div>
+      </div>
+
+      <details class="chat-card">
+        <summary>读完聊一句（点开看看饭桌小问题）</summary>
+        <p>回家切水果或切披萨时可以随口考考彼此：如果把同一个苹果切给 4 个人吃，和切给 8 个人吃，哪种每份更大？再看看家里圆形的钟面或盘子边缘，找找哪里有直边构成的角，哪里只是弯弯的弧线？</p>
+      </details>
+
+      <a class="cta-link" href="../bell-attic-lianxi/">去挑战配套练习（8 题） →</a>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="../common/nav.js"></script>
+  <script src="story.js"></script>
+</body>
+</html>

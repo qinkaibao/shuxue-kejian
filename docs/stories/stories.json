@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 114,
-    "stories": 56,
-    "practices": 58
+    "items": 116,
+    "stories": 57,
+    "practices": 59
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "bell-attic",
+      "type": "story",
+      "title": "风铃阁的四把铜钥",
+      "date": "2026-12-17",
+      "path": "bell-attic/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/bell-attic/",
+      "desc": "冬日傍晚的旧木阁楼：跟小美解开四把风铃铜锁，走完两步加减不漏步、看清符号与退位、分清 8/8＝9/9＝1 与 1/9＜1/6＜1/3、先算括号拆数乘，再用直边验角并按 3＋2＋1＝6 有序数角。",
+      "theme": "同级两步加减不漏步与看清符号、三位数减法退位、1的分数表示与同分子排序、括号先算与两位数乘一位数进位、半圆0角与4条射线有序数角。",
+      "used_slug": "bell-attic"
+    },
+    {
+      "id": "bell-attic-lianxi",
+      "type": "practice",
+      "title": "风铃阁的四把铜钥配套练习",
+      "date": "2026-12-17",
+      "path": "bell-attic-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/bell-attic-lianxi/",
+      "desc": "八题：两步加减不漏步与看清符号、三位数减法退位、1的分身与1减分数、同分子分数排序、先算括号再拆乘，以及无图4条射线数角与概念辨析复训（单按钮提交答案并接入成绩单反馈）。",
+      "total": 8,
+      "reportId": "bell-attic-lianxi"
+    },
     {
       "id": "rhythm-lamp",
       "type": "story",
@@ -1149,7 +1171,7 @@
       "path": "cuoti-lianxi/",
       "page": "https://qinkaibao.github.io/shuxue-kejian/cuoti-lianxi/",
       "desc": "把收好的错题再做一次，做对就记已掌握。",
-      "total": 254,
+      "total": 284,
       "reportId": "cuoti-lianxi",
       "omitSummary": true
     },

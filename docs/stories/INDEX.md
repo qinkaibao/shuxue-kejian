@@ -5,12 +5,13 @@
 机器可读：[stories.json](stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）  
 已占用的 id：[reserved-slugs.json](reserved-slugs.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/reserved-slugs.json)）
 
-当前目录共 114 条：故事 56 篇，练习 58 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
+当前目录共 116 条：故事 57 篇，练习 59 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
 
 ## 故事
 
 | id | 日期 | 标题 | 主题（防重复时先看这列） | 页面 |
 |---|---|---|---|---|
+| `bell-attic` | 2026-12-17 | 风铃阁的四把铜钥 | 奇幻小机关/解谜。9 岁三年级精简篇幅（1614 字、9 图 4 互动）：两步加减不漏第二步与看清符号（`769-571+164`、`151+844-116`）、三位数退位减法（`794-455`）、`8/8=9/9=1` 与 `1-1/2` 及同分子排序（`1/9<1/6<1/3`）、括号先算与进位拆乘（`(40+5)×2`、`4×(137-122)`、`16×3`、`35×4`）、半圆 0 角与 4 条射线有序数角（`3+2+1=6`），覆盖 `M-20261217-368~397`。 | [bell-attic/](https://qinkaibao.github.io/shuxue-kejian/bell-attic/) |
 | `rhythm-lamp` | 2026-12-16 | 排练室的节拍灯 | 校园日常与好友协作。9 岁三年级精简篇幅（1805 字、9 图 4 互动）首篇：末尾有 0 量级估算（`750×6`）、中间有 0 进位占位（`207×7`）、加减互逆验算与竖横式同步核对（`417+78=495` / `812`）、等长彩带比较同分子与同分母分数（`1/4>1/7`、`2/5<4/5`），覆盖 `M-20261208-324/327/336` 与 `M-20261212-359~367`。 | [rhythm-lamp/](https://qinkaibao.github.io/shuxue-kejian/rhythm-lamp/) |
 | `acorn-ferry` | 2026-12-15 | 松果渡口的橡果船 | 动物与自然探险。人教版三上第六单元《分数的初步认识》综合巩固：整体的几分之几（12 颗橡果分清份数与颗数）、同分子与同分母叠比（1/4 vs 1/6、1/4 vs 1/7、2/5 vs 1/5、4/6 vs 5/6）、同分母加减与 1 减几分之几、18 颗榛子求几分之几及已知 1 份反推整体（`M-20261208-315/316/317/352`、`M-20261212-359/360/361/363/364/365`）。 | [acorn-ferry/](https://qinkaibao.github.io/shuxue-kejian/acorn-ferry/) |
 | `berry-case` | 2026-12-14 | 雾晨站台的蓝莓案 | 生活小侦探。结合近期每日一练与人教版三上第六单元压轴及错题线索：求一个整体的几分之几（24 颗分 8 格）、归一与归总、连箱称重差量倒推与千克换克、树杈/二合一综合算式添小括号（`M-20261028-180`、`M-20261029-190`、`M-20261014-086/096`、`M-20260927-050`、`M-20261029-189`）。 | [berry-case/](https://qinkaibao.github.io/shuxue-kejian/berry-case/) |
@@ -72,6 +73,7 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
+| `bell-attic-lianxi` | 2026-12-17 | 风铃阁的四把铜钥配套练习 | 8 / bell-attic-lianxi | [bell-attic-lianxi/](https://qinkaibao.github.io/shuxue-kejian/bell-attic-lianxi/) |
 | `rhythm-lamp-lianxi` | 2026-12-16 | 排练室的节拍灯配套练习 | 7 / rhythm-lamp-lianxi | [rhythm-lamp-lianxi/](https://qinkaibao.github.io/shuxue-kejian/rhythm-lamp-lianxi/) |
 | `acorn-ferry-lianxi` | 2026-12-15 | 松果渡口的橡果船配套练习 | 8 / acorn-ferry-lianxi | [acorn-ferry-lianxi/](https://qinkaibao.github.io/shuxue-kejian/acorn-ferry-lianxi/) |
 | `berry-case-lianxi` | 2026-12-14 | 雾晨站台的蓝莓案配套练习 | 8 / berry-case-lianxi | [berry-case-lianxi/](https://qinkaibao.github.io/shuxue-kejian/berry-case-lianxi/) |
@@ -125,7 +127,7 @@
 | `wangfan` | 2026-10-19 | 来来回回走了多远 | 10 / wangfan | [wangfan/](https://qinkaibao.github.io/shuxue-kejian/wangfan/) |
 | `tiehuan` | 2026-10-19 | 铁环扣在一起有多长 | 6 / tiehuan | [tiehuan/](https://qinkaibao.github.io/shuxue-kejian/tiehuan/) |
 | `cuoti` | 2026-10-29 | 错题本 |  | [cuoti/](https://qinkaibao.github.io/shuxue-kejian/cuoti/) |
-| `cuoti-lianxi` | 2026-10-29 | 错题再练 | 254 / cuoti-lianxi | [cuoti-lianxi/](https://qinkaibao.github.io/shuxue-kejian/cuoti-lianxi/) |
+| `cuoti-lianxi` | 2026-10-29 | 错题再练 | 284 / cuoti-lianxi | [cuoti-lianxi/](https://qinkaibao.github.io/shuxue-kejian/cuoti-lianxi/) |
 | `changdu-zhuanti` | 2026-10-18 | 长度换算专题 | 27 / changdu-zhuanti | [changdu-zhuanti/](https://qinkaibao.github.io/shuxue-kejian/changdu-zhuanti/) |
 | `danwei-lianxi` | 2026-10-18 | 长度单位换算 | 26 / danwei-lianxi | [danwei-lianxi/](https://qinkaibao.github.io/shuxue-kejian/danwei-lianxi/) |
 | `lianxi` | 2026-10-16 | 错题练习册 | 31 / lianxi | [lianxi/](https://qinkaibao.github.io/shuxue-kejian/lianxi/) |
