@@ -73,6 +73,14 @@
     fb.textContent = text;
   }
 
+  function syncHint(q) {
+    var box = document.getElementById('hint-' + q.id);
+    if (!box) return;
+    var shouldShow = !solved[q.id] && Number(misses[q.id] || 0) >= 3 && !!q.hint;
+    box.classList.toggle('show', shouldShow);
+    if (!shouldShow) box.open = false;
+  }
+
   function setCardLocked(q, locked) {
     var card = document.getElementById('box-' + q.id);
     if (!card) return;
@@ -92,6 +100,7 @@
       stEl.className = 'q-status ok';
     }
     showFb(q.id, 'ok', tries === 1 ? '答对了！一次通过。' : '答对了！（第 ' + tries + ' 次提交通过）');
+    syncHint(q);
   }
 
   function renderQuestions() {
@@ -137,7 +146,10 @@
         '<div class="btn-row">' +
           '<button type="button" class="act-btn primary submit-ans-btn" id="sub-' + q.id + '">提交答案</button>' +
         '</div>' +
-        '<div class="fb" id="fb-' + q.id + '" role="status" aria-live="polite"></div>';
+        '<div class="fb" id="fb-' + q.id + '" role="status" aria-live="polite"></div>' +
+        (q.hint
+          ? '<details class="hint-box" id="hint-' + q.id + '"><summary>卡住了？点开看思路提示</summary><p>' + q.hint + '</p></details>'
+          : '');
 
       card.innerHTML = html;
       list.appendChild(card);
@@ -220,6 +232,7 @@
         window.KejianReport.miss(q.id, answerText);
       }
       showFb(q.id, 'err', '不对哦，再想想，改完重新提交。');
+      syncHint(q);
     }
   }
 
@@ -247,6 +260,7 @@
           fb.textContent = '';
         }
       }
+      syncHint(q);
     });
     updateProgress();
   }
