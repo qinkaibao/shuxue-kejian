@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>雪松坡的鹿角标尺 · 三年级上册数学互动绘本</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="book-bar">
+    <div class="book-bar-inner">
+      <div class="book-brand">
+        <span class="brand-badge">松</span>
+        <span>雪松坡的鹿角标尺</span>
+      </div>
+      <div class="bar-actions">
+        <button type="button" class="pill-btn" id="fontToggle">大字阅读</button>
+      </div>
+    </div>
+    <div class="progress-strip">
+      <span id="solvedCounter">已修好路标：0 / 4</span>
+      <div class="chapter-dots" role="navigation" aria-label="章节跳转">
+        <button type="button" class="chap-dot current" data-jump="ch1">第 1 章</button>
+        <button type="button" class="chap-dot" data-jump="ch2">第 2 章</button>
+        <button type="button" class="chap-dot" data-jump="ch3">第 3 章</button>
+        <button type="button" class="chap-dot" data-jump="ch4">第 4 章</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="book">
+    <section class="cover-card">
+      <div class="cover-art">
+        <img src="images/01-cover.webp" alt="晴雪后的雪松坡林间小路，小美戴着红毛线帽穿着鹅黄色毛衣和牛仔背带裤，手拿黄铜圆规和木直尺，身旁站着戴红围巾的小梅花鹿点点" data-zoom="1" />
+        <span class="zoom-hint">点击放大看插画</span>
+      </div>
+      <div class="cover-body">
+        <span class="cover-tag">三年级上册 · 动物与自然探险 · 圆规作等长、角与三角形、菜地几分之一与三位数加减</span>
+        <h1>雪松坡的鹿角标尺</h1>
+        <p class="cover-lead">大雪初晴的早晨，雪松坡森林观测站的四处林间标记被风雪吹乱了：缺了一半的木桩刻度、歪斜的三角路牌、盖满薄雪的过冬菜地，还有粮仓里几笔对不上的旧账。小美带上黄铜圆规和木直尺，跟着周叔叔和小梅花鹿点点一起进林子修路标啦！</p>
+        <div class="cover-meta">
+          <div class="clue-rack" id="clueRack">
+            <span class="clue-badge" data-clue="1">① 圆规接力</span>
+            <span class="clue-badge" data-clue="2">② 三角路牌</span>
+            <span class="clue-badge" data-clue="3">③ 菜地八分</span>
+            <span class="clue-badge" data-clue="4">④ 粮仓核账</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article class="story-card" id="ch1">
+      <div class="chapter-head">
+        <span class="chapter-kicker">第一章 · 射线与圆规作等长线段</span>
+        <h2>一　圆规量出第二段路标</h2>
+      </div>
+
+      <p>清晨的阳光洒在雪松坡上，松针上挂着亮晶晶的雪沫。小美套着鹅黄色毛衣和牛仔背带裤，刚走出观测站木门，一只戴着红围巾的小梅花鹿就哒哒哒地跑了过来，用湿漉漉的鼻子轻碰她的手背。</p>
+
+      <p>“点点今天也要当小向导呢。”护林员周叔叔背着工具包笑着走出来，“昨晚大风刮倒了通往冬日补给站的木条路标，咱们得按图重钉。第一处就在林间空地上，走吧！”</p>
+
+      <figure class="story-figure">
+        <img src="images/02-ch1-posts.webp" alt="雪地林间空地上，小美和护林员周叔叔跪在一根长木条旁，拿着黄铜圆规和木直尺量刻度，小梅花鹿点点在旁边好奇地看" data-zoom="1" />
+        <figcaption>周叔叔拿出设计纸条：要在射线木条上截出两段一模一样长的距离。</figcaption>
+      </figure>
+
+      <p>空地中央躺着一根笔直的松木长条，起点刻着字母 A，朝林子深处指着方向 M，正好是一条射线 AM。纸条上写着：“先在射线 AM 上画出长 4 厘米的线段 AB，再用圆规在射线 AB 上作线段 BC，使 BC 等于 AB。”</p>
+
+      <p>小美掏出直尺，很快从 A 点量出 4 厘米，钉上一根小红木钉标出 B 点。她拍拍手正要收工具，点点却用小蹄子轻轻点着 B 点前面空荡荡的木面，歪着脑袋“呦呦”叫了两声。</p>
+
+      <p>“哈哈，点点提醒你啦！”周叔叔指着纸条后半句，“题目有两步呢！你只画出了 AB，还漏了点 C 和等长线段 BC。如果少钉这半段，小动物走到 B 点就找不着第二根树桩啦。”</p>
+
+      <p>小美吐吐舌头，立刻拿起黄铜圆规。她把圆规的针尖稳稳扎在 A 点，笔尖张开正好落到 B 点，把 4 厘米的长度牢牢“锁”在两脚之间。接着，她保持圆规开口不动，把针尖移到 B 点，沿着射线朝前轻轻一划，弧线落下的地方就是 C 点，再钉上第三根小红木钉！</p>
+
+      <figure class="story-figure">
+        <img src="images/02b-ch1-compass.webp" alt="特写画面：雪地上的松木长条上钉着三根等距小红木钉，黄铜圆规正跨在后两根木钉之间，小梅花鹿点点凑近细看" data-zoom="1" />
+        <figcaption>圆规张口不变，从 B 点往外一转，就能精准截出和 AB 一样长的 BC！</figcaption>
+      </figure>
+
+      <p>“这下清清楚楚啦！”小美指着三根木钉数起来，“AB 长 4 厘米，BC 也长 4 厘米，合起来从 A 到 C 一共是 8 厘米。以后做画图题，我一定先数清题目要标几个点，绝不画到一半就停手。”</p>
+
+      <section class="widget-card" id="widget1">
+        <h3>动手试一试：圆规等长接力尺</h3>
+        <p class="widget-desc">按步骤点按钮，亲手用直尺定出 4 厘米的 AB，再用圆规把等长的 BC 接上去！</p>
+        <div id="w1Stage"></div>
+        <div class="widget-controls" id="w1Btns"></div>
+        <div class="widget-feedback" id="w1Msg">先点击「第 1 步：用直尺标出 AB = 4cm」开始测量。</div>
+      </section>
+    </article>
+
+    <article class="story-card" id="ch2">
+      <div class="chapter-head">
+        <span class="chapter-kicker">第二章 · 角的开口与三角形里的角</span>
+        <h2>二　三角路牌藏着几个锐角？</h2>
+      </div>
+
+      <p>顺着新钉好的木桩往前走，很快来到岔路口。木桩上挂着几块被雪压松的指路木牌。周叔叔递给小美一块木头直角三角尺：“路口箭头要张成一个比直角更大的钝角，指着向阳坡，你帮我验一验。”</p>
+
+      <p>小美举起三角尺，把直角顶点对准木牌拐角，一条直角边紧贴木柱。她发现原来那块木牌的两条木条虽然很长，可张开的口子却缩在直角里头，原来是个锐角！</p>
+
+      <figure class="story-figure">
+        <img src="images/03-ch2-signs.webp" alt="雪松岔路口，小美举着木头直角三角尺比对路牌拐角的大小，戴红围巾的小梅花鹿在旁边抬头观察" data-zoom="1" />
+        <figcaption>角的大小只看两条边张开的口子，和木条有多长没关系！</figcaption>
+      </figure>
+
+      <p>“我记住啦，”小美边调整木条边念叨，“角的大小只和开口的大小有关，和边的长短无关。想画一个比直角大的角，一定要让另一条边张到三角尺直角的外面去。”木条咔嗒一声固定好，正好张出一个宽宽的钝角。</p>
+
+      <p>路旁的小木桌上还摆着三块彩绘三角形路牌和一块七巧板风向标。周叔叔指着风向标里那块四边一样长的木片考小美：“这块 3 号木片叫什么形？”</p>
+
+      <p>“叫正方形！”小美脱口而出，又笑眯眯地补了一句，“写名称要写全称‘正方形’，不能偷懒只写一个‘方’字，它有 4 个端端正正的直角。”</p>
+
+      <figure class="story-figure">
+        <img src="images/03b-ch2-triangles.webp" alt="林间木桌上整齐摆着三块不同形状的彩绘三角形路牌和一块正方形七巧板，小美指着路牌讲解，小梅花鹿扒在桌边看" data-zoom="1" />
+        <figcaption>三块三角形路牌长得各不相同，可它们都有一个共同的秘密。</figcaption>
+      </figure>
+
+      <p>接着小美用三角尺把三块三角形路牌的角挨个验了一遍：绿色的有 3 个锐角；红色的有 1 个直角、2 个锐角；黄蓝相间的有 1 个钝角、2 个锐角。</p>
+
+      <p>“周叔叔，我发现啦！”小美兴奋地举起手，“不管是哪种三角形，里面最少都有 2 个锐角，最多只能有 1 个直角或者 1 个钝角。要是硬摆两个直角，两条边竖得笔直平行，顶部根本碰不到一块儿，围不成三角形！”</p>
+
+      <section class="widget-card" id="widget2">
+        <h3>动手试一试：三角路牌验角器</h3>
+        <p class="widget-desc">切换不同路牌形状，看看每个三角形里锐角、直角、钝角各有几个，再试一次“两个直角”会发生什么！</p>
+        <div id="w2Stage"></div>
+        <div class="widget-controls" id="w2Btns"></div>
+        <div class="widget-feedback" id="w2Msg">点下面按钮切换四种图形，观察每个角的颜色标记。</div>
+      </section>
+    </article>
+
+    <article class="story-card" id="ch3">
+      <div class="chapter-head">
+        <span class="chapter-kicker">第三章 · 补齐等分虚线与分数规范</span>
+        <h2>三　雪松林菜地里的 1/8 藏在哪？</h2>
+      </div>
+
+      <p>绕过岔路口，阳光照进一片暖融融的林间空地，那里有一块四四方方的木框过冬菜地。薄雪刚化，里面分块种着小动物爱吃的蔬菜：下面一整半全是橙红的胡萝卜，左上角那一块又被细木条横着分成了两小块，上面种绿白菜，下面种白芜菁，右上角种着冬日小香草。</p>
+
+      <p>“小美，帮我记一下账吧，”周叔叔递过画板，“胡萝卜地占整块菜地的几分之几？白菜地和芜菁地又各占整块菜地的几分之几？”</p>
+
+      <figure class="story-figure">
+        <img src="images/04-ch3-garden.webp" alt="雪地里一块正方形木框菜地，下面一半种满橙色胡萝卜，左上四分之一对半种着绿白菜和白芜菁，右上四分之一种着小香草，小美拿着画板记录" data-zoom="1" />
+        <figcaption>四块菜地大小不一样，直接数“4 块”可不行，得先补出等大格子！</figcaption>
+      </figure>
+
+      <p>小美刚想说“左上角那一块是四分之一”，突然刹住了车：“不对！白菜地只占左上角四分之一的一半，它比胡萝卜地小得多。直接看现在有 4 块地，大小不平均，不能写分数！”</p>
+
+      <p>她在画板的正方形上轻轻画起虚线：先把右上角的香草地也横着切一刀，再把下面的胡萝卜地横竖切开，让整块大正方形变成 8 个一模一样大的小长方形！</p>
+
+      <p>“哇，虚线一补齐，一眼就看穿了！”小美指着画板说，“整块菜地正好平均分成 8 小格。胡萝卜地占了 4 格，正好是整块的一半，写作 1/2，读作二分之一；白菜地和芜菁地各只占 1 小格，所以各占整块菜地的 1/8，读作八分之一。记住哦，写‘读作’时要用汉字写‘八分之一’，不能写成‘8分之一’！”</p>
+
+      <figure class="story-figure">
+        <img src="images/04b-ch3-pinecones.webp" alt="雪地树桩上摆着一篮烤松果，红围巾小梅花鹿点点和一只红松鼠开心分享松果，小美蹲在一旁微笑" data-zoom="1" />
+        <figcaption>休息时间到了！点点和小松鼠正一起分享树桩上的烤松果。</figcaption>
+      </figure>
+
+      <p>刚记完菜地账，一只毛茸茸的红松鼠跳上树桩，和点点分吃一篮烤松果。点点吃了这篮松果的 2/7，小松鼠吃了这篮松果的 3/7。小美在本子上写下 2/7 ＋ 3/7 ＝ 5/7，还特意在旁边画了颗小星星提醒自己：“问‘一共吃了这篮松果的几分之几’，答案就是 5/7，后面千万不要多加单位‘个’！”</p>
+
+      <section class="widget-card" id="widget3">
+        <h3>动手试一试：菜地虚线补齐器</h3>
+        <p class="widget-desc">先看原图，再点「补齐 8 等分虚线」，就能看清为什么白菜地和芜菁地不是 1/4 而是 1/8！</p>
+        <div id="w3Stage"></div>
+        <div class="widget-controls" id="w3Btns"></div>
+        <div class="widget-feedback" id="w3Msg">试试点击「补齐 8 等分虚线」，再分别查看胡萝卜、白菜和芜菁地占整块的几分之几。</div>
+      </section>
+    </article>
+
+    <article class="story-card" id="ch4">
+      <div class="chapter-head">
+        <span class="chapter-kicker">第四章 · 三位数退位与不进位精确核账</span>
+        <h2>四　给过冬粮仓对清最后一笔账</h2>
+      </div>
+
+      <p>太阳慢慢往雪松林西边滑去，橘黄色的晚霞铺满山坡。小美跟着周叔叔走进暖洋洋的过冬粮仓木屋，屋檐下挂着明亮的马灯，墙角码着一袋袋谷子和一箱箱红苹果。木桌上摊着一本旧账本，里面有三道被风吹糊的算式，还有一道忘了抄上得数的横式。</p>
+
+      <figure class="story-figure">
+        <img src="images/05-ch4-barn.webp" alt="温暖明亮的木屋粮仓内，小美坐在桌前拿着铅笔认真核对账本，护林员周叔叔在旁边微笑陪伴，周围堆满谷袋和苹果箱" data-zoom="1" />
+        <figcaption>马灯暖暖地亮着，小美把粮仓最后的四笔账逐位核对清楚。</figcaption>
+      </figure>
+
+      <p>第一笔是松子存量：原来有 310 袋，发给山谷补给点 90 袋，还剩 310 － 90。旧纸上糊糊地写着“320”。小美摇摇头：“十位 1 减 9 不够减，要向百位借 1 当 10，11 减 9 得 2，百位上的 3 已经借走 1，只剩 2 了！所以应该剩 220 袋，借了位千万别忘减 1！”</p>
+
+      <p>第二笔是苹果账：734 － 261。小美一边念一边在草稿纸上列竖式：“个位 4 减 1 得 3，不需要借位；十位 3 减 6 不够，向百位借 1，13 减 6 得 7；百位 7 退 1 剩 6，6 减 2 得 4。合起来是 473，绝不能把十位 13 减 6 错算成 6！”</p>
+
+      <p>第三笔是橡果入库：323 ＋ 224。小美放慢速度看清每一位：“个位 3 加 4 得 7，没满十，不用进位！十位就是老老实实 2 加 2 得 4，百位 3 加 2 得 5，得数是 547，不能顺手多加一个 1 写成 557。”</p>
+
+      <p>最后一道 419 － 280，竖式旁边已经清清楚楚算出了 139，可上面横式的等号后面却空着。小美拿铅笔稳稳把 139 抄回横式，笑着打上一个大大的钩：“竖式算对只是前一半，抄回横式才算真正完工！”</p>
+
+      <section class="widget-card" id="widget4">
+        <h3>动手试一试：粮仓竖式照妖镜</h3>
+        <p class="widget-desc">切换三道最容易看走眼的算式，点击「逐位核对」，看清哪一位借了 1、哪一位根本不用进位！</p>
+        <div id="w4Stage"></div>
+        <div class="widget-controls" id="w4Btns"></div>
+        <div class="widget-feedback" id="w4Msg">先选一道粮仓算式，再点「逐步亮灯验算」看清每一位的退位与进位。</div>
+      </section>
+
+      <figure class="story-figure">
+        <img src="images/05b-ch4-sunset.webp" alt="金色夕阳下的雪松坡，修好的木路标笔直立在雪路边，小美、周叔叔、红围巾小梅花鹿和两只小松鼠在晚霞中开心挥手" data-zoom="1" />
+        <figcaption>四处路标与粮仓账本全部搞定，雪松坡的小动物们可以安心过冬啦！</figcaption>
+      </figure>
+    </article>
+
+    <section class="story-card end-card">
+      <h2>小向导的四把森林标尺</h2>
+      <div class="summary-grid">
+        <div class="sum-chip"><strong>① 圆规接力不漏点</strong>先定出第一段线段 AB，再用圆规保持开口不变，以 B 为圆心在射线上截出等长 BC，数清起点、中点、终点。</div>
+        <div class="sum-chip"><strong>② 看开口不看边长，记住三角规律</strong>角的大小只看开口；一个三角形最少有 2 个锐角，最多只有 1 个直角或钝角；正方形要写全称。</div>
+        <div class="sum-chip"><strong>③ 虚线补齐等大格，读作写汉字</strong>图形大小不均先补虚线数总份数；读作写汉字（如“八分之一”）；问占整体的几分之几不加单位。</div>
+        <div class="sum-chip"><strong>④ 退位减 1、不进位不乱加</strong>310－90＝220、734－261＝473 退位记得减 1；323＋224＝547 没满十别乱进 1；算完竖式立刻填回横式。</div>
+      </div>
+
+      <details class="chat-card">
+        <summary>读完聊一句（点开看看饭桌小问题）</summary>
+        <p>拿一张正方形纸折一折：先对折出一半，再把上面一半对折成两块四分之一，最后把左上角再对折一次——打开数一数，这一小块正好是整张纸的几分之一？再用手指比划一个“两个直角的三角形”，看看能不能围起来！</p>
+      </details>
+
+      <a class="cta-link" href="../cedar-trail-lianxi/">去挑战配套练习（8 题） →</a>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="../common/nav.js"></script>
+  <script src="story.js"></script>
+</body>
+</html>

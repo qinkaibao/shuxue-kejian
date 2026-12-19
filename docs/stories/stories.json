@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 118,
-    "stories": 58,
-    "practices": 60
+    "items": 120,
+    "stories": 59,
+    "practices": 61
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "cedar-trail",
+      "type": "story",
+      "title": "雪松坡的鹿角标尺",
+      "date": "2026-12-19",
+      "path": "cedar-trail/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/cedar-trail/",
+      "desc": "晴雪后的雪松坡森林：跟小美和小梅花鹿点点用圆规在射线上接力作等长线段 BC＝AB、用三角尺验钝角与三角形最少 2 个锐角规律、补齐等分虚线找到正方形菜地里的 1/8 并规范读作与单位，再逐位核清三位数退位与不进位加减。",
+      "theme": "射线与圆规作等长线段 BC=AB、角的大小只看开口与三角形最少2个锐角最多1个直角或钝角、正方形全称、补齐等分虚线求菜地1/8与分数读作汉字不加单位、三位数退位减法与不进位加法及竖横式同步。",
+      "used_slug": "cedar-trail"
+    },
+    {
+      "id": "cedar-trail-lianxi",
+      "type": "practice",
+      "title": "雪松坡的鹿角标尺配套练习",
+      "date": "2026-12-19",
+      "path": "cedar-trail-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/cedar-trail-lianxi/",
+      "desc": "八题：圆规等长接力求总长、三角形锐角/直角规律与画比直角大的角、正方形菜地虚线补齐找1/8、分数读作汉字与不加单位辨析，加三道撤图三位数退位与不进位加减复训（单按钮提交答案并接入成绩单反馈）。",
+      "total": 8,
+      "reportId": "cedar-trail-lianxi"
+    },
     {
       "id": "cocoa-jar",
       "type": "story",
