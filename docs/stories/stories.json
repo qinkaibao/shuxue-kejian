@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 116,
-    "stories": 57,
-    "practices": 59
+    "items": 118,
+    "stories": 58,
+    "practices": 60
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "cocoa-jar",
+      "type": "story",
+      "title": "热可可屋的半罐谜",
+      "date": "2026-12-18",
+      "path": "cocoa-jar/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/cocoa-jar/",
+      "desc": "冬日湖边热可可屋：跟小美拿放大镜查清四笔茶会怪账——半罐倒推空罐重、双秤相减消木篮并换克、分清 1/5 份数与 3 块个数并由 1 份反推整罐、比较不等整体 1/4 与 1/2 再用归总排桌。",
+      "theme": "半罐连容器称重倒推空罐、连箱差量消元与千克换克、整体的几分之几份数与个数辨析、已知1份反推整体、不等整体比较实际数量、归总问题算式含义。",
+      "used_slug": "cocoa-jar"
+    },
+    {
+      "id": "cocoa-jar-lianxi",
+      "type": "practice",
+      "title": "热可可屋的半罐谜配套练习",
+      "date": "2026-12-18",
+      "path": "cocoa-jar-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/cocoa-jar-lianxi/",
+      "desc": "八题：半桶倒推空桶、双秤消箱求单瓶与空箱换克、份数与块数辨析、撤图求整体的几分之几与已知1份反推整体、不等整体比实际页数及归总排数复训（单按钮提交答案并接入成绩单反馈）。",
+      "total": 8,
+      "reportId": "cocoa-jar-lianxi"
+    },
     {
       "id": "bell-attic",
       "type": "story",
