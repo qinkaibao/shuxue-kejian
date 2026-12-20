@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 120,
-    "stories": 59,
-    "practices": 61
+    "items": 122,
+    "stories": 60,
+    "practices": 62
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "kite-club",
+      "type": "story",
+      "title": "风筝社的折线尺",
+      "date": "2026-12-20",
+      "path": "kite-club/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/kite-club/",
+      "desc": "校园风筝社放飞节前：跟小美、小宇和陈老师把 2 米 4 分米风筝线连续对折两次分成 4 段、画线段图找准“燕子风筝的 5 倍”基准量、用 4×25＝100 巧算 8×25 与进位拆乘 24×(72÷8)，再过口诀、盘秤补单位与列式并计算三道安检关。",
+      "theme": "连续对折两次分4段与米分米换算、倍数找准基准量求差、4×25=100巧算8×25与括号先算进位拆乘24×9、先除后加表内除法口诀、盘秤最大量程补单位千克、综合算式列式并计算。",
+      "used_slug": "kite-club"
+    },
+    {
+      "id": "kite-club-lianxi",
+      "type": "practice",
+      "title": "风筝社的折线尺配套练习",
+      "date": "2026-12-20",
+      "path": "kite-club-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/kite-club-lianxi/",
+      "desc": "八题：连续对折两次与米分米换算、倍数找准基准量求差、8×25巧算、括号先算与进位拆乘、先除后加口诀、盘秤补齐千克单位及综合算式列式并计算（单按钮提交答案并接入成绩单反馈）。",
+      "total": 8,
+      "reportId": "kite-club-lianxi"
+    },
     {
       "id": "cedar-trail",
       "type": "story",

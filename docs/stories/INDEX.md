@@ -5,12 +5,13 @@
 机器可读：[stories.json](stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）  
 已占用的 id：[reserved-slugs.json](reserved-slugs.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/reserved-slugs.json)）
 
-当前目录共 120 条：故事 59 篇，练习 61 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
+当前目录共 122 条：故事 60 篇，练习 62 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
 
 ## 故事
 
 | id | 日期 | 标题 | 主题（防重复时先看这列） | 页面 |
 |---|---|---|---|---|
+| `kite-club` | 2026-12-20 | 风筝社的折线尺 | 校园日常与好友协作。9 岁三年级精简篇幅（1696 字、9 图 4 互动）：连续对折两次分 4 段与米分米换算（`2m4dm=24dm`、`24÷4=6dm`）、倍数找准基准量求差（`9×5-42=3`）、`4×25=100` 巧算 `8×25=200` 与括号先算进位拆乘 `24×(72÷8)=216`、先除后加口诀（`36+24÷6=40`）、盘秤最大量程补单位（`5千克`）及列综合算式并计算（`45-(16+9)=20`），覆盖 `M-20261220-398`～`404`。 | [kite-club/](https://qinkaibao.github.io/shuxue-kejian/kite-club/) |
 | `cedar-trail` | 2026-12-19 | 雪松坡的鹿角标尺 | 动物与自然探险。9 岁三年级精简篇幅（1817 字、9 图 4 互动）：射线圆规作等长线段（`BC=AB=4cm`、`AC=8cm`）、角的大小只看开口与三角形最少 2 个锐角最多 1 个直角或钝角、七巧板正方形全称、补齐等分虚线求正方形菜地 `1/8`（读作汉字、占整体几分之几不加单位）、三位数退位与不进位加减及竖横式同步（`310-90=220`、`734-261=473`、`323+224=547`、`419-280=139`），覆盖 `M-20261217-369/374/375/376/377/378/380/381/386/393/396/397`。 | [cedar-trail/](https://qinkaibao.github.io/shuxue-kejian/cedar-trail/) |
 | `cocoa-jar` | 2026-12-18 | 热可可屋的半罐谜 | 生活小侦探。9 岁三年级精简篇幅（1541 字、9 图 4 互动）：半罐称重倒推空罐（`16-9=7`、`16-14=2`）、连篮称重差量消篮与千克换克（`17-8=9`、`2kg=2000g`）、整体的几分之几份数与个数辨析（15 块分 5 格，1 格是 `1/5` 即 3 块，`3/5` 是 9 块）与已知 1 份反推整体（`4×6=24`）、不等整体比较实际页数（60 页的 `1/4` vs 24 页的 `1/2`）及归总排桌（`6×8÷4=12`）。 | [cocoa-jar/](https://qinkaibao.github.io/shuxue-kejian/cocoa-jar/) |
 | `bell-attic` | 2026-12-17 | 风铃阁的四把铜钥 | 奇幻小机关/解谜。9 岁三年级精简篇幅（1614 字、9 图 4 互动）：两步加减不漏第二步与看清符号（`769-571+164`、`151+844-116`）、三位数退位减法（`794-455`）、`8/8=9/9=1` 与 `1-1/2` 及同分子排序（`1/9<1/6<1/3`）、括号先算与进位拆乘（`(40+5)×2`、`4×(137-122)`、`16×3`、`35×4`）、半圆 0 角与 4 条射线有序数角（`3+2+1=6`），覆盖 `M-20261217-368~397`。 | [bell-attic/](https://qinkaibao.github.io/shuxue-kejian/bell-attic/) |
@@ -75,6 +76,7 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
+| `kite-club-lianxi` | 2026-12-20 | 风筝社的折线尺配套练习 | 8 / kite-club-lianxi | [kite-club-lianxi/](https://qinkaibao.github.io/shuxue-kejian/kite-club-lianxi/) |
 | `cedar-trail-lianxi` | 2026-12-19 | 雪松坡的鹿角标尺配套练习 | 8 / cedar-trail-lianxi | [cedar-trail-lianxi/](https://qinkaibao.github.io/shuxue-kejian/cedar-trail-lianxi/) |
 | `cocoa-jar-lianxi` | 2026-12-18 | 热可可屋的半罐谜配套练习 | 8 / cocoa-jar-lianxi | [cocoa-jar-lianxi/](https://qinkaibao.github.io/shuxue-kejian/cocoa-jar-lianxi/) |
 | `bell-attic-lianxi` | 2026-12-17 | 风铃阁的四把铜钥配套练习 | 8 / bell-attic-lianxi | [bell-attic-lianxi/](https://qinkaibao.github.io/shuxue-kejian/bell-attic-lianxi/) |
