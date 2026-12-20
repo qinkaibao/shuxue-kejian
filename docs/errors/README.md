@@ -11,7 +11,7 @@
 | 已出现在网站《错题再练》题库中的编号 | 249 |
 | 只在本资料包、未进入该题库的编号 | 113 |
 
-创作目录 362 个编号、394 处。网站错题本 284 个编号，其中 249 个与创作目录重合。两库按编号去重共 397 个。待核线索不能当作已判错。
+创作目录 369 个编号、401 处。网站错题本 291 个编号，其中 249 个与创作目录重合。两库按编号去重共 397 个。待核线索不能当作已判错。
 
 机器可读全文：[items.json](items.json)（[在 GitHub 打开](https://github.com/qinkaibao/shuxue-kejian/blob/main/docs/errors/items.json)，[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/errors/items.json)）  
 计数摘要：[counts.json](counts.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/errors/counts.json)）  
