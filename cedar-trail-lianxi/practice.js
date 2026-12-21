@@ -7,17 +7,6 @@
   var misses = {};
   var state = {};
 
-  var CATEGORY_MAP = {
-    q1: '质量单位与换算',
-    q2: '看图列式与数量关系',
-    q3: '质量单位与换算',
-    q4: '分数的初步认识',
-    q5: '分数的初步认识',
-    q6: '分数的初步认识',
-    q7: '分数的初步认识',
-    q8: '看图列式与数量关系'
-  };
-
   QS.forEach(function (q) {
     state[q.id] = { picked: null, pickedLabel: '' };
   });
@@ -47,7 +36,7 @@
           id: q.id,
           brief: q.stem,
           tag: q.tag,
-          category: CATEGORY_MAP[q.id] || q.tag
+          category: q.tag
         };
       })
     });
