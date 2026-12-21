@@ -7,6 +7,17 @@
   var misses = {};
   var state = {};
 
+  var CATEGORY_MAP = {
+    q1: '线和角',
+    q2: '线和角',
+    q3: '线和角',
+    q4: '分数的初步认识',
+    q5: '分数的初步认识',
+    q6: '万以内的加法和减法',
+    q7: '万以内的加法和减法',
+    q8: '万以内的加法和减法'
+  };
+
   QS.forEach(function (q) {
     state[q.id] = { picked: null, pickedLabel: '' };
   });
@@ -36,7 +47,7 @@
           id: q.id,
           brief: q.stem,
           tag: q.tag,
-          category: q.tag
+          category: CATEGORY_MAP[q.id] || q.tag
         };
       })
     });
