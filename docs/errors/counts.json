@@ -1,15 +1,15 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-20",
+  "generated": "2026-12-22",
   "counts": {
-    "unique_ids": 369,
-    "loci": 401,
-    "in_public_site_bank": 256,
-    "only_in_this_catalog": 113,
+    "unique_ids": 383,
+    "loci": 415,
+    "in_public_site_bank": 271,
+    "only_in_this_catalog": 112,
     "by_topic": {
       "有余数除法": 4,
       "连续加减": 4,
-      "口算数位与进退位": 62,
+      "口算数位与进退位": 63,
       "同级混合运算": 21,
       "两级混合运算": 14,
       "空间图形与展开图": 5,
@@ -24,11 +24,11 @@
       "多位数乘一位数": 90,
       "数字编码": 5,
       "线段射线与直线": 7,
-      "角的认识": 11,
-      "分数的初步认识": 22
+      "角的认识": 15,
+      "分数的初步认识": 31
     },
     "by_answer_status": {
-      "recorded_in_source": 322,
+      "recorded_in_source": 336,
       "do_not_grade": 1,
       "confirmed_for_stated_wording": 45,
       "pending_verification": 1
@@ -36,7 +36,7 @@
     "by_flag": {
       "do_not_grade": 1,
       "legacy_answer_unreliable": 2,
-      "later_correction_recorded": 49,
+      "later_correction_recorded": 51,
       "do_not_recast_as_intervals_without_recomputing": 1,
       "wording_sensitive": 2,
       "original_sheet_not_in_package": 1,
@@ -45,7 +45,7 @@
     }
   },
   "source_notes": [
-    "创作目录 369 个编号、401 处。网站错题本 291 个编号，其中 256 个与创作目录重合。两库按编号去重共 404 个。待核线索不能当作已判错。",
+    "创作目录 383 个编号、415 处。网站错题本 306 个编号，其中 271 个与创作目录重合。两库按编号去重共 418 个。待核线索不能当作已判错。",
     "未收录完整表格、原图、路径、姓名、日期或成绩档案。",
     "题面均为结构重述；原答不是正确依据；旧错不能推断当前掌握。"
   ],
