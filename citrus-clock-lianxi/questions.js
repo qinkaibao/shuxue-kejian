@@ -3,28 +3,28 @@ window.CitrusClockQuestions = [
     id: 'q1',
     type: 'choice',
     tag: '分数的初步认识',
-    stem: '1. 一盒有 16 个蜜橘蛋挞，平均分成 4 份，1 份是这盒蛋挞的（ ），3 份有（ ）个。',
+    stem: '1. 一盒有 16 个蜜橘蛋挞，平均分成 4 份，1 份是这盒蛋挞的（ ），用分子是 1 的分数表示。3 份有（ ）个。',
     options: [
       'A. 1/4、4 个',
       'B. 1/4、12 个',
       'C. 4/16、12 个'
     ],
     answer: 1,
-    hint: '平均分成 4 份，1 份就是这盒蛋挞的 1/4；每份有 16 ÷ 4 ＝ 4（个），所以 3 份有 3 × 4 ＝ 12（个）。',
+    hint: '每份有 16 ÷ 4 ＝ 4（个），占整盒的 4/16，也就是 1/4。按题目要求，分子写 1。3 份有 3 × 4 ＝ 12（个）。',
     visual: '<svg viewBox="0 0 460 96" width="100%" role="img" aria-label="16个蛋挞平均分成4份"><rect x="8" y="8" width="444" height="80" rx="10" fill="#fffaf2" stroke="#e4cfa8"/><rect x="24" y="18" width="96" height="60" rx="8" fill="#fff3dc" stroke="#d98c3a" stroke-dasharray="4 3"/><rect x="132" y="18" width="96" height="60" rx="8" fill="#fff3dc" stroke="#d98c3a" stroke-dasharray="4 3"/><rect x="240" y="18" width="96" height="60" rx="8" fill="#fff3dc" stroke="#d98c3a" stroke-dasharray="4 3"/><rect x="348" y="18" width="96" height="60" rx="8" fill="#fff3dc" stroke="#d98c3a" stroke-dasharray="4 3"/><g fill="#f2994a" stroke="#b85d19" stroke-width="1.5"><circle cx="52" cy="37" r="9"/><circle cx="92" cy="37" r="9"/><circle cx="52" cy="61" r="9"/><circle cx="92" cy="61" r="9"/><circle cx="160" cy="37" r="9"/><circle cx="200" cy="37" r="9"/><circle cx="160" cy="61" r="9"/><circle cx="200" cy="61" r="9"/><circle cx="268" cy="37" r="9"/><circle cx="308" cy="37" r="9"/><circle cx="268" cy="61" r="9"/><circle cx="308" cy="61" r="9"/><circle cx="376" cy="37" r="9"/><circle cx="416" cy="37" r="9"/><circle cx="376" cy="61" r="9"/><circle cx="416" cy="61" r="9"/></g></svg>'
   },
   {
     id: 'q2',
     type: 'choice',
     tag: '分数的初步认识',
-    stem: '2. 一袋有 20 块曲奇饼干，平均分成 5 份，每份是这袋饼干的（ ）；如果把它们平均分成 10 份，每份是这袋饼干的（ ）。',
+    stem: '2. 一袋有 20 块曲奇饼干，平均分成 5 份，每份是这袋饼干的（ ）；平均分成 10 份，每份是这袋饼干的（ ）。两空都用分子是 1 的分数表示。',
     options: [
       'A. 4/20、2/20',
       'B. 1/5、1/10',
       'C. 1/4、1/2'
     ],
     answer: 1,
-    hint: '写分数看“平均分成几份”：分成 5 份，每份就是 1/5；分成 10 份，每份就是 1/10，不要用“每份块数/总块数”去写哦。'
+    hint: '分成 5 份，每份占整袋的 4/20，也就是 1/5；分成 10 份，每份占整袋的 2/20，也就是 1/10。按题目要求，两个分数的分子都写 1。'
   },
   {
     id: 'q3',
