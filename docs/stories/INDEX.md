@@ -5,12 +5,13 @@
 机器可读：[stories.json](stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）  
 已占用的 id：[reserved-slugs.json](reserved-slugs.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/reserved-slugs.json)）
 
-当前目录共 122 条：故事 60 篇，练习 62 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
+当前目录共 124 条：故事 61 篇，练习 63 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
 
 ## 故事
 
 | id | 日期 | 标题 | 主题（防重复时先看这列） | 页面 |
 |---|---|---|---|---|
+| `citrus-clock` | 2026-12-22 | 蜜橘烘焙坊的九点半钟 | 温暖日常与手作探秘。9 岁三年级精简篇幅（1943 字、9 图 4 互动）：整体的几分之几份数与个数辨析（12 块派分 4 份每份 `1/4` 有 3 块、3 份 `3/4` 有 9 块；20 根橘皮条分 10 份每份 `1/10`、分 5 份每份 `1/5`）、按 `3/5` 圈数与总数不同导致 `3/4` 个数不同、正方形不等大块补对角线求 `3/8` 与 `5/8`、9 时 30 分挂钟时针过 9 半格成钝角、汉字“中”12 个直角与两线相交 4 角，覆盖 `M-20261222-405`～`418`、`M-20261208-316`。 | [citrus-clock/](https://qinkaibao.github.io/shuxue-kejian/citrus-clock/) |
 | `kite-club` | 2026-12-20 | 风筝社的折线尺 | 校园日常与好友协作。9 岁三年级精简篇幅（1696 字、9 图 4 互动）：连续对折两次分 4 段与米分米换算（`2m4dm=24dm`、`24÷4=6dm`）、倍数找准基准量求差（`9×5-42=3`）、`4×25=100` 巧算 `8×25=200` 与括号先算进位拆乘 `24×(72÷8)=216`、先除后加口诀（`36+24÷6=40`）、盘秤最大量程补单位（`5千克`）及列综合算式并计算（`45-(16+9)=20`），覆盖 `M-20261220-398`～`404`。 | [kite-club/](https://qinkaibao.github.io/shuxue-kejian/kite-club/) |
 | `cedar-trail` | 2026-12-19 | 雪松坡的鹿角标尺 | 动物与自然探险。9 岁三年级精简篇幅（1817 字、9 图 4 互动）：射线圆规作等长线段（`BC=AB=4cm`、`AC=8cm`）、角的大小只看开口与三角形最少 2 个锐角最多 1 个直角或钝角、七巧板正方形全称、补齐等分虚线求正方形菜地 `1/8`（读作汉字、占整体几分之几不加单位）、三位数退位与不进位加减及竖横式同步（`310-90=220`、`734-261=473`、`323+224=547`、`419-280=139`），覆盖 `M-20261217-369/374/375/376/377/378/380/381/386/393/396/397`。 | [cedar-trail/](https://qinkaibao.github.io/shuxue-kejian/cedar-trail/) |
 | `cocoa-jar` | 2026-12-18 | 热可可屋的半罐谜 | 生活小侦探。9 岁三年级精简篇幅（1541 字、9 图 4 互动）：半罐称重倒推空罐（`16-9=7`、`16-14=2`）、连篮称重差量消篮与千克换克（`17-8=9`、`2kg=2000g`）、整体的几分之几份数与个数辨析（15 块分 5 格，1 格是 `1/5` 即 3 块，`3/5` 是 9 块）与已知 1 份反推整体（`4×6=24`）、不等整体比较实际页数（60 页的 `1/4` vs 24 页的 `1/2`）及归总排桌（`6×8÷4=12`）。 | [cocoa-jar/](https://qinkaibao.github.io/shuxue-kejian/cocoa-jar/) |
@@ -76,6 +77,7 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
+| `citrus-clock-lianxi` | 2026-12-22 | 蜜橘烘焙坊的九点半钟配套练习 | 8 / citrus-clock-lianxi | [citrus-clock-lianxi/](https://qinkaibao.github.io/shuxue-kejian/citrus-clock-lianxi/) |
 | `kite-club-lianxi` | 2026-12-20 | 风筝社的折线尺配套练习 | 8 / kite-club-lianxi | [kite-club-lianxi/](https://qinkaibao.github.io/shuxue-kejian/kite-club-lianxi/) |
 | `cedar-trail-lianxi` | 2026-12-19 | 雪松坡的鹿角标尺配套练习 | 8 / cedar-trail-lianxi | [cedar-trail-lianxi/](https://qinkaibao.github.io/shuxue-kejian/cedar-trail-lianxi/) |
 | `cocoa-jar-lianxi` | 2026-12-18 | 热可可屋的半罐谜配套练习 | 8 / cocoa-jar-lianxi | [cocoa-jar-lianxi/](https://qinkaibao.github.io/shuxue-kejian/cocoa-jar-lianxi/) |

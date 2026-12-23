@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>蜜橘烘焙坊的九点半钟 · 三年级上册数学互动绘本</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="book-bar">
+    <div class="book-bar-inner">
+      <div class="book-brand">
+        <span class="brand-badge">橘</span>
+        <span>蜜橘烘焙坊的九点半钟</span>
+      </div>
+      <div class="bar-actions">
+        <button type="button" class="pill-btn" id="fontToggle">大字阅读</button>
+      </div>
+    </div>
+    <div class="progress-strip">
+      <span id="solvedCounter">已完成开店准备：0 / 4</span>
+      <div class="chapter-dots" role="navigation" aria-label="章节跳转">
+        <button type="button" class="chap-dot current" data-jump="ch1">第 1 章</button>
+        <button type="button" class="chap-dot" data-jump="ch2">第 2 章</button>
+        <button type="button" class="chap-dot" data-jump="ch3">第 3 章</button>
+        <button type="button" class="chap-dot" data-jump="ch4">第 4 章</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="book">
+    <section class="cover-card">
+      <div class="cover-art">
+        <img src="images/01-cover.webp" alt="冬日晨光里的蜜橘烘焙坊门前，小美端着一盘金黄的蜜橘小派，胖胖的小橘猫坐在拱形木门旁，门上方挂着一只铜边圆挂钟" data-zoom="1" />
+        <span class="zoom-hint">点击放大看插画</span>
+      </div>
+      <div class="cover-body">
+        <span class="cover-tag">三年级上册 · 邻里工坊奇趣 · 整体的几分之几、补线求 3/8 与九点半钝角</span>
+        <h1>蜜橘烘焙坊的九点半钟</h1>
+        <p class="cover-lead">冬至后的第一个晴朗早晨，街角的蜜橘烘焙坊飘出焦糖和橘皮的甜香。离九点半正式开张还有半小时，林阿姨请小美和阿乐当“小帮手”，一起核对四样开业准备：给礼盒派和肉桂棒贴分数标签、给三盘心形曲奇挤糖霜、切清半格抹酱的方蛋糕，再检查门前的九点半挂钟和“中”字红窗花！</p>
+        <div class="cover-meta">
+          <div class="clue-rack" id="clueRack">
+            <span class="clue-badge" data-clue="1">① 份数与个数</span>
+            <span class="clue-badge" data-clue="2">② 整体不同</span>
+            <span class="clue-badge" data-clue="3">③ 补线看八份</span>
+            <span class="clue-badge" data-clue="4">④ 九点半与中字</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article class="story-card" id="ch1">
+      <div class="chapter-head">
+        <span class="chapter-kicker">第一章 · 份数与个数的双面镜</span>
+        <h2>一　一盒 12 块派，为什么 1 份不是 3/4？</h2>
+      </div>
+
+      <p>推开蜜橘烘焙坊厚实的拱形木门，一阵暖烘烘的黄油香气立刻扑面而来。小橘猫“团子”正蹲在台阶边舔爪子，烘焙台中央摆着一只刚刚烤好的方形大木盒，里面整整齐齐码着 12 块金灿灿的蜜橘小派，用油纸隔板平均分成了 4 列，每一列恰好放着 3 块。</p>
+
+      <p>阿乐拿起一支彩笔，抢着给包装盒写标签：“一盒 12 块，1 份占这盒派的 1/4。那我算出来了——平均分成 3 份，1 份有 4 块；3 份就是 4 个 1/4，也就是整盒的 1，一共 12 块！”</p>
+
+      <figure class="story-fig">
+        <img src="images/02-ch1-pies.webp" alt="木桌上的方形礼盒里码着12块金黄蜜橘派，油纸隔板将它们平均分成4列每列3块，小美指着其中一列给阿乐讲解" data-zoom="1" />
+        <figcaption>一盒 12 块蜜橘派被油纸平均分成 4 份，每一份正好有 3 块。</figcaption>
+      </figure>
+
+      <p>小美急忙按住阿乐的笔尖，笑着摇摇头：“停一停！你把‘份数’和‘每份的块数’彻底写反啦！你看标签上写着 1 份是整盒的 1/4，分母是 4，说明整盒是平均分成 <strong>4 份</strong>，不是 3 份。每份有几块？12 ÷ 4 ＝ <strong>3 块</strong>。所以 3 份就是 <strong>3 个 1/4</strong>，也就是整盒的 <strong>3/4</strong>，一共有 3 × 3 ＝ <strong>9 块</strong>，哪能一下子变成整盒 12 块呀！”</p>
+
+      <p>阿乐吐吐舌头，又指着柜台边一长排系着红白棉绳的肉桂棒问：“那这一包 20 根肉桂棒呢？林阿姨用棉绳两根一捆，正好平均分成了 10 份。每份有 2 根，所以我写每份是整包的 2/20，要是改分成 5 份，每份 4 根，就写 4/20，对不对？”</p>
+
+      <figure class="story-fig">
+        <img src="images/02b-ch1-sticks.webp" alt="烘焙台木桌上摆着20根肉桂酥棒，两根一捆用棉绳扎成整整齐齐的10小份，林阿姨笑着和小美阿乐一起看分组" data-zoom="1" />
+        <figcaption>20 根肉桂棒扎成 10 小捆：写“每份是整包的几分之几”，直接看平均分成的总份数。</figcaption>
+      </figure>
+
+      <p>林阿姨笑着拍了拍阿乐的肩膀：“2/20 和 1/10 确实一样多，说明你把每份 2 根、4 根算得很准。不过写‘平均分成 10 份，每份是整包的几分之几’时，分母要直接写<strong>总份数</strong>——分成 10 份，每份就是 <strong>1/10</strong>；改分成 5 份，每份就是 <strong>1/5</strong>。记住一条铁律：写几分之几只盯份数，算具体有几个时再乘每份个数，千万别把每份的 2 个或 3 个塞进分子里！”</p>
+
+      <section class="widget-box" id="widget1">
+        <h3>动手试一试：份数与个数双面盘</h3>
+        <p class="widget-desc">先猜一猜再点击按钮，看看“占整盒/整包的几分之几”和“有几块/几根”怎样一步步分开算。</p>
+        <div class="svg-stage" id="w1Stage"></div>
+        <div class="w-btn-row" id="w1Btns"></div>
+        <div class="widget-fb" id="w1Msg">点击按钮切换 12 块蜜橘派（分 4 份）或 20 根肉桂棒（分 10 份 / 5 份），把两个场景都验算一遍吧。</div>
+      </section>
+    </article>
+
+    <article class="story-card" id="ch2">
+      <div class="chapter-head">
+        <span class="chapter-kicker">第二章 · 相同分数与不同整体</span>
+        <h2>二　都涂 3/4，为什么三盘曲奇个数不一样？</h2>
+      </div>
+
+      <p>刚贴好礼盒标签，烤箱“叮”地响了一声。林阿姨端出三只并排摆放的陶瓷烤盘，盘里全是香喷喷的心形黄油曲奇：左边第一盘排着 4 块，中间第二盘排着 8 块，右边第三盘排着 12 块。</p>
+
+      <p>“给这三盘曲奇都挤上蜜橘糖霜，每一盘都要正好表示它的 <strong>3/4</strong>。”林阿姨把裱花袋递给小美，“挤完看看，你们能发现什么小秘密？”</p>
+
+      <p>小美先给中间的 8 块涂了 6 块，又给右边的 12 块涂了 9 块，刚要放下裱花袋，小橘猫“团子”突然拿爪子轻轻拍了拍最左边的盘子。“哎呀！差点把第一盘 4 块曲奇漏涂了！”小美赶紧回头，给第一盘涂上 3 块心形曲奇，心里暗暗记下：以后做多图涂色题，一定要从左到右逐盘复查，绝不漏掉第一幅图。</p>
+
+      <figure class="story-fig">
+        <img src="images/03-ch2-cookies.webp" alt="木桌上并排放着三盘心形黄油曲奇，分别有4块涂3块、8块涂6块、12块涂9块橙色蜜橘糖霜，小美手拿裱花袋笑着欣赏" data-zoom="1" />
+        <figcaption>三盘心形曲奇都涂出了 3/4，涂色块数却分别是 3 块、6 块和 9 块。</figcaption>
+      </figure>
+
+      <p>阿乐盯着三只烤盘直犯嘀咕：“奇怪，三盘都表示 3/4，可涂糖霜的块数分别是 3、6、9，完全不同，这是因为每个数的几份一样吗？”</p>
+
+      <p>“不对不对，”小美指着三只盘子的大小说，“如果‘几份一样’只能说明都平均分成 4 份、取了 3 份，解释不了为什么块数不同呀！真正的原因是<strong>每盘曲奇的总数（整体）不同</strong>——分别是 4 块、8 块、12 块，所以每一份里的块数不同，取 3 份后的块数当然也不一样。”</p>
+
+      <p>接着，小美又帮林阿姨在油纸上摆出 10 颗亮晶晶的糖渍橘瓣，排成 5 列、每列 2 颗，准备按 <strong>3/5</strong> 挑出一部分装进小礼袋。她先拿红丝带一围，差点顺手把 4 列（8 颗）都圈了进去；刚要打结，她数了数外面剩下的橘瓣：“咦，外面怎么只剩 1 列了？一共 5 列，圈 3/5 应该圈 <strong>3 列（6 颗）</strong>，外面要留出 <strong>2 列（4 颗）</strong>才对！”她连忙把红丝带往左收了一列，这才分毫不差。</p>
+
+      <figure class="story-fig">
+        <img src="images/03b-ch2-segments.webp" alt="烤盘油纸上排着2行5列共10颗糖渍橘瓣，小美用细红丝带整齐圈出左边的3列共6颗，右边留出2列，小橘猫在桌边探头张望" data-zoom="1" />
+        <figcaption>按 3/5 圈一圈：一共 5 列，圈出 3 列（6 颗），圈完数数外面正好剩 2 列。</figcaption>
+      </figure>
+
+      <section class="widget-box" id="widget2">
+        <h3>动手试一试：三盘曲奇糖霜台</h3>
+        <p class="widget-desc">切换 4 块、8 块、12 块三盘心形曲奇，点亮每一盘的 3/4，看看为什么同样是 3/4，涂色块数却越变越多。</p>
+        <div class="svg-stage" id="w2Stage"></div>
+        <div class="w-btn-row" id="w2Btns"></div>
+        <div class="widget-fb" id="w2Msg">依次点完三盘曲奇（4 块、8 块、12 块），比较它们涂色 3/4 后的块数变化。</div>
+      </section>
+    </article>
+
+    <article class="story-card" id="ch3">
+      <div class="chapter-head">
+        <span class="chapter-kicker">第三章 · 补齐等分对角线</span>
+        <h2>三　半格斜切的蛋糕，为什么不是 2/4？</h2>
+      </div>
+
+      <p>正忙着装袋，烘焙台另一端传来一声轻叹。原来林阿姨烤好了一盘正方形蜂蜜海绵蛋糕，先用切刀横竖各划一刀，把蛋糕田字平均分成了 4 个相等的小方格。小美抹蜜橘果酱时，先把左下角那一整格抹得满满当当，又把左上角那一格沿对角线斜切了一半，只抹了左下边的那个三角形，结果果酱刚好见底了。</p>
+
+      <figure class="story-fig">
+        <img src="images/04-ch3-pan.webp" alt="正方形烤盘里的海绵蛋糕被十字分成4格，左下整格和左上格的左下对角三角形抹了亮橙色蜜橘酱，阿乐挠着头和小美一起思考" data-zoom="1" />
+        <figcaption>左下涂满 1 整格，左上只斜涂了半格，能直接写成 2/4 吗？</figcaption>
+      </figure>
+
+      <p>“正好涂了两块格子的位置，那就是涂色占 2/4，没涂色也占 2/4 吧？”阿乐刚报出答案，自己又觉得哪里怪怪的，“等等，左上角只抹了一半，比一整格小那么多，怎么能和整格算成一样大呢？”</p>
+
+      <p>小美眼睛一亮，举起木刮刀：“写分数必须保证<strong>每一份大小完全一样</strong>！左上角被对角线切成了两个相等的小三角形，那我们就把另外 3 个小方格也全都沿对角线补上虚线！”</p>
+
+      <p>木刮刀在蛋糕表面轻轻压出四道斜痕，整块正方形蛋糕立刻清清楚楚地分成了 <strong>8 个一模一样的小三角形</strong>！这下连小橘猫都能看明白了：左下角那 1 整格变成了 2 个抹酱三角形，加上左上角那 1 个抹酱三角形，涂色部分一共占 2 ＋ 1 ＝ <strong>3 个</strong>，也就是整盘蛋糕的 <strong>3/8</strong>；没抹果酱的空白部分剩下 8 － 3 ＝ <strong>5 个</strong>，就是整盘的 <strong>5/8</strong>。</p>
+
+      <figure class="story-fig">
+        <img src="images/04b-ch3-grid.webp" alt="小美用木刮刀把4个小方格全都压出对角线，整块蛋糕清晰分成8个相等三角形，其中3块抹满橙色橘子酱、5块原味金黄" data-zoom="1" />
+        <figcaption>把 4 个小格全部补上对角线：一共 8 个相等三角形，抹酱 3/8，原味 5/8。</figcaption>
+      </figure>
+
+      <p>阿乐一拍脑门：“妙啊！原来遇到‘一整格配半格’的图形，只要把大格全按最小的那块补齐虚线，分母和分子一眼就能数准！对了，刚才盘边切下来的 2/3 块试吃蛋糕，我们俩分吃掉 1/3，还剩 2/3 － 1/3 ＝ <strong>1/3</strong>，同分母相减分母不变、分子相减，我也记牢啦！”</p>
+
+      <section class="widget-box" id="widget3">
+        <h3>动手试一试：烤盘对角虚线显形镜</h3>
+        <p class="widget-desc">先看原图为什么容易错写成 2/4，再一键补齐 4 格对角线，逐一数清涂色 3/8 与未涂色 5/8。</p>
+        <div class="svg-stage" id="w3Stage"></div>
+        <div class="w-btn-row" id="w3Btns"></div>
+        <div class="widget-fb" id="w3Msg">点击下方按钮，给蛋糕补上 8 等分对角虚线并高亮清点涂色与未涂色份数。</div>
+      </section>
+    </article>
+
+    <article class="story-card" id="ch4">
+      <div class="chapter-head">
+        <span class="chapter-kicker">第四章 · 九点半挂钟与“中”字窗花</span>
+        <h2>四　九点半的时针躲哪儿去了？</h2>
+      </div>
+
+      <p>“当——”清脆的钟声在墙上响起，开张的时间到了！小美抬头望向木墙上的大圆挂钟，此刻正好是 <strong>9 时 30 分</strong>。阿乐看了一眼表盘脱口而出：“分针指着 6，时针指着 9，刚好是个直角！”</p>
+
+      <p>小美搬来小木凳，拿着一把大号木三角尺贴在表盘前：“别急，拿直角比一比就露馅啦！9 时整的时候才是直角；到了 9 时 30 分，分针走完半圈指着 6，<strong>时针可不会偷懒停在 9 不动</strong>，它已经悄悄往前走到了 <strong>9 和 10 正中间</strong>！你看，两根针张开的口子明显比三角尺的直角更大，所以较小角是<strong>钝角</strong>！”</p>
+
+      <figure class="story-fig">
+        <img src="images/05-ch4-clock.webp" alt="木墙上的圆挂钟显示9时30分，时针指向9和10正中间、分针指向6，小美举着木三角尺贴在表盘上向阿乐展示夹角比直角大" data-zoom="1" />
+        <figcaption>9 时 30 分时针已走过 9，停在 9 和 10 中间，与分针形成的较小角是钝角。</figcaption>
+      </figure>
+
+      <p>两人又绕到明亮的橱窗前做最后的开店安检。玻璃上贴着一张红彤彤的剪纸“<strong>中</strong>”字窗花。阿乐顺手数了一圈：“中间一个‘口’字，4 个直角！”</p>
+
+      <p>小美拿三角尺顺着笔画慢慢指给他看：“别漏了中间那一竖！那一竖把‘口’字一分为二，里面变成左右两个小长方形，已经有 4 ＋ 4 ＝ <strong>8 个直角</strong>；而且那一竖还穿出了上下两条横边，在外面上面形成 2 个直角、下面形成 2 个直角，合起来一共有 8 ＋ 2 ＋ 2 ＝ <strong>12 个直角</strong>呢！”</p>
+
+      <p>接着他们又核对了两处门面小细节：门外挂着一块“上面两角圆弧、下面两角直角”的木质拱形门牌——弯弯的圆弧不算角，只有下面 <strong>2 个角</strong>，但上、下、左、右 4 条直直的边都是线段，一共 <strong>4 条线段</strong>；门口两条交叉系好的彩带相交组成了 <strong>4 个角</strong>（审题看清问的是“几个角”数量，不是写“钝”字）。最后林阿姨拿出早班备货单 `189 ＋ 232`，阿乐在草稿纸上列竖式算出了 `421`，小美立刻提醒他：“快把 `421` 抄回横式等号后面，竖式算对不抄回横式可是要白白丢分的！”</p>
+
+      <figure class="story-fig">
+        <img src="images/05b-ch4-window.webp" alt="阳光洒进蜜橘烘焙坊橱窗，玻璃上贴着喜庆的红色中字剪纸窗花，门旁挂着上圆下直的拱形木牌，林阿姨小美阿乐和小橘猫一起欢呼开张" data-zoom="1" />
+        <figcaption>四项准备全部核对完毕，九点半一到，蜜橘烘焙坊暖暖地开张啦！</figcaption>
+      </figure>
+
+      <section class="widget-box" id="widget4">
+        <h3>动手试一试：九点半钟面与“中”字直角扫描器</h3>
+        <p class="widget-desc">切换观察 9:00 与 9:30 的时针位置变化，再分层点亮“中”字里的全部 12 个直角和拱形木牌的 4 条线段！</p>
+        <div class="svg-stage" id="w4Stage"></div>
+        <div class="w-btn-row" id="w4Btns"></div>
+        <div class="widget-fb" id="w4Msg">点击下方三个按钮，依次核验九点半钝角、“中”字 12 个直角和拱形木牌线段数。</div>
+      </section>
+    </article>
+
+    <section class="story-card end-card">
+      <h2>蜜橘烘焙坊的四条开店秘籍</h2>
+      <div class="summary-grid">
+        <div class="sum-chip"><strong>① 写分数盯份数，算个数乘每份</strong>12 块分 4 份，1 份是 1/4（3 块）、3 份是 3/4（9 块）；20 根分 10 份每份是 1/10，分 5 份每份是 1/5。</div>
+        <div class="sum-chip"><strong>② 同样 3/4，整体不同个数不同</strong>4 块、8 块、12 块的 3/4 分别是 3、6、9 块；多图涂色逐图核对防漏涂，圈 3/5 后数数外面是否剩 2 列。</div>
+        <div class="sum-chip"><strong>③ 整格配半格，补齐对角虚线</strong>把 4 小格全部沿对角线切成 8 个相等三角形，涂色占 3 个是 3/8，空白占 5 个是 5/8。</div>
+        <div class="sum-chip"><strong>④ 九点半是钝角，“中”字 12 直角</strong>9:30 时针走过 9 成钝角；“中”字内 8 外 4 共 12 个直角；上圆下直牌 2 角 4 线段；竖式算完立刻抄回横式。</div>
+      </div>
+
+      <details class="chat-card">
+        <summary>读完聊一句（点开看看饭桌小问题）</summary>
+        <p>回家看看挂钟：9 时 30 分时针和分针形成的是钝角，那如果是 <strong>3 时 30 分</strong>，时针走到 3 和 4 正中间、分针指着 6，这时候形成的较小角是锐角、直角还是钝角呢？再考考大家：把 16 颗草莓平均分成 4 份，1 份是总数的几分之几？有几颗？</p>
+      </details>
+
+      <a class="cta-link" href="../citrus-clock-lianxi/">去挑战配套练习（8 题） →</a>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="../common/nav.js"></script>
+  <script src="story.js"></script>
+</body>
+</html>

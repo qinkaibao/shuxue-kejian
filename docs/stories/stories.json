@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-20",
+  "generated": "2026-12-22",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 122,
-    "stories": 60,
-    "practices": 62
+    "items": 124,
+    "stories": 61,
+    "practices": 63
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "citrus-clock",
+      "type": "story",
+      "title": "蜜橘烘焙坊的九点半钟",
+      "date": "2026-12-22",
+      "path": "citrus-clock/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/citrus-clock/",
+      "desc": "冬至早晨的暖暖蜜橘烘焙坊：跟小美和林姨把 12 块派、20 根橘皮条分清“平均分成几份就是几分之一”和具体个数、比清 4/8/12 块曲奇总数不同为何 3/4 个数不同、补齐等分虚线找到正方形蛋糕里的 3/8 与 5/8，再拨动九点半挂钟验钝角、拆解“中”字 12 个直角。",
+      "theme": "整体的几分之几份数与个数辨析（12块派分4份1/4=3块、3/4=9块；20根橘皮条分10份1/10、分5份1/5）、按3/5圈数与总数不同导致3/4个数不同、正方形不等大块补对角线求3/8与5/8、9时30分挂钟钝角判断、两线相交4角与汉字“中”12个直角、三位数进位加横式同步。",
+      "used_slug": "citrus-clock"
+    },
+    {
+      "id": "citrus-clock-lianxi",
+      "type": "practice",
+      "title": "蜜橘烘焙坊的九点半钟配套练习",
+      "date": "2026-12-22",
+      "path": "citrus-clock-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/citrus-clock-lianxi/",
+      "desc": "八题：整体平均分份数与个数辨析、标准分数1/5与1/10、按3/5圈橘瓣、总数不同导致3/4块数不同、正方形补对角线求3/8与5/8、九点半挂钟钝角、汉字“中”12个直角及撤图三位数进位加法（单按钮提交答案并接入成绩单反馈）。",
+      "total": 8,
+      "reportId": "citrus-clock-lianxi"
+    },
     {
       "id": "kite-club",
       "type": "story",
