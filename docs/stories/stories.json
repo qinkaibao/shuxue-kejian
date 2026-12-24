@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-22",
+  "generated": "2026-12-24",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 124,
-    "stories": 61,
-    "practices": 63
+    "items": 126,
+    "stories": 62,
+    "practices": 64
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "amber-tide",
+      "type": "story",
+      "title": "琥珀灯塔的潮汐尺",
+      "date": "2026-12-24",
+      "path": "amber-tide/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/amber-tide/",
+      "desc": "冬日清晨的海边琥珀灯塔：跟小美和小海獭阿波量清 24 厘米潮汐尺的涂色段 5/8（15 厘米）与未涂色段 3/8（9 厘米）、拨动十格信号灯破解 1－( )＜4/10 倒扣不等式、拆捆点亮两位数退位减十位小红点（61－48、70－19）并数清 70×20 末尾两个 0，再用乘法口诀回头验 12÷6×3 与 25÷5。",
+      "theme": "审清涂色部分5/8与未涂色3/8（24厘米纸条求15厘米）、求整体3/4乘分子（12颗得9颗）、1－( )＜4/10逆向不等式填7/10~1、同分母加减3/7+3/7=6/7与6/8-3/8=3/8、两位数退位减十位借1先减1（61-48=13、70-19=51）、整十乘整十70×20=1400及表内除法口诀乘法回头验（12÷6×3=6、25÷5=5）。",
+      "used_slug": "amber-tide"
+    },
+    {
+      "id": "amber-tide-lianxi",
+      "type": "practice",
+      "title": "琥珀灯塔的潮汐尺配套练习",
+      "date": "2026-12-24",
+      "path": "amber-tide-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/amber-tide-lianxi/",
+      "desc": "八题：32厘米彩带审清涂色5/8长度、20颗贝壳按1/5与4/5分配、1－( )＜4/10逆向填数、同分母分数口算辨析、两位数退位减法63－47与80－29、同级乘除18÷6×4口诀核验及60×30撤图挑战（单按钮提交答案并接入成绩单反馈）。",
+      "total": 8,
+      "reportId": "amber-tide-lianxi"
+    },
     {
       "id": "citrus-clock",
       "type": "story",
