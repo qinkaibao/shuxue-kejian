@@ -1396,9 +1396,17 @@ function submissionHTML(item) {
   // Stories only show the read receipt. Empty progress / test noise must not look like homework.
   if (item.type === 'story' || record.kind === 'progress') return '';
   function count(value) { return typeof value === 'number' && isFinite(value) && value >= 0 ? Math.floor(value) : 0; }
-  var text = '一次对 ' + count(sum.once) + ' · 多次后对 ' + count(sum.later) + ' · 未对 ' + count(sum.none);
+  var text = '一次对 ' + count(sum.once) + ' · 多次后对 ' + count(sum.later);
+  if (typeof sum.unattempted === 'number' && typeof sum.attemptedNotCorrect === 'number') {
+    text += ' · 做过未对 ' + count(sum.attemptedNotCorrect) + ' · 未作答 ' + count(sum.unattempted);
+  } else {
+    text += ' · 未对 ' + count(sum.none);
+  }
   if (count(sum.old)) text += ' · 接入前已对 ' + count(sum.old);
-  return '<div class="home-submit"><strong>已提交</strong><span>' + esc(text) + '</span></div>';
+  var delivery = record.delivery === 'confirmed' ? '云端已收到'
+    : record.delivery === 'local' ? '本机已保存'
+    : '收件待确认';
+  return '<div class="home-submit"><strong>' + delivery + '</strong><span>' + esc(text) + '</span></div>';
 }
 
 function cardHTML(item) {

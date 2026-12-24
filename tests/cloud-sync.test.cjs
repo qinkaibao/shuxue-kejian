@@ -224,10 +224,10 @@ test('home renders immediately before pull and re-syncs on load/pageshow while p
   const source=[...fs.readFileSync(path.join(root,'index.html'),'utf8').matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).join('\n');
   vm.runInContext(source,e.context);assert.match(app.innerHTML,/class="card"/);assert.doesNotMatch(app.innerHTML,/一次对 1/);
   resolve({ok:true,json:()=>Promise.resolve({ok:true,records:{
-    'yupeng-lianxi':record({q1:1},baseline,{kind:'homework'}),
+    'yupeng-lianxi':record({q1:1},baseline,{pageId:'yupeng-lianxi',kind:'homework'}),
     'gate-range-lianxi':record({q1:1},baseline,{kind:'progress'})
   }})});await drain();
-  assert.match(app.innerHTML,/一次对 1/);assert.equal((app.innerHTML.match(/已提交/g)||[]).length,1);
+  assert.match(app.innerHTML,/一次对 1/);assert.equal((app.innerHTML.match(/云端已收到/g)||[]).length,1);
   e.response=null;e.emit('load');await drain();e.emit('pageshow');await drain();assert.equal(e.requests.length,3);
 });
 test('river-lantern page reloads independent state, normalizes activities and opens gates on sync event', async () => {
@@ -361,6 +361,114 @@ test('all public JS/inline scripts parse; reader pages subscribe; private names 
   assert.match(fs.readFileSync(path.join(root,'changdu/index.html'),'utf8'),/reading: true/);
   console.log(`  Static coverage: ${files.length} public files, ${scripts} scripts, ${readers} direct practice readers, 0 private-name hits`);
 });
+
+test('queued homework stays unconfirmed until a matching formal cloud receipt, not old, progress, or mismatched records', async () => {
+  const e=environment();browserDOM(e);await e.mount();e.api.pass('q1');e.api.submit();await drain();
+  const submitted=e.uploads.find(x=>x.kind==='homework');
+  const saved=e.read(HOME).test;
+  assert.equal(saved.delivery,'pending');assert.equal(saved.uploaded,false);
+  assert.match(e.elements.get('krMsg').textContent,/待确认/);
+  for(const candidate of [
+    {...submitted, when:iso(baseline-3000), receivedAt:iso(baseline+3000)},
+    {...submitted, kind:'progress'},
+    {...submitted, pageId:'other'},
+    {...submitted, summary:{...submitted.summary,correct:0}}
+  ]) {
+    await pull(e,{test:candidate});
+    assert.equal(e.read(HOME).test.delivery,'pending');
+    assert.equal(e.read(HOME).test.submissionId,saved.submissionId);
+  }
+  e.records={test:{...submitted,receivedAt:iso(baseline+3000)}};
+  await e.tick(1200);
+  assert.equal(e.read(HOME).test.delivery,'confirmed');
+  assert.match(e.elements.get('krMsg').textContent,/云端已收到这次作业/);
+  assert.equal(e.uploads.filter(x=>x.kind==='homework').length,1);
+  const phone=environment();
+  await pull(phone,e.records);
+  assert.equal(phone.read(HOME).test.delivery,'confirmed');
+  assert.equal(phone.read(HOME).test.when,submitted.when);
+  assert.deepEqual(phone.read(HOME).test.summary,submitted.summary);
+});
+test('offline or unconfirmed homework preserves the local copy and never claims receipt', async () => {
+  const e=environment();browserDOM(e);await e.mount();e.api.pass('q1');
+  e.context.navigator.sendBeacon=()=>false;
+  e.response=()=>Promise.reject(new Error('offline test'));
+  e.api.submit();await drain();
+  assert.equal(e.read(HOME).test.delivery,'local');
+  assert.equal(e.read(HOME).test.summary.correct,1);
+  assert.match(e.elements.get('krMsg').textContent,/本机已保存.*上传未成功/);
+  assert.equal(e.timers.size,0);
+  const p=environment();browserDOM(p);await p.mount();p.api.submit();await drain();
+  p.response=()=>new Promise(()=>{});
+  await p.tick(1200);await p.tick(4500);
+  assert.equal(p.read(HOME).test.delivery,'pending');
+  assert.match(p.elements.get('krMsg').textContent,/待确认/);
+});
+test('home status labels distinguish local, pending, confirmed and legacy without inventing a receipt', () => {
+  const e=environment();browserDOM(e);
+  const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+  vm.runInContext(html.slice(html.indexOf('function submissionHTML('),html.indexOf('function cardHTML(')),e.context);
+  e.context.readJSON=e.read;e.context.esc=s=>String(s);
+  for(const [delivery,expect] of [['local','本机已保存'],['pending','收件待确认'],['confirmed','云端已收到'],[undefined,'收件待确认']]){
+    e.write(HOME,{test:{pageId:'test',kind:'homework',uploaded:true,delivery,summary:{none:2,unattempted:1,attemptedNotCorrect:1}}});
+    const out=e.context.submissionHTML({id:'test',type:'practice'});
+    assert.ok(out.includes(expect));assert.match(out,/做过未对 1 · 未作答 1/);
+  }
+  e.write(HOME,{test:{pageId:'test',kind:'homework',uploaded:true,summary:{none:2}}});
+  const legacy=e.context.submissionHTML({id:'test',type:'practice'});
+  assert.match(legacy,/未对 2/);assert.doesNotMatch(legacy,/云端已收到|未作答 0/);
+});
+test('scores keep previous totals but split unanswered and attempted-not-correct', async () => {
+  const e=environment();browserDOM(e);await e.mount('test',{questions:[question,{...question,id:'q2'},{...question,id:'q3'}]});
+  e.api.miss('q2','3');e.api.pass('q3','2');e.api.submit();await drain();
+  const p=e.uploads.find(x=>x.kind==='homework');
+  assert.equal(p.summary.none,2);assert.equal(p.summary.unattempted,1);assert.equal(p.summary.attemptedNotCorrect,1);
+  assert.equal(p.summary.correct,1);assert.equal(p.summary.total,3);
+  assert.deepEqual(p.questions.map(x=>x.status),['未作答','做过未对','一次对']);
+});
+test('Citrus fraction choices remain unambiguous and blank stays distinct from a wrong choice', () => {
+  const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'citrus-clock-lianxi/questions.js'),'utf8'),c);
+  const [q1,q2]=c.window.CitrusClockQuestions;
+  function accepted(q, divs, requireUnit) {
+    return Array.from(q.options,(choice,i)=>{
+      const fr=Array.from(choice.matchAll(/(\d+)\/(\d+)/g),m=>[Number(m[1]),Number(m[2])]);
+      return fr.length===divs.length && fr.every(([n,d],k)=>d>0 && n*divs[k]===d && (!requireUnit || n===1))
+        && (q!==q1 || /12\s*个/.test(choice)) ? i : -1;
+    }).filter(i=>i>=0);
+  }
+  for(const [q,divs,equivalents] of [[q1,[4],[1,2]],[q2,[5,10],[0,1]]]){
+    assert.match(q.stem,/分子是\s*1/);
+    assert.deepEqual(accepted(q,divs,false),equivalents);
+    assert.deepEqual(accepted(q,divs,true),[q.answer]);
+    assert.ok(q.options.some((_,i)=>!equivalents.includes(i)),'an actually wrong choice remains');
+  }
+  const src=fs.readFileSync(path.join(root,'citrus-clock-lianxi/practice.js'),'utf8');
+  const start=src.indexOf('  function submitOne('), end=src.indexOf('  function restore(',start);
+  assert.ok(start>=0 && end>start);
+  for(const [q,_,equivalents] of [[q1,null,[1,2]],[q2,null,[0,1]]]){
+    const events=[];
+    const context={solved:{},misses:{},state:{[q.id]:{picked:null,pickedLabel:''}},
+      showFb(){},markQuestion(){},updateProgress(){},syncHint(){},
+      window:{KejianReport:{pass:(id)=>events.push(['pass',id]),miss:(id)=>events.push(['miss',id])}}};
+    vm.createContext(context);vm.runInContext(src.slice(start,end),context);
+    context.submitOne(q);
+    assert.deepEqual(events,[],'blank must not count as an attempt');
+    const wrong=q.options.findIndex((_,i)=>!equivalents.includes(i));
+    for(const picked of [wrong,equivalents.find(i=>i!==q.answer),q.answer]){
+      context.state[q.id]={picked,pickedLabel:q.options[picked]};context.submitOne(q);
+    }
+    assert.deepEqual(events,[['miss',q.id],['miss',q.id],['pass',q.id]]);
+  }
+});
+test('Amber Tide keeps nine dimensioned illustrations, with the cover first and the rest lazy', () => {
+  const html=fs.readFileSync(path.join(root,'amber-tide/index.html'),'utf8');
+  const images=Array.from(html.matchAll(/<img\b[^>]*src="images\/[^"]+\.webp"[^>]*>/g),m=>m[0]);
+  assert.equal(images.length,9);
+  assert.match(images[0],/fetchpriority="high"/);assert.doesNotMatch(images[0],/loading="lazy"/);
+  for(const img of images.slice(1)) assert.match(img,/loading="lazy"/);
+  for(const img of images) assert.match(img,/width="[1-9]\d*" height="[1-9]\d*"/);
+});
+
 test('home catalog links exist and all occupied slugs are registered in reserved-slugs.json', () => {
   const indexHtml=fs.readFileSync(path.join(root,'index.html'),'utf8');
   const itemsMatch=indexHtml.match(/const\s+ITEMS\s*=\s*(\[[\s\S]*?\]);/);

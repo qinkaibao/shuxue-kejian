@@ -138,7 +138,7 @@ body.large-text .chat-card p { font-size: 17.5px; }
   margin-bottom: 20px;
 }
 .cover-art { position: relative; cursor: zoom-in; background: #142c23; }
-.cover-art img { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: cover; }
+.cover-art img { width: 100%; height: auto; display: block; aspect-ratio: 16 / 9; object-fit: cover; }
 .zoom-hint {
   position: absolute;
   right: 12px;
@@ -228,6 +228,7 @@ body.large-text .chat-card p { font-size: 17.5px; }
 }
 .story-fig img {
   width: 100%;
+  height: auto;
   display: block;
   aspect-ratio: 16 / 9;
   object-fit: cover;

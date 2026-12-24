@@ -143,20 +143,25 @@
     if (data.legacy[id] && misses === 0 && !wrong) {
       return { label: '已对（接入前完成）', kind: 'old', wrong: '' };
     }
-    return { label: '未对', kind: 'no', wrong: wrong };
+    var attempted = misses > 0 || !!wrong || data.attempts.some(function (a) { return a && a.id === id; });
+    return { label: attempted ? '做过未对' : '未作答', kind: 'no', wrong: wrong, attempted: attempted };
   }
 
   function summarize() {
     var data = load();
     var questions = (opts && opts.questions) || [];
     var rows = [];
-    var once = 0, later = 0, none = 0, old = 0, correct = 0;
+    var once = 0, later = 0, none = 0, old = 0, correct = 0, unattempted = 0, attemptedNotCorrect = 0;
     for (var i = 0; i < questions.length; i++) {
       var st = statusOf(questions[i], data);
       if (st.kind === 'once') { once++; correct++; }
       else if (st.kind === 'later') { later++; correct++; }
       else if (st.kind === 'old') { old++; correct++; }
-      else none++;
+      else {
+        none++;
+        if (st.attempted) attemptedNotCorrect++;
+        else unattempted++;
+      }
       rows.push({ q: questions[i], st: st, no: i + 1 });
     }
     return {
@@ -166,6 +171,8 @@
       once: once,
       later: later,
       none: none,
+      unattempted: unattempted,
+      attemptedNotCorrect: attemptedNotCorrect,
       old: old,
       when: new Date().toISOString(),
       name: (opts && opts.name) || '练习',
@@ -190,7 +197,7 @@
     }
     var rate = model.total ? Math.round(model.correct / model.total * 100) : 0;
     lines.push('正确率：' + model.correct + '/' + model.total + '（' + rate + '%）');
-    lines.push('一次对 ' + model.once + ' 题，多次后对 ' + model.later + ' 题，未对 ' + model.none + ' 题，接入前已对 ' + model.old + ' 题');
+    lines.push('一次对 ' + model.once + ' 题，多次后对 ' + model.later + ' 题，做过未对 ' + model.attemptedNotCorrect + ' 题，未作答 ' + model.unattempted + ' 题，接入前已对 ' + model.old + ' 题');
     return lines.join('\n');
   }
 
@@ -217,6 +224,8 @@
         once: model.once,
         later: model.later,
         none: model.none,
+        unattempted: model.unattempted,
+        attemptedNotCorrect: model.attemptedNotCorrect,
         old: model.old,
         correct: model.correct,
         total: model.total
@@ -261,7 +270,7 @@
       + '时间：' + esc(model.when) + '</p>'
       + '<div class="sum">正确率 <b>' + rate + '%</b>（' + model.correct + '/' + model.total
       + '） · 一次对 ' + model.once + ' · 多次后对 ' + model.later
-      + ' · 未对 ' + model.none + ' · 接入前已对 ' + model.old + '</div>'
+      + ' · 做过未对 ' + model.attemptedNotCorrect + ' · 未作答 ' + model.unattempted + ' · 接入前已对 ' + model.old + '</div>'
       + '<table><thead><tr><th>#</th><th>题目</th><th>知识点</th><th>结果</th><th>首次错答</th></tr></thead>'
       + '<tbody>' + rowsHtml + '</tbody></table>'
       + '<h2 style="font-size:18px;margin:20px 0 8px;color:#7a4b00">纯文本成绩单</h2>'
@@ -381,13 +390,14 @@
       + '<div class="kr-card" id="krCard">'
       + '<h2 class="kr-title">成绩单</h2>'
       + '<p class="kr-sub">' + esc(model.name) + ' · ' + esc(model.when) + '</p>'
-      + '<div class="kr-stages"><span>一次对</span><i>→</i><span>第 N 次对</span><i>→</i><span>未对</span></div>'
+      + '<div class="kr-stages"><span>一次对</span><i>→</i><span>多次后对</span><i>·</i><span>做过未对</span><i>·</i><span>未作答</span></div>'
       + '<div class="kr-wrap"><div class="kr-main">' + list + '</div>'
       + '<aside class="kr-board"><h3>汇总</h3>'
       + '<p class="kr-rate">' + rate + '%<small>做对 ' + model.correct + ' / ' + model.total + ' 题</small></p>'
       + '<ul><li>一次对 ' + model.once + ' 题</li>'
       + '<li>多次后对 ' + model.later + ' 题</li>'
-      + '<li>未对 ' + model.none + ' 题</li>'
+      + '<li>做过未对 ' + model.attemptedNotCorrect + ' 题</li>'
+      + '<li>未作答 ' + model.unattempted + ' 题</li>'
       + '<li>接入前已对 ' + model.old + ' 题</li></ul></aside></div>'
       + '<p class="kr-msg" id="krMsg" role="status">' + esc(copiedMsg || '') + '</p>'
       + '<button type="button" class="kr-export" id="krExport">导出文件</button>'
@@ -599,7 +609,24 @@
     var cloudTime = recordTime(record);
     // A newer unsubmitted answer also protects the home card from an older upload.
     var homeTime = Math.max(recordTime(home[pageId]), local && local.pending ? recordTime(local) : 0);
-    if (!home[pageId] || cloudTime > homeTime || (cloudTime === homeTime && home[pageId].uploaded === false)) {
+    var homeRecord = home[pageId];
+    var sameTrackedTime = homeRecord && homeRecord.submissionId && timestamp(homeRecord.when)
+      && timestamp(homeRecord.when) === timestamp(record.when);
+    // A queued beacon, opaque HTTP response, or progress snapshot is not a receipt.
+    var matchedReceipt = sameTrackedTime && homeRecord.kind === 'homework' && record.kind === 'homework'
+      && (!record.pageId || record.pageId === pageId)
+      && ['once', 'later', 'correct', 'total'].every(function (key) {
+        return isObject(record.summary) && record.summary[key] != null
+          && Number(record.summary[key]) === Number(homeRecord.summary && homeRecord.summary[key]);
+      });
+    if (matchedReceipt && homeRecord.delivery !== 'confirmed') {
+      homeRecord.delivery = 'confirmed';
+      homeRecord.uploaded = true;
+      homeRecord.receivedAt = record.receivedAt;
+      localStorage.setItem(HOME_KEY, JSON.stringify(home));
+      changed = true;
+    } else if (!sameTrackedTime && (!homeRecord || cloudTime > homeTime
+      || (cloudTime === homeTime && homeRecord.uploaded === false))) {
       if (cloudTime >= homeTime) {
         var emptyProgress = record.kind === 'progress'
           && !(Number((record.summary || {}).correct) > 0)
@@ -615,6 +642,7 @@
           home[pageId] = { pageId: pageId, pageName: record.pageName || pageId,
             when: record.when || record.receivedAt, receivedAt: record.receivedAt,
             kind: record.kind || 'homework', summary: record.summary || {}, uploaded: true, source: record.source || 'cloud' };
+          if (record.kind === 'homework' && timestamp(record.when) && (!record.pageId || record.pageId === pageId)) home[pageId].delivery = 'confirmed';
           localStorage.setItem(HOME_KEY, JSON.stringify(home));
           changed = true;
         }
@@ -778,19 +806,22 @@
       if (!records || typeof records !== 'object' || Array.isArray(records)) records = {};
       records[model.pageId] = { pageId: model.pageId, pageName: model.name, when: model.when,
         kind: 'homework',
-        summary: { once: model.once, later: model.later, none: model.none, old: model.old, correct: model.correct, total: model.total },
-        uploaded: false, submissionId: token };
+        summary: { once: model.once, later: model.later, none: model.none, old: model.old, correct: model.correct, total: model.total,
+          unattempted: model.unattempted, attemptedNotCorrect: model.attemptedNotCorrect },
+        uploaded: false, delivery: 'local', submissionId: token };
       localStorage.setItem(HOME_KEY, JSON.stringify(records));
       return token;
     } catch (e) { return null; }
   }
 
-  function markHomeUploaded(pageId, token, ok) {
+  function markHomeDispatch(pageId, token, ok) {
     if (!token) return;
     try {
       var records = JSON.parse(localStorage.getItem(HOME_KEY) || '{}');
       if (records[pageId] && records[pageId].submissionId === token) {
-        records[pageId].uploaded = !!ok;
+        if (records[pageId].delivery === 'confirmed') return;
+        records[pageId].uploaded = false;
+        records[pageId].delivery = ok ? 'pending' : 'local';
         localStorage.setItem(HOME_KEY, JSON.stringify(records));
       }
     } catch (e) {}
@@ -825,11 +856,35 @@
       dispatched[model.pageId] = payload.when;
       uploadReport(payload, function (ok) {
         if (!ok && dispatched[model.pageId] === payload.when) delete dispatched[model.pageId];
-        markHomeUploaded(model.pageId, submissionToken, ok);
+        markHomeDispatch(model.pageId, submissionToken, ok);
         var message = (submissionToken ? '本机已保存。' : '本机保存失败。') + (ok ? '上传请求已发出（收件情况待确认）。' : '上传未成功，家长可导出成绩单。');
         tip.textContent = message;
         var msg = document.getElementById('krMsg');
         if (msg) msg.textContent = message;
+        if (ok && submissionToken) {
+          // Read back at most three times; retries never submit the homework again.
+          var receiptDelays = [1200, 2500, 5000];
+          function checkReceipt(attempt) {
+            setTimeout(function () {
+              var base = (readJSON(HOME_KEY) || {})[model.pageId];
+              if (!base || base.submissionId !== submissionToken) return;
+              function showReceipt() {
+                var receipt = (readJSON(HOME_KEY) || {})[model.pageId];
+                if (!receipt || receipt.submissionId !== submissionToken) return;
+                if (receipt.delivery === 'confirmed') {
+                  var confirmed = '云端已收到这次作业。';
+                  tip.textContent = confirmed;
+                  if (msg && msg.textContent === message) msg.textContent = confirmed;
+                } else if (receipt.delivery === 'pending' && attempt + 1 < receiptDelays.length) {
+                  checkReceipt(attempt + 1);
+                }
+              }
+              if (base.delivery === 'confirmed') showReceipt();
+              else if (base.delivery === 'pending') syncFromCloud({ pageId: model.pageId }).then(showReceipt);
+            }, receiptDelays[attempt]);
+          }
+          checkReceipt(0);
+        }
       });
     } catch (e) {
       tip.textContent = '本机已保存 ✓ ' + score + '。传回未成功，家长可点「复习导出」。';
