@@ -129,6 +129,8 @@
     "citrus-clock",
     "citrus-clock-lianxi",
     "amber-tide",
-    "amber-tide-lianxi"
+    "amber-tide-lianxi",
+    "airship-scale",
+    "airship-scale-lianxi"
   ]
 }

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>飞艇舱里的隐形砝码 · 三年级上册数学互动绘本</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="book-bar">
+    <div class="book-bar-inner">
+      <div class="book-brand">
+        <span class="brand-badge">秤</span>
+        <span>飞艇舱里的隐形砝码</span>
+      </div>
+      <div class="bar-actions">
+        <button type="button" class="pill-btn" id="fontToggle" aria-pressed="false">大字阅读</button>
+      </div>
+    </div>
+    <div class="progress-strip">
+      <span id="solvedCounter">已解开起飞机关：0 / 4</span>
+      <div class="chapter-dots" role="navigation" aria-label="章节跳转">
+        <button type="button" class="chap-dot current" data-jump="ch1">第 1 章</button>
+        <button type="button" class="chap-dot" data-jump="ch2">第 2 章</button>
+        <button type="button" class="chap-dot" data-jump="ch3">第 3 章</button>
+        <button type="button" class="chap-dot" data-jump="ch4">第 4 章</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="book">
+    <section class="cover-card">
+      <div class="cover-art">
+        <img src="images/01-cover.webp" width="1200" height="675" fetchpriority="high" alt="黄昏松林山脊的木栈桥旁停着一艘黄铜与木头打造的云海飞艇，穿青绿色毛衣、系米白围巾的小美正兴奋地抬头望向飞艇" data-zoom="1" />
+        <span class="zoom-hint">点击放大看插画</span>
+      </div>
+      <div class="cover-body">
+        <span class="cover-tag">三年级上册 · 奇幻小机关 / 解谜 · 天平代换、标尺传递、错算倒推与差倍线段图</span>
+        <h1>飞艇舱里的隐形砝码</h1>
+        <p class="cover-lead">暮色漫过松林山脊，一艘会发出铜铃声的云海飞艇正停在悬崖木栈桥边。船尾的木牌歪歪斜斜，四道起飞机关因为旧账纸受潮、括号被山风刮跑而全部卡壳。小美背着帆布包走上跳板，要帮老船匠程爷爷把飞艇一步步调平升空。</p>
+        <div class="clue-rack" aria-label="四道起飞机关进度">
+          <span class="clue-badge" data-clue="1">① 铜盘天平</span>
+          <span class="clue-badge" data-clue="2">② 气囊标尺</span>
+          <span class="clue-badge" data-clue="3">③ 括号密锁</span>
+          <span class="clue-badge" data-clue="4">④ 双舱星砂</span>
+        </div>
+      </div>
+    </section>
+
+    <article class="story-card" id="ch1">
+      <span class="chap-pill">第 1 / 4 章</span>
+      <h2>晃个不停的铜盘天平</h2>
+      <figure class="story-fig">
+        <img src="images/02-ch1-balance.webp" width="1200" height="675" loading="lazy" decoding="async" alt="飞艇温暖的木质配重舱里，铜天平稳稳平着：左盘放着1块发光的金琥珀压舱石，右盘放着2只相同的青铜猫头鹰，小美正伏在桌边细看" data-zoom="1" />
+        <figcaption>1 块金琥珀压舱石正好压平 2 只铜猫头鹰，它们合起来是一样重的。</figcaption>
+      </figure>
+      <p>山风把松针吹得沙沙响，悬崖边那艘木头与黄铜拼成的飞艇轻轻晃动着，像一只随时准备鼓起翅膀的大甲虫。小美踏上跳板，一股暖烘烘的松木和机油香气迎面扑来。</p>
+      <p>“小美来得正好！”白发蓬松的程爷爷擦了擦手，指着配重舱中央那架大铜天平，“今晚要赶着去对岸送星光灯，可几枚老砝码都不见了。我刚才照着墙上受潮的旧清单配重，天平老是猛地翘头，你帮我瞧瞧哪里怪怪的！”</p>
+      <p>小美凑到橡木桌边一看，天平现在稳稳地平着：左盘放着 1 块沉甸甸的金琥珀压舱石，底面刻着 <strong>12 千克</strong>；右盘并排坐着 <strong>2 只一模一样的铜猫头鹰</strong>。可墙上旧纸签居然写着：“每只铜猫头鹰 12 千克”。</p>
+      <p>“咦，怪不得翘头！”小美指着右盘笑出了声，“12 千克是<strong>两只猫头鹰加在一起</strong>的总重，不是一只呀！两只一样重，把 12 千克平均分成 2 份，1 只猫头鹰是 12 ÷ 2 ＝ 6 千克才对！”</p>
+
+      <section class="widget-box" id="widget1">
+        <span class="widget-kicker">互动机关 1 · 先猜一猜，再动手试</span>
+        <p class="widget-prompt">1 块压舱石重 12 千克，能压平 2 只铜猫头鹰，2 只铜猫头鹰又能压平 3 盏星光风灯。先猜单件重，再放上天平试试看！</p>
+        <div class="svg-stage" id="svgW1"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" data-w1-mode="owls">① 称猫头鹰（1石＝2鹰）</button>
+          <button type="button" class="w-btn" data-w1-mode="lamps">② 等量替换（2鹰＝3灯）</button>
+        </div>
+        <div class="w-btn-row" id="w1GuessRow"></div>
+        <div class="w-status" id="w1Status">先选上方一种称法，再点击猜测单件质量，看看天平横梁会不会稳稳归平。</div>
+      </section>
+
+      <figure class="story-fig">
+        <img src="images/02b-ch1-lamps.webp" width="1200" height="675" loading="lazy" decoding="async" alt="铜天平再次稳稳平着：左盘坐着2只青铜猫头鹰，右盘摆着3盏发光的五角星玻璃风灯，金琥珀压舱石放在桌面上，小美拿着笔记露出恍然大悟的笑容" data-zoom="1" />
+        <figcaption>2 只铜猫头鹰换成 3 盏星光风灯，右盘总重仍然是 12 千克。</figcaption>
+      </figure>
+      <p>程爷爷又把压舱石搬到桌上，换上 <strong>3 盏星光风灯</strong>放到右盘，天平居然和左盘的 2 只铜猫头鹰稳稳平齐。小美盯着天平眨了眨眼：“2 只猫头鹰合起来重 12 千克，这 3 盏风灯既然和它们一样重，合起来当然也是 12 千克！那么 1 盏星光风灯就是 12 ÷ 3 ＝ 4 千克！”</p>
+      <div class="insight-box">大白话发现：天平一平，两边总重就悄悄牵上手了——先盯住“一堆合起来共多重”，再按个数平均分，单件重量才不会算大。</div>
+    </article>
+
+    <article class="story-card" id="ch2">
+      <span class="chap-pill">第 2 / 4 章</span>
+      <h2>谁躲在标尺最底下</h2>
+      <figure class="story-fig">
+        <img src="images/03-ch2-valves.webp" width="1200" height="675" loading="lazy" decoding="async" alt="玻璃穹顶气囊舱里，木桌上并排摆着三只大小相同的黄铜气囊阀球，分别刻着云朵、月牙和风铃，一旁立着空着的木刻度柱，小美拿着三枚木挂牌思考" data-zoom="1" />
+        <figcaption>三只气囊阀并排摆着看不出轻重，必须靠两句线索找出最轻的那一只。</figcaption>
+      </figure>
+      <p>配重舱传出“咔哒”一声，通往顶层玻璃穹顶的小梯子降了下来。这里并排摆着三只圆滚滚的黄铜气囊阀，表面分别刻着<strong>云朵、月牙、风铃</strong>。</p>
+      <p>启动规程要求先拧开<strong>最轻</strong>的一只气囊阀。可三只阀球个头一样大，贴在旁边的铜牌只留了两句话：<strong>“风铃囊比云朵囊重 9 千克；月牙囊比风铃囊轻 5 千克。”</strong></p>
+      <p>小美刚读完第二句，差点顺口念出“月牙囊”——可话到嘴边她突然停住了：“咦，月牙囊只是比风铃囊轻，又没说比云朵囊轻呀！光看句子里有‘轻’字，最容易上当！”</p>
+      <p>她顺手抓起三枚木挂牌，朝旁边那根刻满格子的木标尺走去：“把它们全挂到同一根尺子上，高矮轻重一眼就能见分晓！”</p>
+
+      <section class="widget-box" id="widget2">
+        <span class="widget-kicker">互动机关 2 · 先猜一猜，再动手试</span>
+        <p class="widget-prompt">风铃囊比云朵囊重 9 千克，月牙囊比风铃囊轻 5 千克。先猜猜谁最轻，再按步骤把三张牌挂上同一根重量标尺！</p>
+        <div class="svg-stage" id="svgW2"></div>
+        <div class="w-btn-row" id="w2GuessRow">
+          <button type="button" class="w-btn" data-w2-guess="wind">我猜：风铃囊最轻</button>
+          <button type="button" class="w-btn" data-w2-guess="crescent">我猜：月牙囊最轻</button>
+          <button type="button" class="w-btn" data-w2-guess="cloud">我猜：云朵囊最轻</button>
+        </div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" id="w2Step1">① 先放云朵囊（基准 0）</button>
+          <button type="button" class="w-btn" id="w2Step2" disabled>② 往右 9 格放风铃囊（+9）</button>
+          <button type="button" class="w-btn" id="w2Step3" disabled>③ 从风铃往左 5 格放月牙囊</button>
+          <button type="button" class="w-btn" id="w2Reset">重置标尺</button>
+        </div>
+        <div class="w-status" id="w2Status">先点一个直觉猜测，再按 ①→②→③ 把三只气囊请到同一根标尺上比一比。</div>
+      </section>
+
+      <figure class="story-fig">
+        <img src="images/03b-ch2-ruler.webp" width="1200" height="675" loading="lazy" decoding="async" alt="玻璃穹顶舱的木标尺上，从下到上整齐挂着云朵、月牙、风铃三枚木牌，最底下的云朵黄铜阀门亮起柔和的翠绿光芒，小美开心笑着" data-zoom="1" />
+        <figcaption>把三只气囊挂上同一根标尺后，云朵囊稳稳排在最底下，拧开后立刻亮起绿光。</figcaption>
+      </figure>
+      <p>云朵囊钉在 0 格，风铃囊向右跨了 9 格，月牙囊再从风铃囊往回退 5 格——9 － 5 ＝ 4，它还比云朵囊多出 4 千克呢！三只气囊从轻到重清清楚楚排开：<strong>云朵囊 ＜ 月牙囊 ＜ 风铃囊</strong>。小美一把拧开云朵阀，翠绿的柔光顺着铜管流进了气囊。</p>
+      <div class="insight-box">大白话发现：遇到“谁比谁重、又比谁轻”绕圈子时，别只盯着“轻”字猜，把三个人或三件东西站到同一根标尺上，往前加几格、往回退几格，谁垫底一目了然。</div>
+    </article>
+
+    <article class="story-card" id="ch3">
+      <span class="chap-pill">第 3 / 4 章</span>
+      <h2>被风刮掉的小括号</h2>
+      <figure class="story-fig">
+        <img src="images/04-ch3-lock.webp" width="1200" height="675" loading="lazy" decoding="async" alt="飞艇驾驶台旁开着圆舷窗，一张缺了边角的纸条在风里飘动，台面上的黄铜双环齿轮锁卡得歪斜，小美举着放大镜仔细端详" data-zoom="1" />
+        <figcaption>驾驶台的两环密码锁死死卡住，原来是旧密码条上的小括号被山风刮掉了。</figcaption>
+      </figure>
+      <p>走进驾驶台，敞开的圆舷窗灌进一阵山风，一张泛黄的密码纸条正贴着木台打转。控制盘上的黄铜双环锁发出“咯噔、咯噔”的闷响，怎么推也推不动。</p>
+      <p>小美先看外圈第一环，上面刻着：<strong>6 × (□ ＋ 3) ＝ 48</strong>。她伸出手指，把括号里的 <code>(□ ＋ 3)</code> 轻轻捂住：“先把括号当成扣着铜盖子的一整块！6 乘这个盖子等于 48，那盖子底下一定是 48 ÷ 6 ＝ 8。再揭开盖子，□ ＋ 3 ＝ 8，□ 就是 8 － 3 ＝ 5！”外环“嗒”地一声转正了。</p>
+      <p>可内圈第二环更棘手。纸条上本来写着 <strong>(48 ＋ □) ÷ 3</strong>，偏偏小括号被风吹得没了影儿！自动齿轮只能按没有括号的顺序，算成了 <strong>48 ＋ □ ÷ 3 ＝ 52</strong>，结果密码报错，直接把推进杆锁死了。</p>
+      <p>“先别急着猜答案，顺着齿轮算错的路倒走回去，就能把藏起来的 □ 揪出来！”小美在掌心比划着，“没括号时得先算除法，48 加上一坨东西等于 52，那 <code>□ ÷ 3</code> 就等于 52 － 48 ＝ 4，所以 □ ＝ 4 × 3 ＝ 12！”</p>
+
+      <section class="widget-box" id="widget3">
+        <span class="widget-kicker">互动机关 3 · 先猜一猜，再动手试</span>
+        <p class="widget-prompt">先猜猜“揪出 □ ＝ 12 后，密码锁是不是就填 12？”，再切换两道铜环一步步倒推解锁！</p>
+        <div class="svg-stage" id="svgW3"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" data-w3-ring="1">外环：6 × (□ ＋ 3) ＝ 48</button>
+          <button type="button" class="w-btn" data-w3-ring="2">内环：修补 (48 ＋ □) ÷ 3</button>
+        </div>
+        <div class="w-btn-row" id="w3StepRow"></div>
+        <div class="w-status" id="w3Status">选一道铜环，按步骤体验“先打包整体”和“错算倒推两步走”。</div>
+      </section>
+
+      <figure class="story-fig">
+        <img src="images/04b-ch3-gears.webp" width="1200" height="675" loading="lazy" decoding="async" alt="黄铜双环齿轮锁齐刷刷对齐并绽放金绿光芒，旁边的推进拉杆解锁竖起，圆窗外的木质螺旋桨开始柔和转动，小美笑逐颜开" data-zoom="1" />
+        <figcaption>把 12 放回带括号的原式，算出真密码 20，螺旋桨终于呼呼转了起来！</figcaption>
+      </figure>
+      <p>程爷爷刚要拨下 12，小美赶紧拦住他：“等等！12 只是空框 □ 里的数，还不是正确密码呢！我们得把 12 放回带小括号的原式再算一遍：(48 ＋ 12) ÷ 3 ＝ 60 ÷ 3 ＝ <strong>20</strong>！”</p>
+      <p>拨盘刚转到 20，金绿色的柔光瞬间点亮整座驾驶台，舷窗外的木质螺旋桨呼呼转起了温柔的风圈。</p>
+      <div class="insight-box">大白话发现：漏括号算错的题要走稳两步——第一步顺着“错式”倒推出空框 □，第二步千万别停步，把 □ 放回带括号的原式，才能算出真正的得数。</div>
+    </article>
+
+    <article class="story-card" id="ch4">
+      <span class="chap-pill">第 4 / 4 章</span>
+      <h2>送完信鸽以后的暗舱</h2>
+      <figure class="story-fig">
+        <img src="images/05-ch4-pigeons.webp" width="1200" height="675" loading="lazy" decoding="async" alt="星砂货舱里摆着左右两只带玻璃窗的木箱，左箱底部只剩6颗发光的蓝星砂球，右箱里的星砂球明显多出四倍，几只发条信鸽正衔着小布袋飞出天窗，小美蹲在箱前观察" data-zoom="1" />
+        <figcaption>发条信鸽飞走后，左箱只剩少少一小撮，右箱剩下的正好是左箱的 4 倍。</figcaption>
+      </figure>
+      <p>螺旋桨转稳了，只剩起飞前最后一步——往航海日志里补填星砂舱的原始装货数。可发条信鸽早就趁刚才修锁的工夫，从左右两只星砂箱里各衔走了一批发光的蓝星砂球，正扑棱棱朝对岸飞去。</p>
+      <p>小美翻开舱门边的登记卡，上面只写着三行字：<strong>出发前，左箱和右箱装的星砂球一样多；刚才左箱送走了 25 颗，右箱送走了 7 颗；现在右箱剩下的颗数，正好是左箱剩下的 4 倍。</strong></p>
+      <p>“两只箱子锁上了盖子，不好一颗颗翻出来数。”程爷爷笑着把粉笔递给小美，“能不能直接算出来，出发前每只箱子里原本装了多少颗？”</p>
+      <p>小美盯着玻璃窗想了想，眼睛一亮：“原来两箱一样多，左箱送走 25 颗，右箱只送走 7 颗——左箱<strong>多送走了 25 － 7 ＝ 18 颗</strong>，那反过来，右箱就比左箱<strong>多剩下 18 颗</strong>！”</p>
+
+      <section class="widget-box" id="widget4">
+        <span class="widget-kicker">互动机关 4 · 先猜一猜，再动手试</span>
+        <p class="widget-prompt">右箱剩下的星砂球是左箱的 4 倍，又比左箱多剩 18 颗。先猜猜多出来的 18 颗对应几份，再一步步拉出线段图验证！</p>
+        <div class="svg-stage" id="svgW4"></div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" id="w4Step1">① 出发前：两箱同样多</button>
+          <button type="button" class="w-btn" id="w4Step2" disabled>② 各自送走：差出 18 颗</button>
+          <button type="button" class="w-btn" id="w4Step3" disabled>③ 看倍数：多出 3 份</button>
+          <button type="button" class="w-btn" id="w4Step4" disabled>④ 还原原来各 31 颗</button>
+          <button type="button" class="w-btn" id="w4Reset">重看一遍</button>
+        </div>
+        <div class="w-status" id="w4Status">按 ①→②→③→④ 逐步展开线段图，看看“多送走的”怎么变成“多剩下的”。</div>
+      </section>
+
+      <figure class="story-fig">
+        <img src="images/05b-ch4-flight.webp" width="1200" height="675" loading="lazy" decoding="async" alt="繁星闪烁的暮色云海之上，黄铜木质飞艇亮着温暖的琥珀舷窗平稳滑行，小美站在船尾露天木甲板上迎着微风挥手微笑" data-zoom="1" />
+        <figcaption>填好 31 颗的原始装货数，云海飞艇稳稳离岸，迎着漫天星光平稳启航！</figcaption>
+      </figure>
+      <p>小美在木板上刷刷画出两段对齐的线条：“把左箱剩下的看成 <strong>1 份</strong>，右箱剩下的就是 <strong>4 份</strong>，右箱多出来 4 － 1 ＝ <strong>3 份</strong>！这 3 份正好就是多剩下的 18 颗，所以 1 份就是 18 ÷ 3 ＝ <strong>6 颗</strong>——数数左箱玻璃窗里，真的正好 6 颗！”</p>
+      <p>“再把左箱送走的 25 颗加回来，6 ＋ 25 ＝ <strong>31 颗</strong>！顺手验一验右箱：31 － 7 ＝ 24 颗，24 正好是 6 的 4 倍，分毫不差！”</p>
+      <p>最后一道铜栓清脆落位。云海飞艇轻轻一跃，离开山脊木栈桥，迎着漫天星光平稳滑进了金黄色的云海。</p>
+      <div class="insight-box">大白话发现：原来同样多的两份东西，谁送出去得多，剩下的就少——多送出去的差额，正好等于另一边多剩下的几份，先算 1 份，再加回送走的就能还原原来。</div>
+    </article>
+
+    <section class="story-card">
+      <h2>飞艇航行日志 · 四把隐形砝码</h2>
+      <div class="summary-grid">
+        <div class="sum-chip"><strong>① 天平代换看总重</strong>1 石(12kg)＝2 鹰＝3 灯，先把“一堆总重”传过去，再按个数平均分：1 鹰 6kg，1 灯 4kg。</div>
+        <div class="sum-chip"><strong>② 比轻重站同一根尺</strong>云朵 0、风铃 +9、月牙 9－5＝+4，别只看句里的“轻”字，画出标尺才不会排反。</div>
+        <div class="sum-chip"><strong>③ 错算括号走稳两步</strong>先把括号打包倒推 □，漏括号错算时先按错式求 □＝12，再放回原式算真答案 20。</div>
+        <div class="sum-chip"><strong>④ 同样多送出看差额</strong>左送 25、右送 7，右多剩 18 颗占 4－1＝3 份，1 份 6 颗，原来各 6＋25＝31 颗。</div>
+      </div>
+
+      <details class="chat-card">
+        <summary>读完聊一句（点开看看饭桌小问题）</summary>
+        <p>回家和爸爸妈妈玩个脑筋急转弯：如果哥哥和妹妹原本零花钱一样多，哥哥买文具花了 15 元，妹妹买贴纸花了 3 元，现在妹妹剩下的钱正好是哥哥剩下的 3 倍，你能不靠翻钱包，倒推出两人原来各有几元吗？</p>
+      </details>
+
+      <div class="end-cta">
+        <div>
+          <h3>四道起飞机关全解锁！</h3>
+          <p>去挑战 8 道配套小练习（含换新数迁移与 2 道近期错题复训），看看自己能不能一次通关。</p>
+        </div>
+        <a class="cta-link" href="../airship-scale-lianxi/">去挑战配套练习（8 题） →</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="关闭大图">×</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="../common/nav.js"></script>
+  <script src="story.js"></script>
+</body>
+</html>

@@ -5,12 +5,13 @@
 机器可读：[stories.json](stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）  
 已占用的 id：[reserved-slugs.json](reserved-slugs.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/reserved-slugs.json)）
 
-当前目录共 126 条：故事 62 篇，练习 64 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
+当前目录共 128 条：故事 63 篇，练习 65 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
 
 ## 故事
 
 | id | 日期 | 标题 | 主题（防重复时先看这列） | 页面 |
 |---|---|---|---|---|
+| `airship-scale` | 2026-12-25 | 飞艇舱里的隐形砝码 | 奇幻小机关/解谜。9 岁三年级精简篇幅（1824 字、9 图 4 互动）：天平等量替换先传总重再平均分（1 石 12kg＝2 鹰＝3 灯 → 1 鹰 6kg、1 灯 4kg）、比较关系传递画在同一根标尺（云朵 0、风铃 +9、月牙 +4 → 云朵最轻）、括号整体打包逆推 `6×(□+3)=48` 与漏括号错算两步倒推（`48+□÷3=52` 推 `□=12` 再算 `(48+12)÷3=20`）、同样多送出不同数量后成 4 倍的差倍线段图（左送 25、右送 7、差 18 占 3 份 → 原来各 31 颗），覆盖 `M-20261028-182/181`、`M-20261014-098`、`M-20261017-122`、`M-20261004-061`，练习末尾复训近期分数与退位减（`M-20261224-427/428/429`、`M-20261220-402`）。 | [airship-scale/](https://qinkaibao.github.io/shuxue-kejian/airship-scale/) |
 | `amber-tide` | 2026-12-24 | 琥珀灯塔的潮汐尺 | 动物与自然探险。9 岁三年级精简篇幅（1433 字、9 图 4 互动）：审清涂色部分 `5/8` 与未涂色 `3/8`（24 厘米纸条涂色长 15 厘米）、求整体 `3/4` 乘分子（12 颗得 9 颗）、`1－( )＜4/10` 逆向不等式填 `7/10`～`1`、同分母加减 `3/7+3/7=6/7` 与 `6/8-3/8=3/8`、两位数退位减十位先减 1（`61-48=13`、`70-19=51`）、`70×20=1400` 补两个 0 及乘法回头验 `12÷6×3=6` 与 `25÷5=5`，覆盖 `M-20261223-419`～`423`、`M-20261224-424`～`431`。 | [amber-tide/](https://qinkaibao.github.io/shuxue-kejian/amber-tide/) |
 | `citrus-clock` | 2026-12-22 | 蜜橘烘焙坊的九点半钟 | 温暖日常与手作探秘。9 岁三年级精简篇幅（1943 字、9 图 4 互动）：整体的几分之几份数与个数辨析（12 块派分 4 份每份 `1/4` 有 3 块、3 份 `3/4` 有 9 块；20 根橘皮条分 10 份每份 `1/10`、分 5 份每份 `1/5`）、按 `3/5` 圈数与总数不同导致 `3/4` 个数不同、正方形不等大块补对角线求 `3/8` 与 `5/8`、9 时 30 分挂钟时针过 9 半格成钝角、汉字“中”12 个直角与两线相交 4 角，覆盖 `M-20261222-405`～`418`、`M-20261208-316`。 | [citrus-clock/](https://qinkaibao.github.io/shuxue-kejian/citrus-clock/) |
 | `kite-club` | 2026-12-20 | 风筝社的折线尺 | 校园日常与好友协作。9 岁三年级精简篇幅（1696 字、9 图 4 互动）：连续对折两次分 4 段与米分米换算（`2m4dm=24dm`、`24÷4=6dm`）、倍数找准基准量求差（`9×5-42=3`）、`4×25=100` 巧算 `8×25=200` 与括号先算进位拆乘 `24×(72÷8)=216`、先除后加口诀（`36+24÷6=40`）、盘秤最大量程补单位（`5千克`）及列综合算式并计算（`45-(16+9)=20`），覆盖 `M-20261220-398`～`404`。 | [kite-club/](https://qinkaibao.github.io/shuxue-kejian/kite-club/) |
@@ -78,6 +79,7 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
+| `airship-scale-lianxi` | 2026-12-25 | 飞艇舱里的隐形砝码配套练习 | 8 / airship-scale-lianxi | [airship-scale-lianxi/](https://qinkaibao.github.io/shuxue-kejian/airship-scale-lianxi/) |
 | `amber-tide-lianxi` | 2026-12-24 | 琥珀灯塔的潮汐尺配套练习 | 8 / amber-tide-lianxi | [amber-tide-lianxi/](https://qinkaibao.github.io/shuxue-kejian/amber-tide-lianxi/) |
 | `citrus-clock-lianxi` | 2026-12-22 | 蜜橘烘焙坊的九点半钟配套练习 | 8 / citrus-clock-lianxi | [citrus-clock-lianxi/](https://qinkaibao.github.io/shuxue-kejian/citrus-clock-lianxi/) |
 | `kite-club-lianxi` | 2026-12-20 | 风筝社的折线尺配套练习 | 8 / kite-club-lianxi | [kite-club-lianxi/](https://qinkaibao.github.io/shuxue-kejian/kite-club-lianxi/) |

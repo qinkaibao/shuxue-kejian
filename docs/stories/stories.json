@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 126,
-    "stories": 62,
-    "practices": 64
+    "items": 128,
+    "stories": 63,
+    "practices": 65
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "airship-scale",
+      "type": "story",
+      "title": "飞艇舱里的隐形砝码",
+      "date": "2026-12-25",
+      "path": "airship-scale/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/airship-scale/",
+      "desc": "黄昏山脊的云海飞艇：跟小美和程爷爷用铜盘天平等量替换算出猫头鹰与星光灯单重、把三只气囊挂上同一根标尺找出最轻的云朵囊、走稳两步破解被风刮掉括号的双环密码锁，再画差倍线段图还原送出信鸽前每箱 31 颗星砂球。",
+      "theme": "天平等量替换先找总重再平均分（12kg＝2鹰＝3灯）、比较关系传递画在同一根标尺上（云朵0、风铃+9、月牙+4）、括号整体打包逆推6×(□+3)=48与漏括号错算两步倒推(48+□)÷3、原来同样多送出不同数量后成4倍的差倍线段图（左送25、右送7、原来各31颗），及练习末尾近期分数与退位减复训回访。",
+      "used_slug": "airship-scale"
+    },
+    {
+      "id": "airship-scale-lianxi",
+      "type": "practice",
+      "title": "飞艇舱里的隐形砝码配套练习",
+      "date": "2026-12-25",
+      "path": "airship-scale-lianxi/",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/airship-scale-lianxi/",
+      "desc": "八题：18千克大鹅天平等量替换求母鸡重、三人身高标尺传递比矮、7×(□+4)=63整体逆推、(60+□)÷5漏括号错算两步倒推、四选二概念辨析多选、红蓝贴纸盒撤图差倍迁移，及两道近期分数与综合退位减复训回访（单按钮提交并接入成绩单）。",
+      "total": 8,
+      "reportId": "airship-scale-lianxi"
+    },
     {
       "id": "amber-tide",
       "type": "story",
