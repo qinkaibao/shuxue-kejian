@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-25",
+  "generated": "2026-12-27",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 128,
-    "stories": 63,
-    "practices": 65
+    "items": 130,
+    "stories": 64,
+    "practices": 66
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "quilt-mice",
+      "type": "story",
+      "title": "被窝里还有谁？",
+      "date": "2026-12-27",
+      "path": "quilt-mice/",
+      "desc": "演被子的弟弟不干了。小美把同一排纸老鼠又送上了台。这一回，谁会答应他？",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/quilt-mice/",
+      "theme": "鞋盒影子戏。让同一排纸偶演两拨客人，用两色纽扣辨认等量进出和两次增加，比较 8＋5－8－5 与 8＋5－8＋5。",
+      "used_slug": "quilt-mice"
+    },
+    {
+      "id": "quilt-mice-lianxi",
+      "type": "practice",
+      "title": "被窝里还有谁？配套练习",
+      "date": "2026-12-27",
+      "path": "quilt-mice-lianxi/",
+      "desc": "六道小题，掀开被子看谁进谁出，再到戏票盒、书架和湖边试试。",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/quilt-mice-lianxi/",
+      "total": 6,
+      "reportId": "quilt-mice-lianxi"
+    },
     {
       "id": "airship-scale",
       "type": "story",

@@ -1,0 +1,138 @@
+:root {
+  color-scheme: light;
+  --night: #252d48;
+  --ink: #272433;
+  --paper: #fff9ed;
+  --red: #9e3425;
+  --subtle: #625449;
+  --seam: #dec59d;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, serif;
+  --sans: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  color:var(--ink);
+  background:var(--paper);
+  font:18px/1.9 var(--sans);
+}
+main {width:min(100%, 860px); padding:0 18px 54px; margin:auto}
+.cover {text-align:center}
+h1, h2 {color:var(--night); font-family:var(--serif); line-height:1.4; text-wrap:balance}
+h1 {font-size:clamp(32px, 6.4vw, 46px); margin: .62em 0; letter-spacing:.045em}
+.cover img {display:block; width:100%; height:auto; border-radius:16px}
+.chapter, .turn-page, .practice main {max-width:690px; margin:0 auto}
+.chapter {padding:1.6em 0 .8em; font:clamp(19px, 2.7vw, 21px)/1.92 var(--serif)}
+.chapter + .chapter, .exercise {border-top:2px dashed var(--seam)}
+h2 {font-size:1.32em; margin:0 0 .72em; color:var(--red)}
+p {margin:.7em 0; overflow-wrap:anywhere}
+blockquote {
+  width:fit-content;
+  margin:1em auto;
+  padding:.5em 1.6em;
+  border:1px dashed #bb7446;
+  background:#fae5be;
+  font:bold 1.18em/1.55 KaiTi, "Kaiti SC", var(--serif);
+  color:var(--red);
+  transform:rotate(-2deg)
+}
+.insight-box {padding:.65em .9em; border-left:4px solid #dc9b3a; border-radius:4px 12px 12px 4px; background:#fff0d3}
+.sum {font:700 clamp(18px,4.9vw,23px)/1.6 var(--sans); text-align:center; color:var(--night)}
+.sum strong {color:var(--red); border-bottom:3px solid #e6a940}
+figure {margin:1.4em auto; font:17px/1.7 var(--sans); color:var(--subtle)}
+figcaption {text-align:center; max-width:430px; margin:0 auto 12px; text-wrap:pretty}
+.stage {max-width:430px; margin:14px auto; font:16px/1.55 var(--sans)}
+.stage-art svg {display:block; width:100%; height:auto}
+.scenes, .choices, .controls, .cue {display:flex; gap:8px; margin-top:12px; align-items:center}
+.scenes button, .choices button {flex:1; padding:7px 3px; line-height:1.5}
+.cue {justify-content:space-between; min-height:44px}
+.cue span {color:var(--subtle)}
+.cue .lift {flex:none; border:1px dashed var(--red); font-size:15px; color:var(--red)}
+a {color:var(--red); text-underline-offset:4px}
+main button, .primary, input {
+  border-radius:10px;
+  border:1px solid #b9a589;
+  font:600 17px/1.5 var(--sans);
+  padding:9px 16px;
+  background:#fffefa;
+  color:var(--night);
+  min-height:46px;
+  cursor:pointer;
+  touch-action:manipulation;
+}
+main button[aria-pressed=true] {background:var(--night); color:#fff; border-color:var(--night); box-shadow:inset 0 -4px #e9ae50}
+main button:disabled {cursor:default}
+main button.primary:disabled {background:#496c60; border-color:#496c60}
+.primary {display:inline-block; color:white; background:var(--red); border-color:var(--red); text-decoration:none}
+:focus-visible {outline:3px solid #15799a; outline-offset:3px}
+.turn-page {text-align:center; margin-top:24px}
+.turn-page a {font-size:19px; padding:12px 26px}
+[hidden] {display:none!important}
+.practice h1 {font-size:clamp(26px, 5vw, 35px); margin:1em 0 .25em}
+.practice .intro {color:var(--subtle); font-size:16px; margin-bottom:26px}
+.exercise {padding:24px 0 28px}
+.exercise h2 {font-size:22px; margin-bottom:8px}
+.exercise p {margin:.45em 0}
+.exercise.done h2, .done .fb {color:#276046}
+.exercise .choices {display:grid; grid-template-columns:repeat(auto-fit,minmax(84px,1fr))}
+.exercise .choices button {font-size:17px; padding:10px 4px}
+.exercise label {display:block; margin:14px 0}
+.exercise input {width:5em; max-width:45%; font-size:20px; margin:0 .35em; cursor:text; text-align:center; padding:6px}
+.exercise input:disabled {opacity:1; color:#21593e}
+.exercise .fb {font-size:17px; font-weight:bold}
+.exercise:not(.done) .fb {color:#843624}
+.exercise details {margin-top:12px; padding:10px 18px; background:#ffefd2; border-radius:10px; font-size:17px}
+.exercise summary {cursor:pointer; font-weight:bold}
+.exercise .controls button:disabled:not(.primary) {display:none}
+body .site-nav .sn-row {flex-wrap:wrap; overflow:visible; row-gap:6px}
+@media (max-width:560px) {
+  main {padding-inline:15px}
+  .chapter {font-family:var(--sans); line-height:1.86; padding-top:1.35em}
+  .scenes {gap:5px}
+  .scenes button {font-size:16px}
+  .site-nav .sn-row .sn-btn {font-size:13px; padding:0 6px}
+  .site-nav .sn-row {gap:4px; padding-inline:5px}
+  .site-nav .sn-row .sn-prog {font-size:13px}
+  .cover img {border-radius:10px}
+}
+@media (max-width:359px) {
+  main {padding-inline:12px}
+  .scenes button {font-size:14px}
+  .site-nav .sn-row .sn-btn {padding:0 4px; font-size:12px}
+  .site-nav .sn-row {padding-inline:3px; gap:3px}
+  .cue {font-size:15px}
+}
+@media print {
+  body, body.has-site-nav {padding:0!important; background:white; font-size:12pt}
+  .site-nav, .sn-reading, .turn-page, .scenes, .cue, .controls, .exercise details, .exercise .fb {display:none!important}
+  .chapter {font-size:12pt}
+  .stage {max-width:240px}
+  .exercise, figure {break-inside:avoid}
+  h2 {break-after:avoid}
+  .exercise .choices button[aria-pressed] {background:white; color:#111; box-shadow:none; border-color:#aaa}
+  .exercise input {color:transparent!important; -webkit-text-fill-color:transparent}
+  .practice .stage {display:none}
+}
+.scene {display:block; width:100%; height:auto; margin:1em auto; border-radius:12px}
+.book-bar {display:flex; position:sticky; z-index:5; top:var(--sn-h,0px); align-items:center; justify-content:space-between; background:var(--paper); padding:5px 0; border-bottom:1px solid var(--seam)}
+.chapters {display:flex; gap:2px}
+.chapters a {color:var(--night); display:grid; place-items:center; font-weight:bold; text-decoration:none; width:44px; min-height:44px; border-radius:9px}
+.chapters a[aria-current] {color:white; background:var(--red)}
+.book-bar button {font-size:16px; padding:5px 10px; min-height:44px}
+body .chapter, body.has-site-nav .chapter h2, .chapter h2 {scroll-margin-top:calc(var(--sn-h, 46px) + 96px)}
+body .q-card, body.has-site-nav .q-card h2 {scroll-margin-top:calc(var(--sn-h, 48px) + 12px)}
+figcaption b {display:block; color:var(--red); font-size:1.1em; margin-bottom:4px}
+body.large-text .chapter, body.large-text .sum {font-size:25px}
+.large-text figcaption, .large-text .stage, .large-text .exercise p, .large-text .intro {font-size:21px}
+.large-text .scenes button {font-size:18px}
+@media (max-width:399px) {
+  .large-text .scenes:has(button:nth-child(4)) {display:grid; grid-template-columns:1fr 1fr}
+  .large-text .cue {flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:no-preference) {
+  .turned g:first-of-type {animation:tumble .42s ease-out}
+  @keyframes tumble {from {transform:rotate(0)} 55% {transform:rotate(22deg)} to {transform:rotate(-15deg)}}
+}
+@media print {.book-bar {display:none}}
+.report-actions {display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin:1em 0}
+@media print {.report-actions{display:none}}
