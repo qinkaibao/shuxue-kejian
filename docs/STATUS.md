@@ -1,6 +1,12 @@
 # 项目状态与协作记录
 
-这是三年级数学故事与配套练习站。根目录的 [AGENTS.md](../AGENTS.md) 是给后续作者的工作入口；[创作包](START.md) 说明怎样选题、重算、写作和预览；[勘误状态](errata-status.md) 只跟踪已有作品的勘误。
+这是三年级数学故事与配套练习站。根目录的 [AGENTS.md](../AGENTS.md) 与 [CLAUDE.md](../CLAUDE.md) 是给所有后续模型与维护者的统一工作入口；[创作包](START.md) 说明怎样选题、重算、写作和预览；[勘误状态](errata-status.md) 只跟踪已有作品的勘误。
+
+## 2026-12-26 · 清理远端历史残留分支并统一跨模型维护与写作文档
+
+核对远端仓库全部 19 个分支与历史 PR 状态：确认除 `main` 外的 18 个历史分支（含 2 个已被后续提交覆盖的过期未关 PR #29、#30，4 个已进入 `main` 的近期发布/修复分支，以及 12 个早期已 Squash 合并的 `cursor/*` 分支）均无任何未合入有效代码。经确认后关闭 PR #29、#30 并删除 18 个无用远端分支，仓库仅保留干净的 `main` 主干。
+
+针对跨工具/持久化云环境易读到旧快照及文档间新旧口径不一致的问题，全面对齐跨模型入口文档（未改动任何业务页面与 `common/*.js`）：（1）升级根目录 [AGENTS.md](../AGENTS.md) 并新增 [CLAUDE.md](../CLAUDE.md) 桥接入口，将「开工第 0 步：`git fetch origin` 核对并对齐最新 `origin/main`」设为强制前置步骤，并补齐备查的全站五大模块架构地图、三大共用底座职责与不可改名的历史 `localStorage` 存储键清单；（2）同步更新 [START.md](START.md)、[site-conventions.md](site-conventions.md)、[README.md](README.md) 与 [MANIFEST.md](MANIFEST.md)，消除旧版“2400–3200 字 / 6 图样板 / 两错展开”残留表述，统一对齐 2026-12-16 现行标准（正文 1500–2000 字、9 张 `1200×675` WebP 封面优先加载其余懒加载、4 个互动 SVG 机关、单按钮「提交答案」与连错 3 次默认收起折叠提示），并将首选参考样板指向 `airship-scale/` 与 `amber-tide/`。已跑通 `node tests/cloud-sync.test.cjs` 34/34 项全站回归。下次协作观察：不同模型（Codex / Claude / Cursor / Antigravity）冷启动时能否自动先对齐 `origin/main` 并按 9 图 4 机关 + 单按钮标准一次交付达标。
 
 ## 2026-12-25 · 上线《飞艇舱里的隐形砝码》绘本故事与 8 道配套练习
 

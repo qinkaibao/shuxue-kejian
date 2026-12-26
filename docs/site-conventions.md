@@ -5,28 +5,39 @@
 
 ---
 
+## 0. 开工前先对齐 `origin/main`
+
+在复用的云环境或旧本地分支上开始任何读写前，先运行 `git fetch origin --prune && git status -sb` 并确认当前分支包含最新 `origin/main`，切勿在落后的旧分支副本上读取规则或修改目录索引。
+
+---
+
 ## 1. 先读真实样板，不凭摘要猜接口
 
 `common/nav.js`、`common/report.js`、`common/play.js` 是全站共用底座，**没有明确要求时严禁修改**。
 
-**写新页面胶水代码前，禁止凭记忆或简写摘要猜接口签名**；必须先对照真实源码与最新通过全站回归的样板，做到**只换内容不改底座**（固定复用导航、进度同步、成绩单挂载与恢复、云端事件监听、全角数字校验骨架，只替换正文、插画、题目数据与局部机关逻辑）：
+**写新页面胶水代码前，禁止凭记忆或简写摘要猜接口签名**；必须先对照真实源码与最新通过全站回归的 **9 图 4 机关 + 单按钮提交** 现行样板，做到**只换内容不改底座**（固定复用导航、进度同步、成绩单挂载与恢复、云端事件监听、全角数字校验骨架，只替换正文、插画、题目数据与局部机关逻辑）：
 
 | 角色 | 仓库路径 | raw 直读地址 |
 |---|---|---|
 | 顶栏与已读底座 | `common/nav.js` | https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/common/nav.js |
 | 成绩单与云同步底座 | `common/report.js` | https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/common/report.js |
-| 绘本样板（全文滚动） | `origami-lamp/index.html`、`origami-lamp/story.js`、`origami-lamp/style.css` | https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/origami-lamp/story.js |
-| 绘本样板（翻页模式） | `snow-relay/story.js`、`snow-relay/style.css`（另见 `star-clock/story.js`） | https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/snow-relay/story.js |
-| 练习样板（单选/填数/分步） | `origami-lamp-lianxi/practice.js` | https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/origami-lamp-lianxi/practice.js |
-| 练习样板（多步/涂格/扩展状态） | `otter-trail-lianxi/practice.js` | https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/otter-trail-lianxi/practice.js |
+| **现行绘本首选样板（9 图 4 机关·全文滚动）** | `airship-scale/index.html`、`airship-scale/story.js`、`airship-scale/style.css`（另见 `amber-tide/`） | https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/airship-scale/story.js |
+| **现行练习首选样板（单按钮 + 连错 3 次折叠提示）** | `airship-scale-lianxi/practice.js`、`questions.js`（另见 `amber-tide-lianxi/`） | https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/airship-scale-lianxi/practice.js |
+| 专项参考：翻页模式（`paged-mode`） | `snow-relay/story.js`、`snow-relay/style.css`（注：早期 5 图篇，仅参考翻页导航同步） | https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/snow-relay/story.js |
+| 专项参考：多步涂格与 `updatePageExtras` | `otter-trail-lianxi/practice.js`（仅参考扩展状态持久化） | https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/otter-trail-lianxi/practice.js |
 | 全站自动化回归脚本 | `tests/cloud-sync.test.cjs` | https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/tests/cloud-sync.test.cjs |
 
 ---
 
-## 2. 故事页结构与 `SiteNav.mount` 真实契约
+## 2. 故事页结构、9 图加载属性与 `SiteNav.mount` 真实契约
 
-建议目录：`<slug>/index.html`、`style.css`、`story.js`（插画放 `<slug>/img/`）。
+建议目录：`<slug>/index.html`、`style.css`、`story.js`（插画放 `<slug>/images/` 或 `<slug>/img/`，全篇共 **9 张 `1200×675` WebP**：1 张封面 + 每章 2 张插画）。
 
+- **9 张插画 HTML 硬性约定**（参考 `airship-scale/index.html` 与 `amber-tide/index.html`）：
+  - 全部 9 张 `<img>` 必须显式写明 `width="1200" height="675"` 防止布局偏移（CLS）；
+  - **首张封面图**：加 `fetchpriority="high"`，**不加** `loading="lazy"`；
+  - **其余 8 张章节插画**：统一加 `loading="lazy" decoding="async"`。
+- **大字阅读开关**：顶栏按钮切换 `document.body.classList.toggle('large-text')` 并更新 `aria-pressed`，`style.css` 中 `body.large-text` 必须真实放大正文、导语与互动提示字号。
 - **脚本顺序**：严格先 `../common/nav.js`，再 `story.js`。
 - **`SiteNav.mount(opts)` 真实参数**：
   - `title`：故事标题（字符串）
@@ -122,7 +133,7 @@ function goToChapter(n, shouldScroll) {
 ### 全文滚动模式要点
 
 - 在 `SiteNav.mount` 传入 `progress` 回调，阈值取 `getBoundingClientRect().top <= 240`（因 `scroll-margin-top` 约 `142px`，阈值过小会导致刚跳章时慢一章）。
-- 挂载 passive `scroll` 与 `load` 监听同步 `.chap-dot.current` 高亮（完整写法见 `origami-lamp/story.js`）。
+- 挂载 passive `scroll` 与 `load` 监听同步 `.chap-dot.current` 高亮（完整写法见 `airship-scale/story.js`）。
 
 ### 互动机关避坑清单
 
@@ -138,30 +149,31 @@ function goToChapter(n, shouldScroll) {
 
 ## 3. 练习页结构与 `KejianReport` 真实契约
 
-建议目录：`<slug>-lianxi/index.html`、`questions.js`、`practice.js`（样式可用 `practice.css` 或引用 `../<slug>/style.css`）。
+建议目录：`<slug>-lianxi/index.html`、`questions.js`、`practice.js`、`practice.css`（完整样板见 `airship-scale-lianxi/` 与 `amber-tide-lianxi/`）。
 
 - **脚本顺序（严禁调换）**：`../common/report.js` → `../common/nav.js` → `questions.js` → `practice.js`。
 - **`SiteNav.mount`（练习页）**：
   - 必传 `report: true`、`reading: false`、`pageId: '<slug>-lianxi'`、`reportId: '<slug>-lianxi'`、`total: QS.length`、`dir: '../index.html'`、`progress: () => done + ' / ' + QS.length`。
   - 在 `updateProgress()` 中同时刷新 `#snProg.textContent`。
 - **题卡跳转防遮挡**：`.q-card` 必须设置 `scroll-margin-top: calc(var(--sn-h, 48px) + 12px)`，避免点击顶栏「关卡」抽屉跳题时题头被粘性导航栏遮住。
+- **单按钮与连错 3 次折叠提示（2026-12-16 现行标准）**：每题只放一个 **「提交答案」** 按钮（不放“重置本题”等冗余按钮）；答错只给一句简短重交提示，连错满 **3 次**（`misses[q.id] >= 3` 且未答对）时才显现**默认收起**的 `<details class="hint-box" id="hint-<qid>">`（`open = false`，答对后自动隐藏）。
 
 ### `KejianReport` 核心 API 真实签名（高频错点）
 
 1. **`KejianReport.mount(options)`**
    - **必须传 `{ id, name, questions, noButton?, legacySolved?, stepBased? }`**。
-   - `id` 为 `<slug>-lianxi`；`questions` 为 `[{ id, brief, tag, category? }]`。
-   - 若页底自建提交按钮（调用 `KejianReport.submit()`），可传 `noButton: true`；若省略 `noButton`，底座会自动在页底挂载「交作业」和「复习导出」。
+   - `id` 为 `<slug>-lianxi`；`questions` 为 `[{ id, brief, tag, category? }]`（建议用 `CATEGORY_MAP` 将每题映射到错题专题分类名）。
+   - 页底自建 `#submitBtn`（「交作业 · 生成成绩单」）与 `#reviewBtn`（「查看成绩单」）时，传 `noButton: true`；若省略 `noButton`，底座会自动在页底挂载按钮。
    - **严禁传 `{ reportId, total }` 代替 `{ id, questions }`**——缺少 `id` 会退回 `'page'` 键并丢失首页进度卡，缺少 `questions` 会使成绩单显示 `0 / 0 (0%)`。
 
 2. **`KejianReport.pass(qid, answer)` 与 `KejianReport.miss(qid, answer)`**
    - 判对/判错时**必须把学生实际作答字符串作为第 2 参数传入**，否则成绩单「首次错答」与 `attempts` 无法记录具体错因。
-   - **空白或非有效数字输入只提示，绝不调用 `miss()`**。数字输入框建议 `type="text" inputmode="numeric" autocomplete="off"`，配合全角数字转半角（`[０-９]`）和 `/^\d+$/` 校验。
+   - **空白或非有效数字输入只温和提示，绝不调用 `miss()`**。数字输入框建议 `type="text" inputmode="numeric" autocomplete="off"`，配合全角数字转半角（`[０-９]`）和 `/^\d+$/` 校验。
 
 3. **`KejianReport.restorePractice(config)` 与云端同步**
    - **只接受单个配置对象** `{ pageId, questions, solved, misses, mark, paint }`。
    - **严禁写成 `restorePractice(pageId, callback)`**——`common/report.js` 内部直接访问 `config.pageId` 与 `config.solved`，传字符串会直接抛出 `TypeError` 中断后续脚本绑定。
-   - 题卡 DOM ID 约定：容器 `#box-<qid>`、反馈 `#fb-<qid>`、可选两错讲解 `#ans-<qid>`（云端清零或两错恢复依赖这些 ID）。
+   - 题卡 DOM ID 约定：容器 `#box-<qid>`、反馈 `#fb-<qid>`、连错 3 次折叠提示 `#hint-<qid>`（早期旧版两错讲解页兼容 `#ans-<qid>`）。
    - 必须监听 `kejian-progress-synced` 事件，在 `event.detail && event.detail.pageId === PAGE_ID` 时重新执行 `restore()`。
 
 4. **其他常用方法**
@@ -170,13 +182,14 @@ function goToChapter(n, shouldScroll) {
    - `KejianReport.clear()`：清空本页进度并标记 `cleared`。
    - `KejianReport.updatePageExtras(extras)`：保存页面自定义交互状态（如涂格数组，随进度快照同步）。
 
-### 练习页胶水底座骨架（可直接复用）
+### 练习页胶水底座骨架（可直接复用，完整实现见 `airship-scale-lianxi/practice.js`）
 
 ```js
 var PAGE_ID = '<slug>-lianxi';
 var QS = window.<PageQuestions> || [];
 var solved = {};
 var misses = {};
+var CATEGORY_MAP = { /* q1: '看图列式与数量关系', ... */ };
 
 if (window.SiteNav && typeof window.SiteNav.mount === 'function') {
   window.SiteNav.mount({
@@ -197,9 +210,9 @@ if (window.KejianReport && typeof window.KejianReport.mount === 'function') {
   window.KejianReport.mount({
     id: PAGE_ID,
     name: '<练习标题>',
-    noButton: true, // 若不自建 #submitBtn，删去此行
+    noButton: true,
     questions: QS.map(function (q) {
-      return { id: q.id, brief: q.stem, tag: q.tag };
+      return { id: q.id, brief: q.stem, tag: q.tag, category: CATEGORY_MAP[q.id] || q.tag };
     })
   });
 }
@@ -208,6 +221,14 @@ function normNum(s) {
   return String(s == null ? '' : s).replace(/[０-９]/g, function (c) {
     return String.fromCharCode(c.charCodeAt(0) - 65248);
   }).trim();
+}
+
+function syncHint(q) {
+  var box = document.getElementById('hint-' + q.id);
+  if (!box) return;
+  var shouldShow = !solved[q.id] && Number(misses[q.id] || 0) >= 3 && !!q.hint;
+  box.classList.toggle('show', shouldShow);
+  if (!shouldShow) box.open = false;
 }
 
 function updateProgress() {
@@ -229,12 +250,28 @@ function restore() {
       paint: updateProgress
     });
   }
-  // 补齐未做对题目的复位与 misses >= 2 讲解展开
+  QS.forEach(function (q) {
+    if (!solved[q.id]) {
+      // 未做对题卡解除锁定并复位待作答状态
+      setCardLocked(q, false);
+    }
+    syncHint(q); // 恢复连错 >= 3 次时的默认收起提示入口
+  });
   updateProgress();
 }
 
 renderQuestions();
 restore();
+
+var submitBtn = document.getElementById('submitBtn');
+if (submitBtn) submitBtn.addEventListener('click', function () {
+  if (window.KejianReport) window.KejianReport.submit();
+});
+var reviewBtn = document.getElementById('reviewBtn');
+if (reviewBtn) reviewBtn.addEventListener('click', function () {
+  if (window.KejianReport) window.KejianReport.open();
+});
+
 window.addEventListener('kejian-progress-synced', function (e) {
   if (e.detail && e.detail.pageId === PAGE_ID) restore();
 });
