@@ -498,5 +498,55 @@ test('home catalog links exist and all occupied slugs are registered in reserved
   }
 });
 
+test('tapping companion practice link after reaching story end auto-records story-read receipt without false early trigger', async () => {
+  const e=environment();browserDOM(e);loadNav(e);
+  e.context.SiteNav.mount({title:'飞艇故事',reading:true,pageId:'airship-scale',dir:'../index.html'});await drain();
+  const pracLink={getAttribute:k=>k==='href'?'../airship-scale-lianxi/':null,closest(sel){return sel==='a[href]'?this:null;}};
+  e.documentEmit('click');
+  // Simulate click event with target = pracLink before scrolling to end
+  const docClickHandlers=[];
+  const e2=environment();browserDOM(e2);
+  const origAdd=e2.document.addEventListener;
+  e2.document.addEventListener=(name,fn)=>{if(name==='click')docClickHandlers.push(fn);origAdd(name,fn);};
+  loadNav(e2);
+  e2.context.SiteNav.mount({title:'飞艇故事',reading:true,pageId:'airship-scale',dir:'../index.html'});await drain();
+  assert.ok(docClickHandlers.length>=1);
+  docClickHandlers.forEach(fn=>fn({button:0,target:pracLink}));await drain();
+  assert.equal(e2.uploads.length,0,'must not auto-mark read before reaching end');
+  assert.equal(e2.read(READ+'airship-scale'),null);
+  e2.document.documentElement.scrollTop=950;e2.emit('scroll');
+  assert.equal(e2.elements.get('snRead').disabled,false);
+  docClickHandlers.forEach(fn=>fn({button:0,target:pracLink}));await drain();
+  assert.equal(e2.uploads.length,1);
+  assert.equal(e2.uploads[0].kind,'story-read');
+  assert.equal(e2.read(READ+'airship-scale').summary.read,true);
+  assert.equal(e2.read(HOME)['airship-scale'].kind,'story-read');
+  assert.equal(e2.elements.get('snRead').textContent,'已读完');
+});
+
+test('home reading room renders verified cover images, today desk, paired links and reading bookmark milestones', async () => {
+  const e=environment({
+    [READ+'airship-scale']:{pageId:'airship-scale',kind:'story-read',when:iso(baseline),summary:{read:true}},
+    [HOME]:{'airship-scale':{pageId:'airship-scale',kind:'story-read',when:iso(baseline),summary:{read:true}}},
+    [PREFIX+'airship-scale-lianxi']:store({q1:1,q2:1,q3:1,q4:1,q5:1,q6:1,q7:1,q8:1},baseline)
+  });
+  browserDOM(e);
+  for(const id of ['todayDesk','readingShelfBar','storyDeck','practiceDeck','storyCount','practiceCount','sumLine','storyMoreBtn','practiceMoreBtn']) {
+    e.elements.set(id,element());
+  }
+  const source=[...fs.readFileSync(path.join(root,'index.html'),'utf8').matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(m=>m[1]).join('\n');
+  vm.runInContext(source,e.context);
+  for(const rel of Object.values(e.context.COVER_MAP)) {
+    assert.ok(fs.existsSync(path.join(root,rel)),`missing cover image file: ${rel}`);
+  }
+  assert.match(e.elements.get('todayDesk').innerHTML,/amber-tide/);
+  assert.match(e.elements.get('readingShelfBar').innerHTML,/1 \/ \d+ 本/);
+  assert.match(e.elements.get('readingShelfBar').innerHTML,/初翻书页/);
+  assert.match(e.elements.get('storyDeck').innerHTML,/已读完 · 点亮书签 ✓/);
+  assert.match(e.elements.get('storyDeck').innerHTML,/配套练习已通关 8\/8 ✓/);
+  assert.match(e.elements.get('sumLine').textContent,/已读 1 本 · ✏️ 通关 1 套/);
+  assert.equal(e.elements.get('storyDeck').classList.contains('deck-folded'),true);
+});
+
 (async()=>{let passed=0;for(const {name,fn} of tests) {try{await fn();console.log('PASS '+name);passed++;}catch(error){console.error('FAIL '+name);console.error(error);process.exitCode=1;}}
 console.log(`${passed}/${tests.length} tests passed`);})();

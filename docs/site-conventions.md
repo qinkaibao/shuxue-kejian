@@ -287,7 +287,7 @@ window.addEventListener('kejian-progress-synced', function (e) {
   1. `docs/stories/reserved-slugs.json`：追加 `<slug>` 与 `<slug>-lianxi`。
   2. `docs/stories/INDEX.md`：更新顶部总条数；故事表与练习表首行插入新条目，**`id` 列必须用反引号包裹**（如 `` `origami-lamp` ``），否则 `tests/cloud-sync.test.cjs` 会报错。
   3. `docs/stories/stories.json`：更新 `counts` 并在 `items` 开头插入故事和练习对象。
-  4. `index.html`：在 `ITEMS` 数组开头加入故事和练习条目（保留全部旧条目）。
+  4. `index.html`：在 `ITEMS` 数组开头加入故事和练习条目（故事条目建议同时填上 `cover: '<slug>/images/01-cover.webp'` 与 `stage: '奇幻机关' | '自然探险' | '校园日常' | '生活侦探'`，首页「今日故事书桌」与绘本书架会自动展示真实封面图并归入对应题材书架；保留全部旧条目）。
   5. `docs/STATUS.md`：记录发布日期、覆盖线索、修改/验证边界和下一次试读观察点。
 - **跨模型交付包约定**（如在网盘预写后交由另一模型上线）：交付压缩包内只放 `<slug>/`、`<slug>-lianxi/` 与 `数学小故事/YYYY-MM-DD_故事版_<标题>.md`；单文件离线预览 `*-offline.html`、交付说明 `CODEX_DEPLOY_GUIDE.md`、原卷扫描、本地测试脚本均不得提交进公开仓库。
 

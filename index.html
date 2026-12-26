@@ -684,11 +684,305 @@
   @media (max-width: 759px) {
     .daily-pill { min-height: 40px; }
   }
-  #daily .section-head {
+  #daily,
+  #desk {
+    grid-column: 1 / -1;
+  }
+  #daily .section-head,
+  #desk .section-head {
     flex-wrap: wrap;
   }
-  #daily .section-head h2 {
+  #daily .section-head h2,
+  #desk .section-head h2 {
     white-space: nowrap;
+  }
+  @media (min-width: 760px) {
+    #daily .deck,
+    .desk-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 22px;
+    }
+  }
+
+  .reading-shelf-bar {
+    margin: 14px 0 0;
+    padding: 13px 14px;
+    border: 2px solid #f2d492;
+    border-radius: 18px;
+    background: #fffaf0;
+    text-align: left;
+  }
+  .reading-shelf-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px 12px;
+    font-size: 18px;
+    font-weight: 800;
+    color: #7c3a08;
+  }
+  .reading-shelf-next {
+    font-size: 16px;
+    font-weight: 700;
+    color: #74572f;
+  }
+  .reading-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 10px;
+  }
+  .r-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 11px;
+    border-radius: 999px;
+    border: 1.5px dashed #dfc48d;
+    background: #fffdf9;
+    color: #967b4f;
+    font-size: 15px;
+    font-weight: 700;
+  }
+  .r-badge.lit {
+    border-style: solid;
+    border-color: #287a3d;
+    background: #dcfce7;
+    color: #14532d;
+    box-shadow: 0 2px 0 rgba(20, 83, 45, .14);
+  }
+
+  .desk-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  @media (min-width: 760px) {
+    .desk-grid {
+      display: grid;
+    }
+  }
+  .desk-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 2.5px solid #e9b95b;
+    border-radius: 24px;
+    background: linear-gradient(180deg, #fffefb 0%, #fff7e4 100%);
+    box-shadow: 0 7px 0 #e6ba60, 0 14px 30px rgba(163, 106, 0, .12);
+  }
+  .desk-art {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: linear-gradient(135deg, #ffd166, #fb8500);
+    overflow: hidden;
+  }
+  .desk-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .desk-ribbon {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 4px 13px;
+    border-radius: 999px;
+    background: rgba(154, 52, 18, .92);
+    border: 1.5px solid rgba(255, 255, 255, .85);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 800;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .18);
+  }
+  .desk-stage-pill {
+    position: absolute;
+    bottom: 10px;
+    right: 12px;
+    padding: 3px 11px;
+    border-radius: 999px;
+    background: rgba(255, 253, 248, .92);
+    color: #5c3b09;
+    font-size: 15px;
+    font-weight: 800;
+  }
+  .desk-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 15px 17px 17px;
+  }
+  .desk-body h3 {
+    margin: 0;
+    color: var(--orange);
+    font-size: 25px;
+    line-height: 1.3;
+  }
+  .desk-body .desc {
+    margin: 8px 0 14px;
+    font-size: 19px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .desk-actions {
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .desk-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 6px 16px;
+    border-radius: 14px;
+    font-size: 18px;
+    font-weight: 800;
+    text-decoration: none;
+    touch-action: manipulation;
+  }
+  .desk-btn-story {
+    flex: 1 1 auto;
+    background: #c2410c;
+    color: #fff;
+    box-shadow: 0 3px 0 #7c2d12;
+  }
+  .desk-btn-story.is-read {
+    background: #16805d;
+    box-shadow: 0 3px 0 #0f5a41;
+  }
+  .desk-btn-prac {
+    flex: 1 1 auto;
+    background: #fff0c2;
+    border: 2px solid #e6b85c;
+    color: #6b3f05;
+    box-shadow: 0 3px 0 #dfb051;
+  }
+
+  .cover.cover-has-img {
+    aspect-ratio: 16 / 9;
+    min-height: 168px;
+    padding: 12px 14px;
+    background: #2f2418;
+  }
+  .cover-art-img {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .cover.cover-has-img::before {
+    display: none;
+  }
+  .cover.cover-has-img::after {
+    inset: 0;
+    width: auto;
+    height: auto;
+    border-radius: 0;
+    background: linear-gradient(180deg, rgba(24, 16, 6, .18) 0%, rgba(24, 16, 6, .04) 48%, rgba(24, 16, 6, .45) 100%);
+  }
+  .cover-stage {
+    align-self: flex-end;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: rgba(255, 253, 248, .9);
+    color: #5c3b09;
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 24px;
+  }
+
+  .fill.fill-read {
+    background: linear-gradient(90deg, #16805d, #22a06b);
+  }
+  .progress-read .progress-label {
+    color: #146443;
+  }
+
+  .pair-row {
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .pair-jump {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    min-height: 36px;
+    padding: 4px 13px;
+    border-radius: 999px;
+    border: 1.5px solid #e6c278;
+    background: #fff6dc;
+    color: #7c3a08;
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.3;
+    cursor: pointer;
+  }
+  .pair-jump:hover {
+    background: #ffecb8;
+  }
+  .pair-jump.pair-story {
+    border-color: #b7dfc8;
+    background: #eefbf3;
+    color: #14532d;
+  }
+
+  .deck.deck-folded > .card:nth-child(n+9) {
+    display: none;
+  }
+  .shelf-more-btn {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    margin-top: 14px;
+    padding: 10px 16px;
+    border: 2px dashed #dfb464;
+    border-radius: 18px;
+    background: #fffdf7;
+    color: #7c3a08;
+    font-size: 18px;
+    font-weight: 800;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .shelf-more-btn:hover {
+    background: #fff5db;
+  }
+
+  .stage-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 9px;
+  }
+  .stage-pill {
+    min-height: 36px;
+    padding: 3px 13px;
+    border: 1.5px solid #e5c687;
+    border-radius: 999px;
+    background: #fffef9;
+    color: #745014;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .stage-pill[aria-pressed="true"] {
+    background: #7c3a08;
+    border-color: #7c3a08;
+    color: #fff;
   }
 
 .home-submit{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:16px;line-height:1.5;color:#185b35}.home-submit strong{background:#d9f5e2;color:#14532d;border-radius:8px;padding:3px 9px;font-size:16px}.home-submit span{font-weight:600}
@@ -700,11 +994,12 @@
 </head>
 <body>
 <nav class="home-bar" aria-label="快速开始">
-  <a class="guide-btn guide-story" href="#stories">📖 读故事</a>
+  <a class="guide-btn guide-story" href="#desk">✨ 今日书桌</a>
+  <a class="guide-btn guide-story" href="#stories">📖 故事书架</a>
   <a class="guide-btn guide-practice" href="#practice">✏️ 做练习</a>
   <a class="guide-btn guide-daily" href="#daily">📅 每日一练</a>
   <button type="button" class="guide-btn guide-reload" id="reloadHome">🔄 刷新</button>
-  <p class="sum-line" id="sumLine">练习星还没点亮</p>
+  <p class="sum-line" id="sumLine">📚 正在整理书架…</p>
 </nav>
 <div id="app">
   <header class="hero">
@@ -713,37 +1008,71 @@
       <img class="hero-bg" src="assets/tangguo/hero-forest.webp?v=20261026b" alt="" width="1600" height="900" decoding="async" aria-hidden="true">
     </picture>
     <div class="hero-copy">
-      <p class="kicker"><span aria-hidden="true">🌞</span> 三年级 · 数学小书房</p>
-      <h1>数学课件总目录</h1>
-      <p class="sub">新的排在前面。点一张封面就进去。</p>
+      <p class="kicker"><span aria-hidden="true">🌞</span> 三年级 · 数学绘本小书房</p>
+      <h1>小美数学故事书房</h1>
+      <p class="sub">先翻开一本好故事，再去解开配套小机关。</p>
     </div>
   </header>
 
   <section class="guide" aria-labelledby="guideLead">
-    <p class="guide-lead" id="guideLead">先读一个小故事，再去做练习吧！</p>
+    <p class="guide-lead" id="guideLead">先读一个小故事，再顺手闯关做练习吧！</p>
+    <div class="reading-shelf-bar" id="readingShelfBar" aria-live="polite"></div>
     <p class="guide-progress" id="guideProgress" aria-live="polite">正在读练习进度…</p>
-    <div class="filter-bar" id="filterBar" role="group" aria-label="目录筛选">
+    <div class="filter-bar" id="filterBar" role="group" aria-label="进度筛选">
       <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">全部</button>
       <button type="button" class="filter-pill" data-filter="recent" aria-pressed="false">最近新篇</button>
-      <button type="button" class="filter-pill" data-filter="todo" aria-pressed="false">还没做完</button>
+      <button type="button" class="filter-pill" data-filter="todo" aria-pressed="false">还没读完 / 做完</button>
+    </div>
+    <div class="stage-bar" id="stageBar" role="group" aria-label="故事题材书架">
+      <button type="button" class="stage-pill" data-stage="all" aria-pressed="true">全部题材</button>
+      <button type="button" class="stage-pill" data-stage="奇幻机关" aria-pressed="false">🔮 奇幻机关</button>
+      <button type="button" class="stage-pill" data-stage="自然探险" aria-pressed="false">🐾 自然探险</button>
+      <button type="button" class="stage-pill" data-stage="校园日常" aria-pressed="false">🎒 校园日常</button>
+      <button type="button" class="stage-pill" data-stage="生活侦探" aria-pressed="false">🔎 生活侦探</button>
     </div>
   </section>
 
   <main class="catalog">
+    <section class="section" id="desk" aria-labelledby="deskTitle">
+      <div class="section-head">
+        <h2 id="deskTitle">✨ 今日故事书桌</h2>
+        <span class="count">读完自动点亮书签</span>
+      </div>
+      <div class="desk-grid" id="todayDesk"></div>
+    </section>
+
+    <section class="section" id="stories" aria-labelledby="storiesTitle">
+      <div class="section-head">
+        <h2 id="storiesTitle">📖 数学小故事书架</h2>
+        <span class="count" id="storyCount">7 篇</span>
+      </div>
+      <div class="deck" id="storyDeck"></div>
+      <button type="button" class="shelf-more-btn" id="storyMoreBtn" hidden></button>
+    </section>
+
+    <section class="section" id="practice" aria-labelledby="practiceTitle">
+      <div class="section-head">
+        <h2 id="practiceTitle">✏️ 配套练习与闯关</h2>
+        <span class="count" id="practiceCount">3 组</span>
+      </div>
+      <div class="deck" id="practiceDeck"></div>
+      <button type="button" class="shelf-more-btn" id="practiceMoreBtn" hidden></button>
+    </section>
+
     <section class="section" id="daily" aria-labelledby="dailyTitle">
       <div class="section-head">
-        <h2 id="dailyTitle">每日一练</h2>
+        <h2 id="dailyTitle">📅 每日一练与基本功工具箱</h2>
         <span class="count">每天 18 题 · 960 题总题库</span>
       </div>
       <div class="deck">
       <a class="card daily-main" href="daily-practice/#today" aria-label="每日一练：60 天完整打卡（18 题/天）">
         <div class="cover">
           <span class="cover-emoji" aria-hidden="true">📅</span>
-          <span class="cover-kind">每天必做</span>
+          <span class="cover-kind">日常巩固</span>
         </div>
         <div class="card-body">
           <h3>60 天完整打卡（18 题/天）</h3>
-          <p class="desc">每天 1 套综合卷，涵盖计算、运算结构、单位换算、线与角、解决问题 5 大类 + 当天公式热身，60 天稳步刷完 960 题。</p>
+          <p class="desc">读完故事想练基本功时来这里：每天 1 套综合小卷，涵盖计算、运算结构、单位换算、线与角、解决问题 5 大类 + 公式热身。</p>
           <span class="daily-go">开始今日打卡 →</span>
         </div>
       </a>
@@ -772,25 +1101,9 @@
       </div>
       </div>
     </section>
-
-    <section class="section" id="stories" aria-labelledby="storiesTitle">
-      <div class="section-head">
-        <h2 id="storiesTitle">数学小故事</h2>
-        <span class="count" id="storyCount">7 篇</span>
-      </div>
-      <div class="deck" id="storyDeck"></div>
-    </section>
-
-    <section class="section" id="practice" aria-labelledby="practiceTitle">
-      <div class="section-head">
-        <h2 id="practiceTitle">练习</h2>
-        <span class="count" id="practiceCount">3 组</span>
-      </div>
-      <div class="deck" id="practiceDeck"></div>
-    </section>
   </main>
 
-  <p class="foot">练习页顶栏可以交作业。</p>
+  <p class="foot">读到故事结尾点「读完了」（或直接点去配套练习）都会点亮阅读书签；练习页做完记得点「交作业」哦。</p>
 </div>
 
 <script src="common/report.js"></script>
@@ -1325,6 +1638,114 @@ function cuotiMastered(total) {
   return n;
 }
 
+var COVER_MAP = {
+  'quilt-mice': 'quilt-mice/theatre.webp',
+  'airship-scale': 'airship-scale/images/01-cover.webp',
+  'amber-tide': 'amber-tide/images/01-cover.webp',
+  'citrus-clock': 'citrus-clock/images/01-cover.webp',
+  'kite-club': 'kite-club/images/01-cover.webp',
+  'cedar-trail': 'cedar-trail/images/01-cover.webp',
+  'cocoa-jar': 'cocoa-jar/images/01-cover.webp',
+  'bell-attic': 'bell-attic/images/01-cover.webp',
+  'rhythm-lamp': 'rhythm-lamp/images/01-cover.webp',
+  'acorn-ferry': 'acorn-ferry/images/01-cover.webp',
+  'berry-case': 'berry-case/images/01-cover.webp',
+  'origami-lamp': 'origami-lamp/img/01-cover.webp',
+  'snow-relay': 'snow-relay/img/01-cover.webp',
+  'otter-trail': 'otter-trail/marsh.png',
+  'ink-ticket': 'ink-ticket/img/01-cover.webp',
+  'star-clock': 'star-clock/img/01-cover.webp'
+};
+
+var STAGE_MAP = {
+  'quilt-mice': '生活侦探',
+  'airship-scale': '奇幻机关',
+  'amber-tide': '自然探险',
+  'citrus-clock': '校园日常',
+  'kite-club': '校园日常',
+  'cedar-trail': '自然探险',
+  'cocoa-jar': '生活侦探',
+  'bell-attic': '奇幻机关',
+  'rhythm-lamp': '校园日常',
+  'acorn-ferry': '自然探险',
+  'berry-case': '生活侦探',
+  'origami-lamp': '奇幻机关',
+  'snow-relay': '校园日常',
+  'otter-trail': '自然探险',
+  'ink-ticket': '生活侦探',
+  'star-clock': '奇幻机关',
+  'glass-garden': '校园日常',
+  'fan-beam': '自然探险',
+  'shade-wedge': '奇幻机关',
+  'gate-range': '生活侦探',
+  'lantern-slip': '校园日常',
+  'sill-bloom': '校园日常'
+};
+
+var ITEM_BY_ID = {};
+ITEMS.forEach(function (it) { ITEM_BY_ID[it.id] = it; });
+
+function baseStoryId(item) {
+  if (!item || !item.id) return '';
+  return item.type === 'practice' ? item.id.replace(/-lianxi$/, '') : item.id;
+}
+
+function coverOf(item) {
+  if (!item || item.type !== 'story') return '';
+  return item.cover || COVER_MAP[item.id] || '';
+}
+
+function stageOf(item) {
+  if (item && item.stage) return item.stage;
+  var sid = baseStoryId(item);
+  var src = ITEM_BY_ID[sid] || item;
+  if (src && src.stage) return src.stage;
+  if (STAGE_MAP[sid]) return STAGE_MAP[sid];
+  var txt = (src.title || '') + ' ' + (src.desc || '');
+  if (/松|鹿|獭|白鹭|麻雀|鼹鼠|啄木鸟|茶园|雾谷|苇湾|海|潮|鱼|森林|河/.test(txt)) return '自然探险';
+  if (/侦探|线索|案|票|邮|秤|街|夜市|饼干|站台/.test(txt)) return '生活侦探';
+  if (/操场|校园|泳馆|接力|红旗|书窗|风筝|花|分享摊/.test(txt)) return '校园日常';
+  return '奇幻机关';
+}
+
+function stageIcon(stage) {
+  if (stage === '自然探险') return '🐾 自然探险';
+  if (stage === '校园日常') return '🎒 校园日常';
+  if (stage === '生活侦探') return '🔎 生活侦探';
+  return '🔮 奇幻机关';
+}
+
+function isStoryRead(item) {
+  var id = item.reportId || item.id;
+  var home = readJSON('kejian-home-submits-v1');
+  var hrec = home && home[id];
+  if (hrec && (hrec.kind === 'story-read' || (hrec.summary && hrec.summary.read === true))) return true;
+  var rrec = readJSON('kejian-story-read-v1:' + id);
+  if (rrec && rrec.summary && rrec.summary.read === true) return true;
+  if (item.id === 'changdu') {
+    var old = stats();
+    if (old && old.door >= 6) return true;
+  }
+  return false;
+}
+
+function pairRowHTML(item) {
+  if (item.type === 'story') {
+    var prac = ITEM_BY_ID[item.id + '-lianxi'];
+    if (!prac) return '';
+    var pst = practiceState(prac);
+    var pText = pst && pst.total
+      ? (pst.done ? ('配套练习已通关 ' + pst.correct + '/' + pst.total + ' ✓') : ('配套练习（已做 ' + pst.correct + '/' + pst.total + '）'))
+      : ('去闯配套练习' + (prac.total ? '（' + prac.total + ' 题）' : ''));
+    return '<div class="pair-row"><span role="link" tabindex="0" class="pair-jump" data-go="' + esc(prac.path) + '">✏️ ' + esc(pText) + ' →</span></div>';
+  }
+  var sid = item.id.replace(/-lianxi$/, '');
+  if (sid === item.id || !ITEM_BY_ID[sid]) return '';
+  var st = ITEM_BY_ID[sid];
+  var readMark = isStoryRead(st) ? ' · 已读 ✓' : '';
+  return '<div class="pair-row"><span role="link" tabindex="0" class="pair-jump pair-story" data-go="' + esc(st.path) + '">📖 对应故事《' + esc(st.title) + '》' + readMark + '</span></div>';
+}
+
 function progressHTML(item) {
   if (item.id === 'cuoti') {
     return ''
@@ -1368,6 +1789,14 @@ function progressHTML(item) {
       label = p.label;
       max = p.total;
       now = Math.min(p.correct, max);
+    } else if (item.type === 'story' && isStoryRead(item)) {
+      return ''
+        + '<div class="progress progress-read">'
+        +   '<span class="progress-label">📖 已读完 · 点亮书签 ✓</span>'
+        +   '<div class="track" role="progressbar" aria-label="' + esc(item.title) + '的阅读进度" aria-valuemin="0" aria-valuemax="1" aria-valuenow="1">'
+        +     '<span class="fill fill-read" style="width:100%"></span>'
+        +   '</div>'
+        + '</div>';
     } else {
       empty = true;
       label = item.type === 'story' ? '点开阅读' : '还没开始';
@@ -1417,18 +1846,30 @@ function cardHTML(item) {
   var tone = /^tone-[a-e]$/.test(item.tone) ? item.tone : 'tone-a';
   var kind = item.type === 'story' ? '故事' : '练习';
   var aria = (item.type === 'story' ? '数学小故事：' : '练习：') + item.title;
+  var coverSrc = coverOf(item);
+  var stage = stageOf(item);
+  var coverInner = coverSrc
+    ? ('<div class="cover cover-has-img">'
+      + (isNew(item.date) ? '<span class="badge-new">新</span>' : '')
+      + '<img class="cover-art-img" src="' + esc(coverSrc) + '" width="1200" height="675" loading="lazy" decoding="async" alt="">'
+      + '<span class="cover-stage">' + esc(stageIcon(stage)) + '</span>'
+      + '<span class="cover-kind">' + kind + '</span>'
+      + '</div>')
+    : ('<div class="cover ' + tone + '">'
+      + (isNew(item.date) ? '<span class="badge-new">新</span>' : '')
+      + '<span class="cover-emoji" aria-hidden="true">' + esc(item.emoji) + '</span>'
+      + (item.type === 'story' ? '<span class="cover-stage">' + esc(stageIcon(stage)) + '</span>' : '')
+      + '<span class="cover-kind">' + kind + '</span>'
+      + '</div>');
 
   return ''
     + '<a class="card" href="' + esc(item.path) + '" aria-label="' + esc(aria) + '">'
-    +   '<div class="cover ' + tone + '">'
-    +     (isNew(item.date) ? '<span class="badge-new">新</span>' : '')
-    +     '<span class="cover-emoji" aria-hidden="true">' + esc(item.emoji) + '</span>'
-    +     '<span class="cover-kind">' + kind + '</span>'
-    +   '</div>'
+    +   coverInner
     +   '<div class="card-body">'
     +     '<h3>' + esc(item.title) + '</h3>'
     +     '<time class="date" datetime="' + esc(item.date) + '">' + esc(item.date) + '</time>'
     +     '<p class="desc">' + esc(item.desc) + '</p>'
+    +     pairRowHTML(item)
     +     progressHTML(item)
     +     submissionHTML(item)
     +   '</div>'
@@ -1443,15 +1884,10 @@ function sortedItems() {
 }
 
 var activeFilter = 'all';
-
-function isStoryRead(item) {
-  var id = item.reportId || item.id;
-  var home = readJSON('kejian-home-submits-v1');
-  var hrec = home && home[id];
-  if (hrec && (hrec.kind === 'story-read' || (hrec.summary && hrec.summary.read === true))) return true;
-  var rrec = readJSON('kejian-story-read-v1:' + id);
-  return !!(rrec && rrec.summary && rrec.summary.read === true);
-}
+var activeStage = 'all';
+var storyExpanded = false;
+var practiceExpanded = false;
+var FOLD_LIMIT = 8;
 
 function isRecentItem(item) {
   var t = Date.parse(String(item.date || '') + 'T00:00:00');
@@ -1464,6 +1900,10 @@ function isRecentItem(item) {
 }
 
 function matchesFilter(item) {
+  if (activeStage !== 'all') {
+    if (item.omitSummary) return false;
+    if (stageOf(item) !== activeStage) return false;
+  }
   if (activeFilter === 'recent') return isRecentItem(item);
   if (activeFilter === 'todo') {
     if (item.type === 'story') return !isStoryRead(item);
@@ -1473,34 +1913,164 @@ function matchesFilter(item) {
   return true;
 }
 
+function deskCardHTML(story, ribbonText) {
+  var cover = coverOf(story);
+  var read = isStoryRead(story);
+  var prac = ITEM_BY_ID[story.id + '-lianxi'];
+  var pst = prac ? practiceState(prac) : null;
+  var storyBtnLabel = read ? '📖 再翻一遍（已读 ✓）' : '📖 打开读故事';
+  var pracBtnHTML = '';
+  if (prac) {
+    var pracLabel = pst && pst.done
+      ? ('✏️ 练习已通关 ' + pst.correct + '/' + pst.total)
+      : (pst && pst.correct > 0
+        ? ('✏️ 接着做练习 ' + pst.correct + '/' + pst.total)
+        : ('✏️ 配套练习' + (prac.total ? '（' + prac.total + ' 题）' : '')));
+    pracBtnHTML = '<a class="desk-btn desk-btn-prac" href="' + esc(prac.path) + '">' + esc(pracLabel) + '</a>';
+  }
+  return ''
+    + '<article class="desk-card">'
+    +   '<a class="desk-art" href="' + esc(story.path) + '" aria-label="打开故事：' + esc(story.title) + '">'
+    +     (cover ? '<img src="' + esc(cover) + '" width="1200" height="675" decoding="async" alt="">' : '')
+    +     '<span class="desk-ribbon">' + esc(ribbonText) + '</span>'
+    +     '<span class="desk-stage-pill">' + esc(stageIcon(stageOf(story))) + '</span>'
+    +   '</a>'
+    +   '<div class="desk-body">'
+    +     '<h3>' + esc(story.title) + '</h3>'
+    +     '<p class="desc">' + esc(story.desc) + '</p>'
+    +     '<div class="desk-actions">'
+    +       '<a class="desk-btn desk-btn-story' + (read ? ' is-read' : '') + '" href="' + esc(story.path) + '">' + storyBtnLabel + '</a>'
+    +       pracBtnHTML
+    +     '</div>'
+    +   '</div>'
+    + '</article>';
+}
+
+function paintTodayDesk() {
+  var host = document.getElementById('todayDesk');
+  if (!host) return;
+  var illustrated = sortedItems().filter(function (it) { return it.type === 'story' && !!coverOf(it); });
+  if (!illustrated.length) return;
+  var primary = illustrated.find(function (it) { return !isStoryRead(it); })
+    || illustrated.find(function (it) {
+      var pr = ITEM_BY_ID[it.id + '-lianxi'];
+      var st = pr ? practiceState(pr) : null;
+      return pr && !(st && st.done);
+    })
+    || illustrated[0];
+  var primaryRibbon = !isStoryRead(primary) ? '🌟 今日首推未读新篇' : '🌟 本周精选绘本';
+
+  var others = illustrated.filter(function (it) { return it.id !== primary.id && stageOf(it) !== stageOf(primary); });
+  if (!others.length) others = illustrated.filter(function (it) { return it.id !== primary.id; });
+  var html = deskCardHTML(primary, primaryRibbon);
+  if (others.length) {
+    var dayIdx = Math.abs(Math.floor(localDayNumber(new Date()))) % others.length;
+    var second = others.find(function (it) { return !isStoryRead(it); }) || others[dayIdx];
+    var secondRibbon = !isStoryRead(second) ? '🧭 换个舞台接着探险' : '🕰️ 书架好故事重温';
+    html += deskCardHTML(second, secondRibbon);
+  }
+  host.innerHTML = html;
+}
+
+function syncMoreButton(btnId, deckEl, totalCount, expanded) {
+  var btn = document.getElementById(btnId);
+  var canFold = activeFilter === 'all' && activeStage === 'all' && totalCount > FOLD_LIMIT;
+  if (deckEl && deckEl.classList) {
+    deckEl.classList.toggle('deck-folded', canFold && !expanded);
+  }
+  if (!btn) return;
+  if (!canFold) {
+    btn.hidden = true;
+    return;
+  }
+  btn.hidden = false;
+  var rest = totalCount - FOLD_LIMIT;
+  var isStoryBtn = btnId === 'storyMoreBtn';
+  btn.textContent = expanded
+    ? (isStoryBtn ? '收起故事书架（只看最近 8 篇） ↑' : '收起练习列表（只看最近 8 组） ↑')
+    : (isStoryBtn ? ('展开全部故事书架（还有 ' + rest + ' 篇好故事） ↓') : ('展开全部配套练习（还有 ' + rest + ' 组） ↓'));
+}
+
 function paintCards() {
   var items = sortedItems();
   var stories = items.filter(function (item) { return item.type === 'story' && matchesFilter(item); });
   var practices = items.filter(function (item) { return item.type === 'practice' && matchesFilter(item); });
 
-  var emptyTip = '<p class="filter-empty">这一类已经全部完成啦！点「全部」可以看所有课件。</p>';
-  document.getElementById('storyDeck').innerHTML = stories.length ? stories.map(cardHTML).join('') : emptyTip;
-  document.getElementById('practiceDeck').innerHTML = practices.length ? practices.map(cardHTML).join('') : emptyTip;
-  document.getElementById('storyCount').textContent = stories.length + ' 篇';
-  document.getElementById('practiceCount').textContent = practices.length + ' 组';
+  var emptyTip = '<p class="filter-empty">这一类已经全部完成啦！点「全部」可以看所有书架内容。</p>';
+  var sDeck = document.getElementById('storyDeck');
+  var pDeck = document.getElementById('practiceDeck');
+  var sCount = document.getElementById('storyCount');
+  var pCount = document.getElementById('practiceCount');
+  if (sDeck) sDeck.innerHTML = stories.length ? stories.map(cardHTML).join('') : emptyTip;
+  if (pDeck) pDeck.innerHTML = practices.length ? practices.map(cardHTML).join('') : emptyTip;
+  if (sCount) sCount.textContent = stories.length + ' 篇';
+  if (pCount) pCount.textContent = practices.length + ' 组';
+  syncMoreButton('storyMoreBtn', sDeck, stories.length, storyExpanded);
+  syncMoreButton('practiceMoreBtn', pDeck, practices.length, practiceExpanded);
 }
 
 function bindFilters() {
   var bar = document.getElementById('filterBar');
-  if (!bar) return;
-  var pills = Array.prototype.slice.call(bar.querySelectorAll('[data-filter]'));
-  pills.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      activeFilter = btn.getAttribute('data-filter') || 'all';
-      pills.forEach(function (b) {
-        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+  if (bar) {
+    var pills = Array.prototype.slice.call(bar.querySelectorAll('[data-filter]'));
+    pills.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeFilter = btn.getAttribute('data-filter') || 'all';
+        pills.forEach(function (b) {
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+        paintCards();
       });
+    });
+  }
+
+  var sBar = document.getElementById('stageBar');
+  if (sBar) {
+    var sPills = Array.prototype.slice.call(sBar.querySelectorAll('[data-stage]'));
+    sPills.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeStage = btn.getAttribute('data-stage') || 'all';
+        sPills.forEach(function (b) {
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+        paintCards();
+      });
+    });
+  }
+
+  var sMore = document.getElementById('storyMoreBtn');
+  if (sMore) {
+    sMore.addEventListener('click', function () {
+      storyExpanded = !storyExpanded;
       paintCards();
     });
+  }
+  var pMore = document.getElementById('practiceMoreBtn');
+  if (pMore) {
+    pMore.addEventListener('click', function () {
+      practiceExpanded = !practiceExpanded;
+      paintCards();
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    var jump = e && e.target && e.target.closest ? e.target.closest('.pair-jump[data-go]') : null;
+    if (!jump) return;
+    e.preventDefault();
+    e.stopPropagation();
+    location.href = jump.getAttribute('data-go');
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!e || (e.key !== 'Enter' && e.key !== ' ')) return;
+    var jump = e.target && e.target.closest ? e.target.closest('.pair-jump[data-go]') : null;
+    if (!jump) return;
+    e.preventDefault();
+    e.stopPropagation();
+    location.href = jump.getAttribute('data-go');
   });
 }
 
-/* ---------- 顶部练习进度 ---------- */
+/* ---------- 顶部阅读勋章与练习进度 ---------- */
 
 function practiceState(item) {
   var p = reportProgress(item) || legacyProgress(item);
@@ -1512,6 +2082,33 @@ function practiceState(item) {
     correct: correct,
     done: total > 0 && correct >= total
   };
+}
+
+function paintReadingShelf() {
+  var el = document.getElementById('readingShelfBar');
+  if (!el) return;
+  var allStories = ITEMS.filter(function (it) { return it.type === 'story'; });
+  var readCount = allStories.filter(isStoryRead).length;
+  var milestones = [
+    { n: 1, icon: '🌱', name: '初翻书页' },
+    { n: 5, icon: '🔖', name: '故事小书虫' },
+    { n: 15, icon: '🧭', name: '冒险领航员' },
+    { n: 30, icon: '🔮', name: '机关解谜师' },
+    { n: 50, icon: '👑', name: '书房大馆长' }
+  ];
+  var nextM = milestones.find(function (m) { return readCount < m.n; });
+  var nextText = nextM
+    ? ('再读 ' + (nextM.n - readCount) + ' 本点亮「' + nextM.icon + ' ' + nextM.name + '」')
+    : '已点亮全部阅读书签徽章，太棒啦！';
+  var badgesHTML = milestones.map(function (m) {
+    var lit = readCount >= m.n;
+    return '<span class="r-badge' + (lit ? ' lit' : '') + '">' + m.icon + ' ' + m.name + '（' + m.n + '本）' + (lit ? ' ✓' : '') + '</span>';
+  }).join('');
+  el.innerHTML = '<div class="reading-shelf-top">'
+    + '<span>📚 已点亮故事书签：' + readCount + ' / ' + allStories.length + ' 本</span>'
+    + '<span class="reading-shelf-next">' + esc(nextText) + '</span>'
+    + '</div>'
+    + '<div class="reading-badges">' + badgesHTML + '</div>';
 }
 
 function paintSummary() {
@@ -1532,7 +2129,7 @@ function paintSummary() {
   if (!el) return;
 
   if (!started) {
-    el.innerHTML = '还没做过练习，<span class="nowrap">点上面“做练习”开始吧</span>';
+    el.innerHTML = '读完一本故事后，<span class="nowrap">点卡片上的“配套练习”就能去闯关啦</span>';
     return;
   }
 
@@ -1541,25 +2138,27 @@ function paintSummary() {
   if (done === 0) {
     line = n + '你做了 <span class="nowrap">' + partial + ' 组</span>的一部分，接着加油！';
   } else {
-    line = n + '你做完了 <span class="nowrap">' + done + ' 组</span>';
+    line = n + '你通关了 <span class="nowrap">' + done + ' 组</span>';
     if (partial > 0) line += '，还有 <span class="nowrap">' + partial + ' 组</span>做了一部分';
     if (done === practices.length) line += '，全部完成啦！';
   }
   el.innerHTML = line;
 }
 
-/* 汇总句沿用根首页原来的规则。分母是 156 = 15 + 31 + 26 + 27 + 6 + 10 + 9 + 19 + 13。
-   错题记录和错题再练不计入这句，也不计入「你做完了几组」。再练卡片自己读 cuoti-book-v1。
-   长度换算专题读 changdu-zhuanti-progress-v1：solved 为真的题算完成，
-   这一页不存星星，按旧规则「做对但没有星星」记 3 颗。
-   铁环页读 tiehuan-v1，往返页读 wangfan-v1，重叠页读 chongdie-v1，合集页读 heji-v1，和长度单位换算一样：stars 有值就计入，做对但没有星星记 3 颗。
-   河灯门数仍不计入。 */
 function paintSumLine() {
+  var line = document.getElementById('sumLine');
+  if (!line) return;
+  var readBooks = ITEMS.filter(function (it) { return it.type === 'story' && isStoryRead(it); }).length;
+  var doneSets = ITEMS.filter(function (it) {
+    if (it.type !== 'practice' || it.omitSummary) return false;
+    var st = practiceState(it);
+    return !!(st && st.done);
+  }).length;
   var s = stats();
   var stars = s.cg.stars + s.lx.stars + s.dw.stars + s.zt.stars + s.th.stars + s.wf.stars + s.cd.stars + s.hj.stars;
-  var done = s.cg.done + s.lx.done + s.dw.done + s.zt.done + s.th.done + s.wf.done + s.cd.done + s.hj.done;
-  var line = document.getElementById('sumLine');
-  if (line) line.textContent = stars ? ('练习 ★ ' + stars + ' · 完成 ' + done + '/162') : '练习星还没点亮';
+  var text = '📚 已读 ' + readBooks + ' 本 · ✏️ 通关 ' + doneSets + ' 套';
+  if (stars) text += ' · ★ ' + stars;
+  line.textContent = text;
 }
 
 function syncHomeBar() {
@@ -1578,7 +2177,7 @@ function syncHomeBar() {
 }
 
 function paintHome() {
-  paintCards(); paintSummary(); paintSumLine();
+  paintTodayDesk(); paintReadingShelf(); paintCards(); paintSummary(); paintSumLine();
 }
 
 function refreshHome() {
