@@ -3,12 +3,34 @@
   "generated": "2026-12-27",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 130,
-    "stories": 64,
-    "practices": 66
+    "items": 132,
+    "stories": 65,
+    "practices": 67
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "whale-seam",
+      "type": "story",
+      "title": "小鲸游不过那条白线",
+      "date": "2026-12-27",
+      "path": "whale-seam/",
+      "desc": "小美摊开折页书，海干了三处。明明有足够长的海水纸，小鲸怎么还游不过去？",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/whale-seam/",
+      "theme": "小美修补一片纸海。两卷合起来够长，为什么剪不出三张整页？区分一卷的余量和两卷的总长，用毫米量白缝，试出不同的拼法。",
+      "used_slug": "whale-seam"
+    },
+    {
+      "id": "whale-seam-lianxi",
+      "type": "practice",
+      "title": "小鲸游不过那条白线配套练习",
+      "date": "2026-12-27",
+      "path": "whale-seam-lianxi/",
+      "desc": "点贝壳、看小旗、量纸缝，再到图书角和车站试试两步加减。",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/whale-seam-lianxi/",
+      "total": 6,
+      "reportId": "whale-seam-lianxi"
+    },
     {
       "id": "quilt-mice",
       "type": "story",

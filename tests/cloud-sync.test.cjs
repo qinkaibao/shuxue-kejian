@@ -539,7 +539,19 @@ test('home reading room renders verified cover images, today desk, paired links 
   for(const rel of Object.values(e.context.COVER_MAP)) {
     assert.ok(fs.existsSync(path.join(root,rel)),`missing cover image file: ${rel}`);
   }
-  assert.match(e.elements.get('todayDesk').innerHTML,/amber-tide/);
+  // New illustrated titles move older recommendations down the shelf.
+  const unread=e.context.sortedItems().filter(it=>it.type==='story' && it.id!=='airship-scale' && e.context.coverOf(it));
+  const first=unread[0], other=unread.find(it=>e.context.stageOf(it)!==e.context.stageOf(first));
+  const cards=e.elements.get('todayDesk').innerHTML.split('<article class="desk-card">').slice(1);
+  assert.equal(cards.length,2);
+  for(const [i,story] of [first,other].entries()) {
+    const cover=e.context.coverOf(story);
+    assert.ok(fs.existsSync(path.join(root,cover)),cover);
+    assert.ok(cards[i].includes('src="'+cover+'"'));
+    assert.ok(cards[i].includes('href="'+story.path+'"'));
+    assert.ok(cards[i].includes('href="'+story.id+'-lianxi/"'));
+  }
+  assert.match(e.elements.get('storyDeck').innerHTML,/href="amber-tide\/"/);
   assert.match(e.elements.get('readingShelfBar').innerHTML,/1 \/ \d+ 本/);
   assert.match(e.elements.get('readingShelfBar').innerHTML,/初翻书页/);
   assert.match(e.elements.get('storyDeck').innerHTML,/已读完 · 点亮书签 ✓/);
