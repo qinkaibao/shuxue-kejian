@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>青石桥的过桥秤 · 三年级上册数学互动绘本</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="book-bar">
+    <div class="book-bar-inner">
+      <div class="book-brand">
+        <span class="brand-badge">秤</span>
+        <span>青石桥的过桥秤</span>
+      </div>
+      <div class="bar-actions">
+        <button type="button" class="pill-btn" id="fontToggle" aria-pressed="false">大字阅读</button>
+      </div>
+    </div>
+    <div class="progress-strip">
+      <span id="solvedCounter">已解开过桥记录：0 / 4</span>
+      <div class="chapter-dots" role="navigation" aria-label="章节跳转">
+        <button type="button" class="chap-dot current" data-jump="ch1">第 1 章</button>
+        <button type="button" class="chap-dot" data-jump="ch2">第 2 章</button>
+        <button type="button" class="chap-dot" data-jump="ch3">第 3 章</button>
+        <button type="button" class="chap-dot" data-jump="ch4">第 4 章</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="book">
+    <section class="cover-card">
+      <div class="cover-art">
+        <img src="images/01-cover.webp" width="1200" height="675" fetchpriority="high" alt="晨雾缭绕的青石拱桥横跨清澈溪流，穿姜黄毛衣背帆布挎包的小美站在桥头木质过磅亭旁，亭檐挂着黄铜铃铛，木台摆着复古圆盘铜秤，松林间洒下暖金晨光" data-zoom="1" />
+        <span class="zoom-hint">点击放大看插画</span>
+      </div>
+      <div class="cover-body">
+        <span class="cover-tag">三年级上册 · 生活小侦探 · 克、千克与吨换算及限重过桥</span>
+        <h1>青石桥的过桥秤</h1>
+        <p class="cover-lead">松林渡口下游的青石桥刚修好栏杆，桥头木亭挂上了崭新的黄铜铃和“限重 1 吨”的木牌。清晨的薄雾还没散，棉花车与青石车就在桥头争了起来！小美背着帆布小挎包，跟着守桥的周伯当起“过桥小侦探”，在四笔看起来怪怪的称重单里，一层层拆穿单位藏着的把戏。</p>
+        <div class="clue-rack" aria-label="四笔过桥记录进度">
+          <span class="clue-badge" data-clue="1">① 棉车与石车</span>
+          <span class="clue-badge" data-clue="2">② 桂花糕四格盒</span>
+          <span class="clue-badge" data-clue="3">③ 两吨松木料</span>
+          <span class="clue-badge" data-clue="4">④ 栗子过桥秤</span>
+        </div>
+      </div>
+    </section>
+
+    <article class="story-card" id="ch1">
+      <span class="chap-pill">第 1 / 4 章</span>
+      <h2>大个子棉花车，真的更轻吗？</h2>
+      <p>清晨的薄雾像一层软软的牛奶纱，顺着松林渡口飘到了下游的青石桥。空气里混着湿润的青苔味和淡淡的松脂香，桥头木亭檐下新挂的黄铜铃还没被风吹响，桥口却先热闹了起来。</p>
+      <p>两辆木板车一左一右停在青石桥前。左边那辆堆得像座白胖胖的小雪山，车牌上写着<strong>1 吨芦花棉</strong>，几缕白绒正随风轻轻晃动；右边那辆却矮矮实实，车板上只码着一小垛深灰色的方砖，车牌上写着<strong>1000 千克青石砖</strong>。</p>
+      <p>桥头木牌写着“限重 1 吨”。推棉车的师傅笑着拍拍车帮：“我的棉花蓬蓬松松，一看就轻巧，我先过！”推石车的师傅却挠头犯嘀咕：“你的车比我的高出一大截，可牌子写的数不一样呀……”小美刚想顺口说“石头肯定沉”，话到嘴边突然刹住了：“咦，等等！一辆标着‘吨’，一辆标着‘千克’，咱们还没换到同一种单位呢！”</p>
+      <figure class="story-fig">
+        <img src="images/02-ch1-carts.webp" width="1200" height="675" loading="lazy" decoding="async" alt="青石桥头晨雾中并排停着两辆木板车，左边高高堆着蓬松白棉花包，右边低矮整齐地码着深灰青石砖，穿姜黄毛衣的小美站在两车中间托着下巴仔细比较" data-zoom="1" />
+        <figcaption>左边是高高堆起的 1 吨芦花棉，右边是矮矮实实的 1000 千克青石砖——不看个头大小，到底哪一车更重？</figcaption>
+      </figure>
+
+      <section class="widget-box" id="widget1">
+        <span class="widget-kicker">互动机关 1 · 先猜一猜，再动手试</span>
+        <p class="widget-prompt">1 吨芦花棉和 1000 千克青石砖，哪边更重？先点一个直觉猜测，再把单位换成“千克”放到双盘大天平上比一比！</p>
+        <div class="svg-stage" id="svgW1"></div>
+        <div class="w-btn-row" id="w1GuessRow">
+          <button type="button" class="w-btn" data-w1-guess="cotton">我猜：1 吨棉花重</button>
+          <button type="button" class="w-btn" data-w1-guess="stone">我猜：1000 千克石头重</button>
+          <button type="button" class="w-btn" data-w1-guess="same">我猜：两边一样重</button>
+        </div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" data-w1-mode="weigh">① 统一成千克上天平</button>
+          <button type="button" class="w-btn" data-w1-mode="gram">② 顺手再比：600 克 vs 6 千克</button>
+        </div>
+        <div class="w-status" id="w1Status">先点上方一个猜测，再点下方按钮把单位统一后放上天平验证。</div>
+      </section>
+
+      <figure class="story-fig">
+        <img src="images/03-ch1-balance.webp" width="1200" height="675" loading="lazy" decoding="async" alt="木质过磅亭内一架复古黄铜双盘大天平稳稳保持水平，左盘堆着大团蓬松白棉花，右盘码着紧凑的深灰青石砖，天平指针笔直指在正中央，小美恍然大悟地笑着指着指针" data-zoom="1" />
+        <figcaption>换算到同一单位后，1 吨正好等于 1000 千克，天平指针笔直停在正中央——两车一样重，刚好都踩在限重线上。</figcaption>
+      </figure>
+      <p>小美把两张车牌并排贴在过磅亭的小黑板上：“<strong>1 吨 ＝ 1000 千克</strong>！棉花只是个头蓬松占地方，青石砖只是压得紧实显小巧，可它们俩的重量一模一样，都是 1000 千克！”</p>
+      <p>周伯乐呵呵地敲了一下黄铜铃：“说得好！比轻重别被个头骗，也别只看开头数字——就像 600 克和 6 千克，虽然都带个 6，把 6 千克换成 6000 克，高下立刻见分晓！”两辆车排好队，一辆接一辆稳稳驶过了青石桥。</p>
+      <div class="insight-box">大白话发现：比轻重先看数和单位，不看占多大地方；把不同单位先换成同一种（1 吨＝1000 千克，1 千克＝1000 克），再比数字就不会上当。</div>
+    </article>
+
+    <article class="story-card" id="ch2">
+      <span class="chap-pill">第 2 / 4 章</span>
+      <h2>空着一格的桂花糕托盘</h2>
+      <p>晨雾渐渐退到树梢上，一阵暖烘烘的甜香先一步飘进了过磅亭。桥南的桂花阿婆挽着一只竹篮走来，篮子里铺着油纸，码着刚出笼的金黄桂花糕，上面还撒着细碎的干桂花。</p>
+      <p>“周伯，这篮桂花糕要寄去镇上的老人院，单子要求全按<strong>克</strong>登记！”阿婆指了指竹篮边刚称好的铜砝码和一碟小铜珠，“刚才盘秤称出来是 <strong>4 千克 25 克</strong>，那记账本上该填多少克呀？”</p>
+      <p>小美盯着“4”和“25”，嘴里刚念出“425”，笔尖悬在纸面上忽然顿住了：“咦，不对！1 千克就已经是 1000 克了，4 千克怎么可能比 500 克还少呢？”她抬头看见柜台上有只四格木托盘，从左到右分别刻着千位、百位、十位和个位。</p>
+      <figure class="story-fig">
+        <img src="images/04-ch2-basket.webp" width="1200" height="675" loading="lazy" decoding="async" alt="过磅亭暖木柜台上放着一竹篮金黄桂花糕，旁边摆着4个圆柱黄铜大砝码和一小碟金色小铜珠，小美和慈祥的阿婆正俯身看着一只刻有四个圆槽的木托盘" data-zoom="1" />
+        <figcaption>柜台上摆着 4 个 1 千克的黄铜大砝码和 25 克小铜珠，装进四格克数托盘里，究竟是多少克？</figcaption>
+      </figure>
+
+      <section class="widget-box" id="widget2">
+        <span class="widget-kicker">互动机关 2 · 先猜一猜，再动手试</span>
+        <p class="widget-prompt">4 千克 25 克合多少克？先点一个猜测，再按 ①→② 把砝码和铜珠放进四格托盘，看看哪一格空着！</p>
+        <div class="svg-stage" id="svgW2"></div>
+        <div class="w-btn-row" id="w2GuessRow">
+          <button type="button" class="w-btn" data-w2-guess="425">我猜：425 克</button>
+          <button type="button" class="w-btn" data-w2-guess="4025">我猜：4025 克</button>
+          <button type="button" class="w-btn" data-w2-guess="4250">我猜：4250 克</button>
+        </div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" id="w2Step1">① 先放 4 千克进千位格</button>
+          <button type="button" class="w-btn" id="w2Step2" disabled>② 再放 25 克进十位、个位</button>
+          <button type="button" class="w-btn" id="w2Trap">看看漏掉 0 会怎样</button>
+          <button type="button" class="w-btn" id="w2Reset">重置</button>
+        </div>
+        <div class="w-status" id="w2Status">先选上方一个猜测，再按 ①→② 把 4 千克 25 克放进四格木托盘。</div>
+      </section>
+
+      <figure class="story-fig">
+        <img src="images/05-ch2-tray.webp" width="1200" height="675" loading="lazy" decoding="async" alt="阳光木桌上的四格木盒俯视特写：第一格整齐放着4枚金色千位圆牌，第二格空着只摆一枚铜圆环代表0，第三格放着2枚琥珀色十位圆牌，第四格放着5颗红铜个位小珠，小美的手指轻轻指向第二格" data-zoom="1" />
+        <figcaption>千位放 4、百位空着放 0 铜环占位、十位放 2、个位放 5，合起来清清楚楚是 4025 克。</figcaption>
+      </figure>
+      <p>小美轻轻把一枚空心铜圆环放进第二格，眼睛一下子亮了：“原来百位这格一个百克都没有，得放个 <strong>0</strong> 替它站岗！<strong>4 千克 ＝ 4000 克</strong>，再加上 25 克，就是 <strong>4000 ＋ 25 ＝ 4025 克</strong>！要是忘了百位的 0，4 千克就缩水成 4 百克啦！”</p>
+      <p>阿婆笑得眼角弯成月牙，顺手塞给小美两块还带着余温的桂花糕：“小侦探真细心，这下寄单子准保错不了！”</p>
+      <div class="insight-box">大白话发现：把“几千克几克”换成“克”，先把千克乘 1000 写进千位，再加上后面的克数；百位或十位没数时，一定要写 0 站岗占位。</div>
+    </article>
+
+    <article class="story-card" id="ch3">
+      <span class="chap-pill">第 3 / 4 章</span>
+      <h2>两捆松木料，怎么减去七百？</h2>
+      <p>太阳爬上松树顶，河岸木工棚传来清脆的刨木声。一辆大木车从下游更宽的石拱桥开过来，车上用粗麻绳捆着两大摞新伐的松木板，货单上写着整车共重<strong>2 吨</strong>。</p>
+      <p>木工棚的师傅和徒弟迎出来，先卸下了<strong>700 千克</strong>松木板准备修河边护栏，剩下的木料还要继续运往山坡上的旧书屋。徒弟拿着铅笔想在货单上改剩下的重量，盯着“2 吨”和“700 千克”直皱眉：“2 比 700 小那么多，这可怎么减呀？”</p>
+      <p>小美翻开随身的小本子，拍了拍车厢上的两捆大木料：“别急！这两大捆每一捆都是 1 吨，也就是 1000 千克。要是把每 100 千克当成一根小木条，两大捆拆开就是多少根小木条呢？”</p>
+      <figure class="story-fig">
+        <img src="images/06-ch3-timber.webp" width="1200" height="675" loading="lazy" decoding="async" alt="溪边木工棚前停着一辆装有两大捆新松木板的木货车，两位木工师傅正合力卸下部分木板放到草地上，远处是宽阔石拱桥，小美拿着小本子站在车旁思索" data-zoom="1" />
+        <figcaption>货车原本拉着 2 吨松木板，在河岸木工棚卸下 700 千克后，车上还剩多少千克松木料？</figcaption>
+      </figure>
+
+      <section class="widget-box" id="widget3">
+        <span class="widget-kicker">互动机关 3 · 先猜一猜，再动手试</span>
+        <p class="widget-prompt">2 吨 － 700 千克 ＝ 多少千克？先猜一个答案，再把 2 吨拆成 20 根百千克木条，亲手滑走 7 根试试！</p>
+        <div class="svg-stage" id="svgW3"></div>
+        <div class="w-btn-row" id="w3GuessRow">
+          <button type="button" class="w-btn" data-w3-guess="130">我猜：130 千克</button>
+          <button type="button" class="w-btn" data-w3-guess="1300">我猜：1300 千克</button>
+          <button type="button" class="w-btn" data-w3-guess="1700">我猜：1700 千克</button>
+        </div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" id="w3Step1">① 先把 2 吨拆成 2000 千克</button>
+          <button type="button" class="w-btn" id="w3Step2" disabled>② 再卸走 700 千克（7 根）</button>
+          <button type="button" class="w-btn" id="w3Reset">重置</button>
+        </div>
+        <div class="w-status" id="w3Status">先点上方一个猜测，再按 ①→② 拆捆卸木料看看剩下多少千克。</div>
+      </section>
+
+      <figure class="story-fig">
+        <img src="images/07-ch3-bars.webp" width="1200" height="675" loading="lazy" decoding="async" alt="阳光木桌上摆着整齐的木计数条：左边拨开7根浅色木条靠着小木槌，右边整齐排着一排10根加下面3根共13根深色金棕木条，小美穿着姜黄毛衣袖口的双手轻放在右边木条旁" data-zoom="1" />
+        <figcaption>20 根百千克木条（2000 千克）拨走左边 7 根（700 千克），右边正好留下 10＋3＝13 根，也就是 1300 千克。</figcaption>
+      </figure>
+      <p>小美在木桌上摆出 20 根小木条，把其中 7 根轻轻拨向左边：“<strong>2 吨 ＝ 2000 千克</strong>，也就是 20 个一百千克；卸走 700 千克就是拿走 7 个一百千克。<strong>2000 － 700 ＝ 1300 千克</strong>，右边清清楚楚还剩 13 根！”</p>
+      <p>木工徒弟一拍脑门，在货单上工工整整写下“剩 1300 千克”，又抬头问：“要是一袋木屑 100 千克，攒满 10 袋呢？”小美脱口而出：“100 × 10 ＝ 1000 千克，正好又凑回 1 吨啦！”</p>
+      <div class="insight-box">大白话发现：吨和千克做加减，先把“吨”换成“几千千克”统一单位再算；反过来，每凑满 1000 千克，就能打包成 1 吨。</div>
+    </article>
+
+    <article class="story-card" id="ch4">
+      <span class="chap-pill">第 4 / 4 章</span>
+      <h2>第七袋栗子，能挤上桥吗？</h2>
+      <p>快到中午，青石桥头迎来了最后一位赶早市的熟客——山坡果园的李叔。他推着一辆结实的木货车，车斗里整齐码着 <strong>6 袋</strong>鼓鼓囊囊的秋栗子，脚边的青石地上还立着第 <strong>7 袋</strong>。</p>
+      <p>“周伯，小美！”李叔擦着汗笑问，“我这辆<strong>空车加上我自己，一共重 380 千克</strong>，<strong>每袋栗子重 90 千克</strong>。桥牌限重 1 吨，我先拉车上这 6 袋能安全过桥吗？要是行，能不能顺便把地上那第 7 袋也扛上去，省得再跑一趟？”</p>
+      <p>小美蹲在过磅台旁，眼睛紧紧盯着复古黄铜圆盘秤的指针，心想：“只算栗子可不行，连车带人的 380 千克也压在桥面上呢！先算 6 袋栗子重多少，再把 380 千克加进去，跟 1000 千克比一比！”</p>
+      <figure class="story-fig">
+        <img src="images/08-ch4-chestnuts.webp" width="1200" height="675" loading="lazy" decoding="async" alt="青石桥头木过磅台旁，穿蓝布褂的李叔扶着装有6袋饱满麻袋栗子的木手推车，车旁青石地上还单独放着第7袋麻袋，小美站在过磅台边专注地盯着黄铜大圆盘秤的指针" data-zoom="1" />
+        <figcaption>空车连人重 380 千克，车上码着 6 袋每袋 90 千克的栗子，地上还留着第 7 袋——装 6 袋和装 7 袋，圆盘秤分别指向哪里？</figcaption>
+      </figure>
+
+      <section class="widget-box" id="widget4">
+        <span class="widget-kicker">互动机关 4 · 先猜一猜，再动手试</span>
+        <p class="widget-prompt">桥限重 1 吨（1000 千克），空车加人 380 千克，每袋栗子 90 千克。先猜猜最多能装几袋安全过桥，再一袋一袋往车上装！</p>
+        <div class="svg-stage" id="svgW4"></div>
+        <div class="w-btn-row" id="w4GuessRow">
+          <button type="button" class="w-btn" data-w4-guess="5">我猜：最多装 5 袋</button>
+          <button type="button" class="w-btn" data-w4-guess="6">我猜：最多装 6 袋</button>
+          <button type="button" class="w-btn" data-w4-guess="7">我猜：7 袋都能装</button>
+        </div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" id="w4Add">+ 装上 1 袋（+90 千克）</button>
+          <button type="button" class="w-btn" id="w4Sub">- 卸下 1 袋（-90 千克）</button>
+          <button type="button" class="w-btn" id="w4Try6">直接试 6 袋</button>
+          <button type="button" class="w-btn" id="w4Try7">直接试 7 袋</button>
+          <button type="button" class="w-btn" id="w4Reset">清空重装</button>
+        </div>
+        <div class="w-status" id="w4Status">先选上方一个猜测，再点按钮把栗子一袋一袋装上过磅秤，观察指针会不会越过 1000 千克红线。</div>
+      </section>
+
+      <figure class="story-fig">
+        <img src="images/09-ch4-crossing.webp" width="1200" height="675" loading="lazy" decoding="async" alt="晨雾散尽后的金色冬日阳光洒在青石拱桥上，李叔笑着推着装有6袋饱满栗子的木手推车稳稳驶过桥拱，桥头木亭黄铜铃泛着金光，小美在木栏杆旁开心挥手道别" data-zoom="1" />
+        <figcaption>装上 6 袋栗子连车带人共 920 千克，稳稳低于 1 吨限重；第 7 袋留待下一趟，安全过桥最重要。</figcaption>
+      </figure>
+      <p>小美指着秤盘一步步报数：“6 袋栗子是 <strong>90 × 6 ＝ 540 千克</strong>，加上空车和您自己的 380 千克，<strong>380 ＋ 540 ＝ 920 千克</strong>，比 1 吨（1000 千克）还轻 80 千克，稳稳能过！”</p>
+      <p>“可要是再扛上第 7 袋呢？”李叔试着往前一挪，小美连忙摇手：“920 再加 90 就变成 <strong>1010 千克</strong>啦！哪怕只超过 10 千克，也是超重，咱们留着第 7 袋等会儿再跑一趟！”李叔佩服地竖起大拇指，稳稳推着 6 袋栗子驶上了青石拱桥。</p>
+      <div class="insight-box">大白话发现：判断能不能过限重桥，既要算清“几袋货物一共多重”，也别忘加上车和人本身的重量，最后全部换成千克，和 1000 千克限重比大小。</div>
+    </article>
+
+    <section class="story-card">
+      <h2>金光里的铜铃声</h2>
+      <p>午前的太阳彻底驱散了溪面上的薄雾，把青石桥的每一块苔石都照得暖融融的。周伯轻轻拉动绳索，过磅亭檐下的黄铜铃发出清脆的一声“叮当”，像是在给每一辆平安过桥的木车鼓掌。小美啃着桂花阿婆送来的温热桂花糕，把小本子收进帆布挎包——原来藏在秤盘上的克、千克与吨，就像三个大小不同的小积木，只要先换到同一把尺子上，再复杂的过桥谜题都能迎刃而解。</p>
+
+      <details class="chat-card">
+        <summary>读完聊一句（点开看看生活里的小秤盘）</summary>
+        <p>下次进电梯或经过小区门口的限重牌时，可以抬头看看上面写着“限载多少千克”或“限重多少吨”：如果一台电梯限载 1000 千克，大概相当于多少个小朋友一起站进去呢？</p>
+      </details>
+
+      <div class="end-cta">
+        <div>
+          <h3>四笔过桥记录全解开啦！</h3>
+          <p>去配套练习挑战 8 道闯关题（含 4 选 2 单位辨析、撤图独立算与 2 道复训回访），交作业生成成绩单吧。</p>
+        </div>
+        <a class="cta-link" href="../stone-bridge-lianxi/">去挑战配套练习 →</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="插画放大预览">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="关闭大图">×</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="../common/nav.js"></script>
+  <script src="story.js"></script>
+</body>
+</html>

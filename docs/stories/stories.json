@@ -3,12 +3,34 @@
   "generated": "2026-12-28",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 134,
-    "stories": 66,
-    "practices": 68
+    "items": 136,
+    "stories": 67,
+    "practices": 69
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "stone-bridge",
+      "type": "story",
+      "title": "青石桥的过桥秤",
+      "date": "2026-12-28",
+      "path": "stone-bridge/",
+      "desc": "薄雾清晨的青石桥过磅亭：跟小美和周伯拆穿 1 吨棉花与 1000 千克青石砖的轻重错觉、用四格托盘守住 4 千克 25 克＝4025 克中间补 0、拆捆算清 2 吨减 700 千克，再一袋袋过磅核验 6 袋栗子安全过桥。",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/stone-bridge/",
+      "theme": "生活小侦探。单主线聚焦“质量单位换算与限重过桥”：1 吨＝1000 千克且质量与体积无关、同数字不同单位先统一（600 克＜6 千克）、千克与克复合换算中间补 0（4 千克 25 克＝4025 克）、吨减千克统一单位（2 吨－700 千克＝1300 千克）及连车带货与限重 1 吨比较（380＋90×6＝920＜1000，7 袋 1010 超重）。",
+      "used_slug": "stone-bridge"
+    },
+    {
+      "id": "stone-bridge-lianxi",
+      "type": "practice",
+      "title": "青石桥的过桥秤配套练习",
+      "date": "2026-12-28",
+      "path": "stone-bridge-lianxi/",
+      "desc": "八题：1 吨稻草与 1000 千克铁块轻重辨析、6 千克 35 克中间补 0 换算、单位比较 4 选 2 多选、3 吨苹果运走 1200 千克求剩、小货车装 5 箱水果限重求和、20 袋大米撤图换吨，及两道近期退位减与分数不等式复训回访。",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/stone-bridge-lianxi/",
+      "total": 8,
+      "reportId": "stone-bridge-lianxi"
+    },
     {
       "id": "winter-bazaar",
       "type": "story",
