@@ -5,12 +5,13 @@
 机器可读：[stories.json](stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）  
 已占用的 id：[reserved-slugs.json](reserved-slugs.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/reserved-slugs.json)）
 
-当前目录共 132 条：故事 65 篇，练习 67 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
+当前目录共 134 条：故事 66 篇，练习 68 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
 
 ## 故事
 
 | id | 日期 | 标题 | 主题（防重复时先看这列） | 页面 |
 |---|---|---|---|---|
+| `winter-bazaar` | 2026-12-28 | 冬日书市的双格木匣 | 校园日常与好友协作。单主线聚焦“一对一配对求差”（1919 字、9 图 4 互动）：4 对书单差乘套数 `(14－9)×4＝20` 与总价相减对照、分清“多 8 块”与“多 2 碟”的双算法 `20÷4－12÷4` 与 `(20－12)÷4`、5 份整提总差还原 1 份单差 `(45－25)÷5＝4`，以及 1 盏灯对 3 枚书签一捆的不对称反例 `35－21÷3＝28`（严禁乱套括号），覆盖 `M-20260927-046/053`、`M-20261217-373`、`M-20261004-059`、`M-20261014-092/102`、`M-20261220-399`，练习末尾复训 `M-20261223-423` 与 `M-20261220-403`。 | [winter-bazaar/](https://qinkaibao.github.io/shuxue-kejian/winter-bazaar/) |
 | `whale-seam` | 2026-12-27 | 小鲸游不过那条白线 | 小美修补一片纸海。两卷合起来够长，为什么剪不出三张整页？区分一卷的余量和两卷的总长，用毫米量白缝，试出不同的拼法。 | [whale-seam/](https://qinkaibao.github.io/shuxue-kejian/whale-seam/) |
 | `quilt-mice` | 2026-12-27 | 被窝里还有谁？ | 鞋盒影子戏。让同一排纸偶演两拨客人，用两色纽扣辨认等量进出和两次增加，比较 8＋5－8－5 与 8＋5－8＋5。 | [quilt-mice/](https://qinkaibao.github.io/shuxue-kejian/quilt-mice/) |
 | `airship-scale` | 2026-12-25 | 飞艇舱里的隐形砝码 | 奇幻小机关/解谜。9 岁三年级精简篇幅（1824 字、9 图 4 互动）：天平等量替换先传总重再平均分（1 石 12kg＝2 鹰＝3 灯 → 1 鹰 6kg、1 灯 4kg）、比较关系传递画在同一根标尺（云朵 0、风铃 +9、月牙 +4 → 云朵最轻）、括号整体打包逆推 `6×(□+3)=48` 与漏括号错算两步倒推（`48+□÷3=52` 推 `□=12` 再算 `(48+12)÷3=20`）、同样多送出不同数量后成 4 倍的差倍线段图（左送 25、右送 7、差 18 占 3 份 → 原来各 31 颗），覆盖 `M-20261028-182/181`、`M-20261014-098`、`M-20261017-122`、`M-20261004-061`，练习末尾复训近期分数与退位减（`M-20261224-427/428/429`、`M-20261220-402`）。 | [airship-scale/](https://qinkaibao.github.io/shuxue-kejian/airship-scale/) |
@@ -81,6 +82,7 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
+| `winter-bazaar-lianxi` | 2026-12-28 | 冬日书市的双格木匣配套练习 | 8 / winter-bazaar-lianxi | [winter-bazaar-lianxi/](https://qinkaibao.github.io/shuxue-kejian/winter-bazaar-lianxi/) |
 | `whale-seam-lianxi` | 2026-12-27 | 小鲸游不过那条白线配套练习 | 6 / whale-seam-lianxi | [whale-seam-lianxi/](https://qinkaibao.github.io/shuxue-kejian/whale-seam-lianxi/) |
 | `quilt-mice-lianxi` | 2026-12-27 | 被窝里还有谁？配套练习 | 6 / quilt-mice-lianxi | [quilt-mice-lianxi/](https://qinkaibao.github.io/shuxue-kejian/quilt-mice-lianxi/) |
 | `airship-scale-lianxi` | 2026-12-25 | 飞艇舱里的隐形砝码配套练习 | 8 / airship-scale-lianxi | [airship-scale-lianxi/](https://qinkaibao.github.io/shuxue-kejian/airship-scale-lianxi/) |

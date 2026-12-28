@@ -1,6 +1,8 @@
 {
   "note": "这些 id 已在首页或目录中占用，新篇不要再用。练习页惯用 <story-id>-lianxi，reportId 必须全站唯一。",
   "ids": [
+    "winter-bazaar",
+    "winter-bazaar-lianxi",
     "whale-seam",
     "whale-seam-lianxi",
     "binggan",

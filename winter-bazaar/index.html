@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>冬日书市的双格木匣 · 三年级上册数学互动绘本</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="book-bar">
+    <div class="book-bar-inner">
+      <div class="book-brand">
+        <span class="brand-badge">匣</span>
+        <span>冬日书市的双格木匣</span>
+      </div>
+      <div class="bar-actions">
+        <button type="button" class="pill-btn" id="fontToggle" aria-pressed="false">大字阅读</button>
+      </div>
+    </div>
+    <div class="progress-strip">
+      <span id="solvedCounter">已解开市集账匣：0 / 4</span>
+      <div class="chapter-dots" role="navigation" aria-label="章节跳转">
+        <button type="button" class="chap-dot current" data-jump="ch1">第 1 章</button>
+        <button type="button" class="chap-dot" data-jump="ch2">第 2 章</button>
+        <button type="button" class="chap-dot" data-jump="ch3">第 3 章</button>
+        <button type="button" class="chap-dot" data-jump="ch4">第 4 章</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="book">
+    <section class="cover-card">
+      <div class="cover-art">
+        <img src="images/01-cover.webp" width="1200" height="675" fetchpriority="high" alt="飘着细雪的校园红砖走廊檐下亮着暖黄折纸灯笼，穿枣红棉马甲系米白围巾的小美和穿藏青毛衣的林林站在图书手作市集木摊前，桌上摆着装绘本与银杏木书签的双格木匣和两杯热山楂茶" data-zoom="1" />
+        <span class="zoom-hint">点击放大看插画</span>
+      </div>
+      <div class="cover-body">
+        <span class="cover-tag">三年级上册 · 校园日常与好友协作 · 配对求差、装碟双解与不对称拆单</span>
+        <h1>冬日书市的双格木匣</h1>
+        <p class="cover-lead">细碎的雪花飘进红砖走廊，檐下的折纸灯笼漾着暖光，空气里满是烤松子和热山楂茶的甜香。学校一年一度的冬日图书手作市集开张了！小美和好友林林守着双格木匣，要在热热闹闹的换书、装碟、拆提篮与解书签里，解开四笔容易让人第一眼看走眼的配对账。</p>
+        <div class="clue-rack" aria-label="四笔市集账匣进度">
+          <span class="clue-badge" data-clue="1">① 四对换书券</span>
+          <span class="clue-badge" data-clue="2">② 方酥小竹碟</span>
+          <span class="clue-badge" data-clue="3">③ 五格热茶篮</span>
+          <span class="clue-badge" data-clue="4">④ 银杏书签捆</span>
+        </div>
+      </div>
+    </section>
+
+    <article class="story-card" id="ch1">
+      <span class="chap-pill">第 1 / 4 章</span>
+      <h2>少算了一半的找零匣</h2>
+      <p>细碎的雪花飘进红砖走廊，檐下挂着风筝社扎的暖黄折纸灯笼，空气里满是烤松子和热山楂茶甜丝丝的香气。今天是学校一年一度的冬日图书手作市集，小美系着米白围巾，和好友林林守着一张铺了格子布的木摊桌，桌中央摆着一只专门用来配对核账的双格木匣。</p>
+      <p>开集铃刚响，二年级班主任陈老师就披着雪花匆匆走来。他原本给班里定了 <strong>4 本精装《星空童话》</strong>，每本 <strong>14 元</strong>，钱都已经按原价放进了木匣；可临吹集合哨前，他又转身改了主意：“小美，我们班刚建好自然角，还是换成那 <strong>4 本《昆虫日记》</strong>吧，每本 <strong>9 元</strong>！我先去操场整队，你帮我算算一共少花多少元，一会儿把差价退回找零匣就行！”</p>
+      <p>林林把两排书整整齐齐摆到桌面上：上排是 4 本深蓝封面的《星空童话》，下排正对着摆上 4 本草绿封面的《昆虫日记》。小美捏起粉笔，刚想在黑板上先算 14 乘 4、再算 9 乘 4，目光忽然落在上下对齐的书脊上——每一本蓝书底下，都刚好垫着一本绿书，像排好队的四对小搭档。</p>
+      <figure class="story-fig">
+        <img src="images/02-ch1-books.webp" width="1200" height="675" loading="lazy" decoding="async" alt="格子桌布的木摊上上下对齐摆着两排书：上排是4本深蓝星空封面的精装书，下排正对着摆着4本草绿昆虫树叶封面的笔记本，小美捏着粉笔望着4对书思考" data-zoom="1" />
+        <figcaption>上排摆着 4 本每本 14 元的《星空童话》，下排对齐摆着 4 本每本 9 元的《昆虫日记》——整排换完一共能省下多少元？</figcaption>
+      </figure>
+      <p>“咦，换 1 本能省几元？换 4 本一共能省几元呢？”小美盯着四对书眨了眨眼。</p>
+
+      <section class="widget-box" id="widget1">
+        <span class="widget-kicker">互动机关 1 · 先猜一猜，再动手试</span>
+        <p class="widget-prompt">4 本 14 元的蓝书换成 4 本 9 元的绿书，一共少花多少元？先选一个直觉猜测，再切换两种算法比比看！</p>
+        <div class="svg-stage" id="svgW1"></div>
+        <div class="w-btn-row" id="w1GuessRow">
+          <button type="button" class="w-btn" data-w1-guess="5">我猜：省 5 元</button>
+          <button type="button" class="w-btn" data-w1-guess="16">我猜：省 16 元</button>
+          <button type="button" class="w-btn" data-w1-guess="20">我猜：省 20 元</button>
+        </div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" data-w1-mode="pair">① 一对一连成 4 对算差</button>
+          <button type="button" class="w-btn" data-w1-mode="total">② 先算两排总价再相减</button>
+        </div>
+        <div class="w-status" id="w1Status">先点上方一个猜测，再切换两种办法看看 4 对书一共省下多少元。</div>
+      </section>
+
+      <figure class="story-fig">
+        <img src="images/03-ch1-coins.webp" width="1200" height="675" loading="lazy" decoding="async" alt="木摊上的4对蓝绿书之间，每一对中间都夹着1张印着数字5的金黄色游园代用券，共4张代用券，小美和林林在找零木匣旁开心微笑" data-zoom="1" />
+        <figcaption>每一对书省下 1 张 5 元代用券，4 对书夹齐 4 张 5 元券，正好退回 20 元。</figcaption>
+      </figure>
+      <p>小美伸出食指，从左到右一对一对点过去：“第一对，14 元换成 9 元，省下 14 － 9 ＝ 5 元；第二对也省 5 元，第三对、第四对统统省 5 元！4 对合起来就是 <strong>(14 － 9) × 4 ＝ 5 × 4 ＝ 20 元</strong>！”</p>
+      <p>林林在旁边用总价验了一遍：“4 本蓝书 14 × 4 ＝ 56 元，4 本绿书 9 × 4 ＝ 36 元，56 － 36 也是 <strong>20 元</strong>！一对一对看连退位减法都省啦！”小美笑着数出 4 张 5 元游园代用券，稳稳夹进四对书中间。</p>
+      <div class="insight-box">大白话发现：两样东西买同样多份时，既可以分别算出总价再相减，也可以先把“一上一下”配成一对，用小括号括住 1 对差多少，再乘有几对。</div>
+    </article>
+
+    <article class="story-card" id="ch2">
+      <span class="chap-pill">第 2 / 4 章</span>
+      <h2>多出八块，还是多出两碟？</h2>
+      <p>陈老师的书刚包好，隔壁烘焙社的阿橘就端着两只热气腾腾的大木盘跑来支援，盘角还摆着一只彩色小纸花。左盘整齐码着 <strong>20 块</strong>金黄酥脆的蜜橘方酥，右盘整齐码着 <strong>12 块</strong>粉扑扑的蔓越莓方酥。</p>
+      <p>“市集按碟卖，<strong>每 4 块方酥装进 1 只小竹碟</strong>！”阿橘把一摞空竹碟放到桌角，擦了擦额头问，“林林正准备做标记呢，蜜橘方酥比蔓越莓方酥<strong>多装几碟</strong>呀？”</p>
+      <p>小美看了一眼两盘的数字，心里一算 20 减 12 等于 8，粉笔尖刚碰到小黑板，差点顺手写下“多 8 碟”——手腕在半空猛地刹住了：“不对不对！8 是多出来的 <strong>8 块方酥</strong>，可 1 只竹碟要装 4 块呢！要是报成多 8 碟，可就闹笑话啦！”</p>
+      <figure class="story-fig">
+        <img src="images/04-ch2-pastries.webp" width="1200" height="675" loading="lazy" decoding="async" alt="木摊上并排摆着两只长方木托盘：左盘按5列4行码着20块金黄蜜橘方酥，右盘按3列4行码着12块粉红蔓越莓方酥，桌角叠着一摞空竹碟，小美举着小黑板及时停住粉笔" data-zoom="1" />
+        <figcaption>左盘码着 20 块蜜橘方酥，右盘码着 12 块蔓越莓方酥，每 4 块装一碟——左盘到底多装几碟？</figcaption>
+      </figure>
+
+      <section class="widget-box" id="widget2">
+        <span class="widget-kicker">互动机关 2 · 先猜一猜，再动手试</span>
+        <p class="widget-prompt">20 块蜜橘方酥和 12 块蔓越莓方酥，每 4 块装 1 碟。先猜猜多装几碟，再动手试试两种装碟办法！</p>
+        <div class="svg-stage" id="svgW2"></div>
+        <div class="w-btn-row" id="w2GuessRow">
+          <button type="button" class="w-btn" data-w2-guess="8">我猜：多 8 碟</button>
+          <button type="button" class="w-btn" data-w2-guess="2">我猜：多 2 碟</button>
+          <button type="button" class="w-btn" data-w2-guess="3">我猜：多 3 碟</button>
+        </div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" data-w2-mode="each">① 先各自装进竹碟再比</button>
+          <button type="button" class="w-btn" data-w2-mode="diff">② 先留出多出的 8 块再装碟</button>
+        </div>
+        <div class="w-status" id="w2Status">先选一个猜测，再点下方两种装法，看清“多几块”和“多几碟”的区别。</div>
+      </section>
+
+      <figure class="story-fig">
+        <img src="images/05-ch2-plates.webp" width="1200" height="675" loading="lazy" decoding="async" alt="木桌上上下两排圆竹碟整齐对齐：上排5只竹碟每碟4块金黄方酥，下排对齐前3只竹碟每碟4块粉红方酥，小美在右上多出的2只竹碟旁放上2颗小蜜橘作记号" data-zoom="1" />
+        <figcaption>上排装满 5 碟，下排装满 3 碟，右上角多出的正好是摆着小蜜橘的 2 碟。</figcaption>
+      </figure>
+      <p>两人动手把方酥往小竹碟里分装。先看左盘：20 块蜜橘方酥每 4 块装一碟，<strong>20 ÷ 4 ＝ 5 碟</strong>；再看右盘：12 块蔓越莓方酥每 4 块装一碟，<strong>12 ÷ 4 ＝ 3 碟</strong>。上下两排竹碟对齐一摆，<strong>5 － 3 ＝ 2 碟</strong>，上排右边清清楚楚多出 2 只小竹碟！</p>
+      <p>“还可以更快呢！”小美用手掌虚掩住两盘左边同样多的 12 块，“先把一样多的 12 块抵消掉，左盘只多出 20 － 12 ＝ 8 块；每 4 块装一碟，<strong>(20 － 12) ÷ 4 ＝ 8 ÷ 4 ＝ 2 碟</strong>！”两人笑着在那两只多出来的竹碟旁摆上 2 颗小蜜橘作记号。</p>
+      <div class="insight-box">大白话发现：做题先看清问的是“多几块”还是“多几碟”——算出多 8 块只是半路驿站，还要按每 4 块一碟装进去，才到终点。</div>
+    </article>
+
+    <article class="story-card" id="ch3">
+      <span class="chap-pill">第 3 / 4 章</span>
+      <h2>被雪水糊住的单杯牌</h2>
+      <p>午后雪花飘得更密了，走廊拐角吹来一阵凉风。科学社送来两只热乎乎的五格木提盘：左盘摆着 <strong>5 杯</strong>红亮亮的冰糖山楂茶，整提挂牌写着“<strong>5 杯共 25 元</strong>”；右盘摆着 <strong>5 盒</strong>系麻绳的松仁脆饼，整提挂牌写着“<strong>5 盒共 45 元</strong>”。</p>
+      <p>可立在摊位前写着“单买 1 杯山楂茶比 1 盒松仁脆饼少（ ）元”的小木牌，偏偏被飘进来的雪花打湿，数字糊成了一团水印。一个扎羊角辫的一年级小妹妹踮起脚尖，数着兜里的零花钱问：“姐姐，我只买 <strong>1 杯</strong>热茶，比买 <strong>1 盒</strong>脆饼少花几元呀？”</p>
+      <p>小美瞄见两只提盘上的 45 元和 25 元，脑海里第一个蹦出来的念头又是 45 减 25 等于 20——她自己先扑哧乐了：“好险！1 杯热茶总共才几块钱，哪可能便宜 20 元呀！20 元是整整 5 杯和 5 盒合在一起差出来的！”</p>
+      <figure class="story-fig">
+        <img src="images/06-ch3-baskets.webp" width="1200" height="675" loading="lazy" decoding="async" alt="飘雪走廊的木摊上并排摆着两只长木提盘：左盘一排5杯冒热气的红山楂茶，右盘一排5盒系麻绳的松仁脆饼，旁边立着被雪花洇湿的小木牌，扎羊角辫的小妹妹仰头询问小美" data-zoom="1" />
+        <figcaption>左盘 5 杯热山楂茶共 25 元，右盘 5 盒松仁脆饼共 45 元——单买 1 杯比 1 盒少花多少元呢？</figcaption>
+      </figure>
+
+      <section class="widget-box" id="widget3">
+        <span class="widget-kicker">互动机关 3 · 先猜一猜，再动手试</span>
+        <p class="widget-prompt">5 杯山楂茶共 25 元，5 盒松仁脆饼共 45 元。先猜猜单买 1 杯比 1 盒少几元，再把整提拆回单件验证！</p>
+        <div class="svg-stage" id="svgW3"></div>
+        <div class="w-btn-row" id="w3GuessRow">
+          <button type="button" class="w-btn" data-w3-guess="20">我猜：少 20 元</button>
+          <button type="button" class="w-btn" data-w3-guess="4">我猜：少 4 元</button>
+          <button type="button" class="w-btn" data-w3-guess="5">我猜：少 5 元</button>
+        </div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" data-w3-mode="unit">① 先各自除以 5 算单价</button>
+          <button type="button" class="w-btn" data-w3-mode="share">② 先算总差 20 元再平分 5 对</button>
+        </div>
+        <div class="w-status" id="w3Status">先点一个猜测，再试试把“5 份的总价”拆回“1 杯对 1 盒”。</div>
+      </section>
+
+      <figure class="story-fig">
+        <img src="images/07-ch3-pair.webp" width="1200" height="675" loading="lazy" decoding="async" alt="圆松木垫上并排摆着1杯冒热气的红山楂茶（前立数字5小木牌）和1盒系麻绳的松仁脆饼（前立数字9小木牌），扎羊角辫的小妹妹开心地望着小美和林林" data-zoom="1" />
+        <figcaption>拆到松木垫上一对一比：1 杯山楂茶 5 元，1 盒松仁脆饼 9 元，1 杯正好少 4 元。</figcaption>
+      </figure>
+      <p>小美从两只提盘里各取出 1 件，在干爽的圆松木垫上摆成一对：“5 盒松仁脆饼 45 元，1 盒就是 <strong>45 ÷ 5 ＝ 9 元</strong>；5 杯山楂茶 25 元，1 杯就是 <strong>25 ÷ 5 ＝ 5 元</strong>。<strong>9 － 5 ＝ 4 元</strong>，单买 1 杯比 1 盒少 4 元！”</p>
+      <p>林林拿干布擦净木牌，在旁边补上另一条妙算：“要是先把整提的总差 45 － 25 ＝ 20 元算出来，再平均分给提盘里的 5 对，<strong>(45 － 25) ÷ 5 ＝ 20 ÷ 5 ＝ 4 元</strong>，得数也一模一样！”小妹妹捧起暖烘烘的山楂茶杯，开心地朝两人挥了挥手。</p>
+      <div class="insight-box">大白话发现：已知“好几份的总价”、问的却是“1 份差多少”时，直接相减只是整提的总差；一定要除以份数回到 1 对 1，单件差才不会放大 5 倍。</div>
+    </article>
+
+    <article class="story-card" id="ch4">
+      <span class="chap-pill">第 4 / 4 章</span>
+      <h2>不肯配对的三枚木书签</h2>
+      <p>天色慢慢暗下来，红砖走廊檐下的折纸灯笼一盏接一盏亮起琥珀色的光。摊位上只剩最后两样宝贝：左边单独摆着手工社做的 <strong>1 盏松果走马灯</strong>，木牌标着 <strong>35 元</strong>；右边摆着 <strong>1 捆银杏叶木书签</strong>，红麻绳把 <strong>3 枚</strong>木书签绑在一起，木牌标着整捆 <strong>21 元</strong>。</p>
+      <p>最后一位逛市集的大哥哥停在摊前，指着走马灯问：“小美，<strong>1 盏走马灯比 1 枚木书签贵多少元</strong>？”</p>
+      <p>林林刚在上一单尝到了小括号的甜头，顺手在草稿纸上写下 <code>(35 － 21) ÷ 3</code>——可笔尖刚顿住，两人都愣了：35 减 21 等于 14，14 除以 3 根本除不开呀！</p>
+      <p>小美低头看看单独站着的 1 盏走马灯，又看看绑成一捆的 3 枚书签，一下子拍手笑了起来：“哈哈，这回两边<strong>不是同样多份</strong>啦！左边 35 元本来就只有 1 盏灯，右边 21 元却是 3 枚书签捆在一起的——哪能套上小括号把 1 盏灯也跟着除以 3 呀！”</p>
+      <figure class="story-fig">
+        <img src="images/08-ch4-bundle.webp" width="1200" height="675" loading="lazy" decoding="async" alt="傍晚亮起纸灯笼的走廊木摊上，左边摆着1盏发光的松果木灯和数字35木牌，右边摆着红绳绑成一捆的3枚银杏叶木书签和数字21木牌，小美指着两边恍然微笑" data-zoom="1" />
+        <figcaption>左边 35 元已经是 1 盏松果走马灯的单价，右边 21 元却是 3 枚木书签合捆的总价——这回该怎么列式？</figcaption>
+      </figure>
+
+      <section class="widget-box" id="widget4">
+        <span class="widget-kicker">互动机关 4 · 先猜一猜，再动手试</span>
+        <p class="widget-prompt">1 盏走马灯 35 元，3 枚木书签一捆共 21 元。求“1 盏灯比 1 枚书签贵几元”，先猜哪条算式对，再解开红麻绳看真相！</p>
+        <div class="svg-stage" id="svgW4"></div>
+        <div class="w-btn-row" id="w4GuessRow">
+          <button type="button" class="w-btn" data-w4-guess="bracket">我猜：(35 － 21) ÷ 3</button>
+          <button type="button" class="w-btn" data-w4-guess="raw">我猜：35 － 21</button>
+          <button type="button" class="w-btn" data-w4-guess="right">我猜：35 － 21 ÷ 3</button>
+        </div>
+        <div class="w-btn-row">
+          <button type="button" class="w-btn primary" id="w4Step1">① 解开红绳：先把 3 枚书签拆成单价</button>
+          <button type="button" class="w-btn" id="w4Step2" disabled>② 1 盏对 1 枚：算出单件差价</button>
+          <button type="button" class="w-btn" id="w4Trap">看看套括号错在哪</button>
+          <button type="button" class="w-btn" id="w4Reset">重置</button>
+        </div>
+        <div class="w-status" id="w4Status">先选上方一条算式猜一猜，再按 ①→② 解开红麻绳一步步验证。</div>
+      </section>
+
+      <figure class="story-fig">
+        <img src="images/09-ch4-finale.webp" width="1200" height="675" loading="lazy" decoding="async" alt="暮色微雪的红砖走廊亮满暖黄纸灯笼，木摊上1盏发光松果灯旁整齐摊开解开红绳后的3枚银杏叶木书签，小美和林林捧着热山楂茶开心碰杯" data-zoom="1" />
+        <figcaption>解开红麻绳拆出 1 枚书签 7 元，1 盏 35 元的松果走马灯正好比它贵 28 元。</figcaption>
+      </figure>
+      <p>小美轻轻解开书签上的红麻绳，把 3 枚银杏叶木书签并排摊开：“只把这 3 枚一捆的书签拆成单价就行，<strong>21 ÷ 3 ＝ 7 元</strong>，每枚木书签 7 元；左边的走马灯本来就是 1 盏 35 元，稳稳不动！再用 <strong>35 － 7 ＝ 28 元</strong>，写成综合算式就是 <strong>35 － 21 ÷ 3 ＝ 28 元</strong>，先算除法拆单件，再算减法比高低！”</p>
+      <div class="insight-box">大白话发现：只有两边份数一模一样时，才能套上小括号先减再一起乘或一起除；一边是单件、一边是整捆时，必须先用除法把整捆拆成 1 件，再一对一比高低。</div>
+    </article>
+
+    <section class="story-card">
+      <h2>灯笼影里的热山楂茶</h2>
+      <p>收摊的铜铃声顺着走廊轻轻摇响，雪花落在暖黄的纸灯笼罩上，化作一点点晶莹的水光。小美把最后留作纪念的一枚银杏叶木书签夹进故事书里，和林林一人捧起半杯温热的山楂茶碰了碰杯——原来不管是四对童话书、八块多出来的方酥，还是绑着红绳的小书签，只要先看清“谁和谁配成一对”，热闹市集里的每一笔账都会变得清清楚楚。</p>
+
+      <details class="chat-card">
+        <summary>读完聊一句（点开看看逛超市小话题）</summary>
+        <p>下次和爸爸妈妈逛超市时，找找货架上的“整提装”和“单件装”：如果 1 盒水彩笔标价 24 元，旁边 4 块橡皮绑成一包卖 12 元，不拿草稿纸，你能一眼说出 1 盒水彩笔比 1 块橡皮贵多少元吗？</p>
+      </details>
+
+      <div class="end-cta">
+        <div>
+          <h3>四笔市集配对账全解开啦！</h3>
+          <p>去配套练习挑战 8 道闯关题（含 4 选 2 辨析、撤图独立算与复训回访），交作业生成成绩单吧。</p>
+        </div>
+        <a class="cta-link" href="../winter-bazaar-lianxi/">去挑战配套练习 →</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="插画放大预览">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="关闭大图">×</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="../common/nav.js"></script>
+  <script src="story.js"></script>
+</body>
+</html>

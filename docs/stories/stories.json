@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 132,
-    "stories": 65,
-    "practices": 67
+    "items": 134,
+    "stories": 66,
+    "practices": 68
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "winter-bazaar",
+      "type": "story",
+      "title": "冬日书市的双格木匣",
+      "date": "2026-12-28",
+      "path": "winter-bazaar/",
+      "desc": "飘雪走廊的校园图书手作市集：跟小美和林林守着双格木匣，在换书、装竹碟、拆五格热茶盘和解开三枚银杏木书签里，看清“谁和谁配成一对”的差价奥秘。",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/winter-bazaar/",
+      "theme": "校园日常与好友协作。单主线聚焦“一对一配对求差”：单套差乘套数 `(14－9)×4＝20`、分清“多 8 块”与“多 2 碟”的双算法、5 份整提总差还原 1 份单差 `(45－25)÷5＝4`，以及单件对整捆不乱套括号 `35－21÷3＝28`。",
+      "used_slug": "winter-bazaar"
+    },
+    {
+      "id": "winter-bazaar-lianxi",
+      "type": "practice",
+      "title": "冬日书市的双格木匣配套练习",
+      "date": "2026-12-28",
+      "path": "winter-bazaar-lianxi/",
+      "desc": "八题：7 对画笔配对求总差、山楂球多几颗与多几盒辨析、6 本团购还原单本差、双算法 4 选 2 多选、地球仪对整盒钢笔拆单、足球跳绳撤图迁移，及两道近期分数剩余量与倍数补差复训回访。",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/winter-bazaar-lianxi/",
+      "total": 8,
+      "reportId": "winter-bazaar-lianxi"
+    },
     {
       "id": "whale-seam",
       "type": "story",
