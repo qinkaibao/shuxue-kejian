@@ -32,7 +32,8 @@
   function entry(q){
     if(q.kind==='number') return `<label><input aria-label="${q.title}的答案" type="text" inputmode="numeric" maxlength="8" autocomplete="off">${q.unit}</label>`;
     const shells=q.kind==='shells';
-    return `<div class="${shells?'shells':'choices'}">`+(shells?range(10):q.options).map((value,i)=>
+    const cls=shells?'shells':(q.kind==='multiple'?'choices is-multi':'choices');
+    return `<div class="${cls}">`+(shells?range(10):q.options).map((value,i)=>
       `<button type="button" aria-pressed="false" data-item="${i}" ${shells?'aria-label="第'+(i+1)+'枚贝壳"':''}>${shells?shell:value}</button>`).join('')+'</div>';
   }
   function progress(){
@@ -84,9 +85,10 @@
   }
   questions.forEach((q,i)=>{
     const form=document.createElement('form');
+    const isMulti=q.kind==='multiple';
     form.className='q-card';form.id='box-'+q.id;form.setAttribute('aria-labelledby','title-'+q.id);
-    form.innerHTML=`<h2 id="title-${q.id}">${i+1}　${q.title}</h2>
-      <p class="question">${q.brief}</p>${diagram(q.id)}${entry(q)}
+    form.innerHTML=`<h2 id="title-${q.id}">${i+1}　${q.title}${isMulti?'<span class="multi-badge">多选</span>':''}</h2>
+      <p class="question">${q.brief}</p>${isMulti?'<p class="multi-tip">提示：把说得对的选项全部点亮，再点“提交答案”。</p>':''}${diagram(q.id)}${entry(q)}
       <button class="submit primary" type="submit">提交答案</button>
       <p id="fb-${q.id}" class="fb" role="status"></p>
       <details hidden><summary>卡住了？点开看思路提示</summary><p>${q.hint}</p><p>${q.explain}</p></details>`;
@@ -116,12 +118,17 @@
     KejianReport.restorePractice({pageId,questions,solved,misses,mark:feedback,paint:progress});
     questions.forEach(q=>{paint(q);feedback(q)});
   }
-  SiteNav.mount({title:'碰鼻子湾的小练习',pageId,reportId:pageId,report:true,reading:false,total:questions.length,progress,dir:'../index.html'});
+  SiteNav.mount({title:'小鲸游不过那条白线配套练习',pageId,reportId:pageId,report:true,reading:false,total:questions.length,progress,dir:'../index.html'});
   $('snMap').textContent='选题';
   $('handIn').onclick=()=>KejianReport.submit();
   $('review').onclick=()=>KejianReport.open();
   window.addEventListener('kejian-progress-synced',e=>{if(e.detail?.pageId===pageId)restore()});
-  const mounted=KejianReport.mount({id:pageId,name:'小鲸游不过那条白线配套练习',questions,noButton:true});
+  const mounted=KejianReport.mount({
+    id:pageId,
+    name:'小鲸游不过那条白线配套练习',
+    questions:questions.map(q=>({id:q.id,brief:q.brief,tag:q.tag,category:q.category||q.tag})),
+    noButton:true
+  });
   restore();
   mounted.then(restore);
 })();

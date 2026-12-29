@@ -57,7 +57,6 @@
     function update(){
       const short=step===2?164:0;
       const length=step===0?769:198+short;
-      // The scale stays fixed across steps. Only the final comparison is enlarged.
       const w=0.38;
       root.querySelector('.sketch').innerHTML=svg(113,
         label(170,18,['原来的长卷','剩下的长卷','长卷和小卷接起来'][step]+'　'+length+' 毫米')+
@@ -113,6 +112,7 @@
       '<g transform="translate(0 61) scale(.8)">'+whale+'</g><g transform="translate(340 48) scale(-1 1)">'+whale+'</g>'+
       label(170,81,'？',red,23)+label(170,107,'一页',ink,14));
     const root=$('join'), slider=$('seam');
+    const minus=root.querySelector('.minus'), plus=root.querySelector('.plus');
     function update(){
       const a=+slider.value,b=100-a;
       const l=Math.min(98,a),r=Math.min(64,b),gap=100-l-r;
@@ -124,11 +124,15 @@
         (gap?rect(from,35,to-from,46,'#fff2d8'):'')+
         label(170,104,gap?`白缝宽 ${gap} 毫米`:`${a}＋${b}＝100（毫米）`,gap?red:sea));
       root.querySelector('output').textContent=a+' 毫米';
+      if(minus) minus.disabled=a<=0;
+      if(plus) plus.disabled=a>=100;
       root.querySelector('.note').textContent=gap ? `${a>98?'左':'右'}边的余纸短了 ${gap} 毫米。往${a>98?'左':'右'}挪挪接缝。` :
         a===50 ? '两边一样长，各占一页的二分之一。' :
         a===98 ? '能拼满。右边只有两毫米宽，怎样能让它好拿一点？' : '能拼满！还有别的拼法吗？';
     }
     slider.oninput=update;
+    if(minus) minus.onclick=()=>{slider.value=Math.max(0,Number(slider.value)-2);update()};
+    if(plus) plus.onclick=()=>{slider.value=Math.min(100,Number(slider.value)+2);update()};
     root.querySelectorAll('[data-x]').forEach(b=>{b.onclick=()=>{slider.value=b.getAttribute('data-x');update()}});
     update();
   }
@@ -140,7 +144,7 @@
   setupPages(); setupRolls(); setupCuts(); setupSeam(); fractions();
   SiteNav.mount({title:'小鲸游不过那条白线',pageId:'whale-seam',reading:true,dir:'../index.html',
     progress:()=>{
-      const chapter=Array.from(document.querySelectorAll('h2.chap')).filter(h=>h.getBoundingClientRect().top <= $('siteNav').offsetHeight+32).length;
+      const chapter=Array.from(document.querySelectorAll('h2.chap')).filter(h=>h.getBoundingClientRect().top <= 220).length;
       return '第 '+Math.max(1,chapter)+' / 4 章';
     }
   });

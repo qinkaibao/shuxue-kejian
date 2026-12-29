@@ -11,7 +11,7 @@ a{color:var(--sea);text-underline-offset:.25em}
 button,input,summary{font:inherit;color:inherit}
 button,summary,input[type=range]{touch-action:manipulation;cursor:pointer}
 button,.primary{font-size:16px;line-height:1.45;font-weight:650;background:#fff;border:1.5px solid #9bbdbf;border-radius:12px;padding:10px 15px;min-height:45px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
-button:disabled{cursor:default}
+button:disabled{cursor:default;opacity:.5}
 :focus-visible{outline:3px solid #be5206;outline-offset:3px}
 button:active:enabled{transform:translateY(1px)}
 button[aria-pressed=true],.primary,.next,.cut{color:white;background:#046771;border-color:#046771}
@@ -49,8 +49,10 @@ figure{margin:24px auto}
 .pages button{background:#fffefa;border-radius:9px;padding:0;border:2px solid #abbebc;aspect-ratio:1;overflow:hidden}
 .pages svg{display:block;width:100%;height:100%}
 .pages button[aria-pressed=true]{border-color:#a5570b;outline:2px solid #f9c55e}
-#join label{display:block;font-weight:600}
-#join input{display:block;width:100%;height:42px;margin:0;accent-color:var(--sea)}
+#join label{display:block;font-weight:600;margin-top:8px}
+#join .stepper{display:flex;align-items:center;gap:10px;margin:6px 0 10px}
+#join .step{min-width:44px;min-height:44px;padding:0;font-size:20px;line-height:1;flex:0 0 44px}
+#join input{display:block;width:100%;height:42px;margin:0;accent-color:var(--sea);flex:1}
 #join .controls{margin:0 0 8px}
 #join button{padding:8px 12px}
 .finish{text-align:center;font-size:var(--prompt);margin-top:36px}
@@ -91,8 +93,12 @@ summary{font-weight:650}
 .q-card h2{font:700 1.15em/1.45 var(--sans);margin:0 0 14px;color:var(--sea)}
 .q-card fieldset{border:0;padding:0;min-width:0;margin:0}
 .q-card .question{font-size:1.1em}
+.multi-badge{display:inline-block;margin-left:8px;padding:2px 9px;border-radius:999px;font-size:.76em;font-weight:700;background:#ffe3aa;color:#8f3525;vertical-align:middle}
+.multi-tip{font-size:.9em;color:#8f3525;font-weight:600;margin:-.35em 0 .85em}
 .choices{display:grid;gap:9px}
-.choices button{text-align:left;justify-content:start;font-weight:500}
+.choices button{text-align:left;justify-content:start;font-weight:500;gap:10px}
+.choices.is-multi button::before{content:"☐";font-size:1.15em;line-height:1;flex:0 0 auto}
+.choices.is-multi button[aria-pressed=true]::before{content:"☑"}
 .q-card .submit{min-width:9em;margin-top:16px}
 .q-card .fb{margin:8px 0 0;color:#8e3f0a;font-weight:600}
 .q-card .fb:empty,.done .submit,.done details,[hidden]{display:none!important}
