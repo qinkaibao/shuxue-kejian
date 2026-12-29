@@ -5,7 +5,7 @@
   const $=id=>document.getElementById(id);
   const range=n=>Array.from({length:n},(_,i)=>i);
   function diagram(id) {
-    let picture='',alt='';
+    let picture='',alt='',height=90;
     if (id==='q2') {
       alt='上面是十二张小画，下面是六个待装的信封，其中三个有红色邮票。';
       const pictures=range(12).map(i=>
@@ -16,12 +16,19 @@
       ).join('');
       picture=pictures+envelopes;
     } else if(id==='q4') {
-      alt='四个框，每框五格。第一个框用橙色标出。';
-      picture=range(4).map(i=>
-        `<g transform="translate(${2+85*i} 17)"><rect width="80" height="56" rx="6" stroke="#31596b" fill="${i===0?'#f6bd6f':'#cce6e8'}"/>${range(5).map(j=>`<rect x="${5+j*14.5}" y="8" width="12" height="40" rx="1" fill="#fffdf7" stroke="#70858e"/>`).join('')}</g>`
+      height=116;
+      alt='上面有两排共二十张空白小画纸，下面是四个一样大的空框，第一个框标着橙色与四分之一。';
+      const cards=range(20).map(i=>{
+        const col=i%10, row=Math.floor(i/10);
+        return `<rect x="${22+col*30}" y="${6+row*22}" width="22" height="16" rx="2" fill="#fffdf7" stroke="#7d959e"/>`;
+      }).join('');
+      const boxes=range(4).map(i=>
+        `<g transform="translate(${8+82*i} 62)"><rect width="74" height="44" rx="7" stroke="#31596b" stroke-width="1.4" fill="${i===0?'#f6bd6f':'#d7ecee'}"/>`+
+        `<text x="37" y="27" text-anchor="middle" font-size="13" font-weight="700" fill="${i===0?'#6e2c14':'#31596b'}">${i===0?'1/4（？）':'1/4'}</text></g>`
       ).join('');
+      picture=cards+boxes;
     } else return '';
-    return `<div class="sketch"><svg viewBox="0 0 340 90" role="img" aria-label="${alt}">${picture}</svg></div>`;
+    return `<div class="sketch"><svg viewBox="0 0 340 ${height}" role="img" aria-label="${alt}">${picture}</svg></div>`;
   }
   function entry(q) {
     if(q.kind==='number') return `<label><input aria-label="${q.title}的答案" type="text" inputmode="numeric" maxlength="8" autocomplete="off">${q.unit}</label>`;
@@ -31,7 +38,8 @@
       const print='<svg aria-hidden="true" viewBox="0 0 48 40"><ellipse cx="24" cy="20" rx="17" ry="8" fill="currentColor" transform="rotate(-14 24 20)"/></svg>';
       return `<button type="button" aria-pressed="false" data-item="${i}" ${name}>${pairs?print:value}</button>`;
     });
-    return `<div class="${pairs?'pairs':'choices'}">${buttons.join('')}</div>`;
+    const cls=pairs?'pairs':(q.kind==='multiple'?'choices is-multi':'choices');
+    return `<div class="${cls}">${buttons.join('')}</div>`;
   }
   function progress(){
     const status=questions.filter(q=>solved[q.id]).length+' / '+questions.length+' 题';
@@ -87,9 +95,10 @@
   }
   questions.forEach((q,i)=>{
     const form=document.createElement('form');
+    const isMulti=q.kind==='multiple';
     form.className='q-card';form.id='box-'+q.id;form.setAttribute('aria-labelledby','title-'+q.id);
-    form.innerHTML=`<h2 id="title-${q.id}">${i+1}　${q.title}</h2>
-      <p class="question">${q.brief}</p>${diagram(q.id)}${entry(q)}
+    form.innerHTML=`<h2 id="title-${q.id}">${i+1}　${q.title}${isMulti?'<span class="multi-badge">多选</span>':''}</h2>
+      <p class="question">${q.brief}</p>${isMulti?'<p class="multi-tip">提示：点选所有正确的算式，再点“提交答案”。</p>':''}${diagram(q.id)}${entry(q)}
       <button class="submit primary" type="submit">提交答案</button>
       <p id="fb-${q.id}" class="fb" role="status"></p>
       <details hidden><summary>卡住了？点开看思路提示</summary><p>${q.hint}</p><p>${q.explain}</p></details>`;
@@ -119,12 +128,17 @@
     KejianReport.restorePractice({pageId,questions,solved,misses,mark:feedback,paint:progress});
     questions.forEach(q=>{paint(q);feedback(q)});
   }
-  SiteNav.mount({title:'雪地里的小练习',pageId,reportId:pageId,report:true,reading:false,total:questions.length,progress,dir:'../index.html'});
+  SiteNav.mount({title:'等我穿好另一只袜子配套练习',pageId,reportId:pageId,report:true,reading:false,total:questions.length,progress,dir:'../index.html'});
   $('snMap').textContent='选题';
   $('handIn').onclick=()=>KejianReport.submit();
   $('review').onclick=()=>KejianReport.open();
   window.addEventListener('kejian-progress-synced',e=>{if(e.detail?.pageId===pageId)restore()});
-  const mounted=KejianReport.mount({id:pageId,name:'等我穿好另一只袜子配套练习',questions,noButton:true});
+  const mounted=KejianReport.mount({
+    id:pageId,
+    name:'等我穿好另一只袜子配套练习',
+    questions:questions.map(q=>({id:q.id,brief:q.brief,tag:q.tag,category:q.category||q.tag})),
+    noButton:true
+  });
   restore();
   mounted.then(restore);
 })();

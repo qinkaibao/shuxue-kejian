@@ -116,6 +116,7 @@
 
   function movie() {
     const root=byId('movie'), hold=byId('hold'), play=root.querySelector('.play');
+    const minus=root.querySelector('.minus'), plus=root.querySelector('.plus');
     let frame=0, timer;
     const landscape = '<rect width="340" height="170" rx="12" fill="#cce5ef"/><circle cx="269" cy="34" r="22" fill="#ffcb8c"/>'+
       [[0,110,1.5],[36,108,1.1],[67,109,.76],[98,108,.55],[270,100,.7],[330,109,1.66]].map(([x,y,s])=>move(x,y,s,pine)).join('')+
@@ -142,6 +143,8 @@
       root.querySelector('.sketch').innerHTML=svg(170,art+label(170,158,line),line);
       root.querySelector('output').textContent=waiting;
       root.querySelector('.next').disabled=frame>total;
+      if(minus) minus.disabled=waiting<=Number(hold.min);
+      if(plus) plus.disabled=waiting>=Number(hold.max);
     }
     function stop() {
       clearInterval(timer);
@@ -159,15 +162,17 @@
     }
     function rewind() {
       stop();frame=0;draw();
-      root.querySelector('.note').textContent='翻到正脸，试着按刚才的节奏数两跳。';
+      root.querySelector('.note').textContent='翻到正脸时，照着刚才一跳三张的节奏，数一数够不够两跳。';
     }
     play.onclick=()=>{
       if(timer){stop();play.textContent='接着翻';return;}
       if(frame>18+Number(hold.value))rewind();
       play.textContent='停一下';
-      timer=setInterval(advance,255);
+      timer=setInterval(advance,340);
       advance();
     };
+    if(minus) minus.onclick=()=>{hold.value=Math.max(Number(hold.min),Number(hold.value)-1);rewind();};
+    if(plus) plus.onclick=()=>{hold.value=Math.min(Number(hold.max),Number(hold.value)+1);rewind();};
     root.querySelector('.next').onclick=()=>{stop();advance();};
     root.querySelector('.again').onclick=rewind;
     hold.oninput=rewind;
@@ -181,7 +186,7 @@
   movie();
   SiteNav.mount({title:'等我穿好另一只袜子',pageId:'hare-flip',reading:true,dir:'../index.html',
     progress:()=>{
-      const chapter=Array.from(document.querySelectorAll('h2.chap')).filter(h=>h.getBoundingClientRect().top <= byId('siteNav').offsetHeight+32).length;
+      const chapter=Array.from(document.querySelectorAll('h2.chap')).filter(h=>h.getBoundingClientRect().top <= 220).length;
       return '第 '+Math.max(1,chapter)+' / 4 章';
     }
   });
