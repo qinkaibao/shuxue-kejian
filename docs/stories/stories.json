@@ -1,14 +1,36 @@
 {
   "package": "shuxue-kejian-writing-kit",
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "items": 138,
-    "stories": 68,
-    "practices": 70
+    "total": 140,
+    "stories": 69,
+    "practices": 71
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "puppet-hall",
+      "type": "story",
+      "title": "星光木偶剧场的迎新夜",
+      "date": "2026-12-30",
+      "path": "puppet-hall/",
+      "desc": "雪夜的社区木偶剧场马上要演《雪人寄信》啦！小美帮沈爷爷算上下两层座位、满减优惠、栗子找零与蛋糕单价、带括号分星星、十格小路相遇，再巧用“往大估”判断 240 份节目单够不够发。",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/puppet-hall/",
+      "theme": "社区温情。紧扣人教版三上第七单元《复习与关联》课时 2 数量关系：两步乘加求座位总数、满减优惠、先乘后减找零、先除后减比单价、带括号先加后除、十分之几相遇与上界估算。",
+      "used_slug": "puppet-hall"
+    },
+    {
+      "id": "puppet-hall-lianxi",
+      "type": "practice",
+      "title": "星光木偶剧场的迎新夜配套练习",
+      "date": "2026-12-30",
+      "path": "puppet-hall-lianxi/",
+      "desc": "围绕第七单元“数量关系”综合复习：两步混合运算、倍的线段图、满减优惠、括号辨析、分数相遇与上界估算。",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/puppet-hall-lianxi/",
+      "total": 8,
+      "reportId": "puppet-hall-lianxi"
+    },
     {
       "id": "hare-flip",
       "type": "story",
