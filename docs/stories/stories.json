@@ -3,12 +3,34 @@
   "generated": "2026-12-30",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "total": 142,
-    "stories": 70,
-    "practices": 72
+    "total": 144,
+    "stories": 71,
+    "practices": 73
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "honey-comb",
+      "type": "story",
+      "title": "山谷蜂场的六角蜜盘",
+      "date": "2026-12-30",
+      "path": "honey-comb/",
+      "desc": "冬末初春的山谷蜂场暖棚里，小美帮林阿姨分装六角蜜盘、看懂半圈挂钟 6/12、对比 1/4 与 1/6 及 2/6 与 2/3 蜜糕大小、给七格花窗刷完最后 1/7，再从 15 枚花田标牌里算出剩下的 9 枚瓢虫标牌。",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/honey-comb/",
+      "theme": "自然探险。紧扣人教版三上第六单元《分数的初步认识》学业质量测评（p85–86）：六角蜜盘 4/6 与 6/6＝1、钟面 6/12、分子比分母小推分数、同分子含非 1 分子与同分母比大小、5/5＝6/6＝1、同分母加减与 1 减几分之几连减求剩、集合整体求剩余具体个数。",
+      "used_slug": "honey-comb"
+    },
+    {
+      "id": "honey-comb-lianxi",
+      "type": "practice",
+      "title": "山谷蜂场的六角蜜盘配套练习",
+      "date": "2026-12-30",
+      "path": "honey-comb-lianxi/",
+      "desc": "围绕第六单元《分数的初步认识》复习：钟面分数、分子分母关系、分数比大小 4 选 2、集合整体占比辨析、凑 1 填空、同分母连减求剩，以及两道撤图求整体剩余个数的迁移题。",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/honey-comb-lianxi/",
+      "total": 8,
+      "reportId": "honey-comb-lianxi"
+    },
     {
       "id": "clockwork-shop",
       "type": "story",
