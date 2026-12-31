@@ -3,12 +3,34 @@
   "generated": "2026-12-30",
   "site": "https://qinkaibao.github.io/shuxue-kejian/",
   "counts": {
-    "total": 140,
-    "stories": 69,
-    "practices": 71
+    "total": 142,
+    "stories": 70,
+    "practices": 72
   },
   "note": "这是当前正式首页目录中的条目。写新篇前先对照主题，避免只换场景重复同一主线；允许从新角度再写。页链是公开页面，不是本地路径。",
   "items": [
+    {
+      "id": "clockwork-shop",
+      "type": "story",
+      "title": "松果钟表店的期末大盘点",
+      "date": "2026-12-30",
+      "path": "clockwork-shop/",
+      "desc": "冬日午后的松果钟表店里，小美帮陆爷爷修好蓝莓老挂钟并做期末大盘点：给音乐盒加小括号、用平均分和 16 颗蓝莓理清分数、拆解 141×6 百位进位“8”藏着两百，再巧用估算找出最接近 2000 的神秘钟号。",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/clockwork-shop/",
+      "theme": "手作工坊。紧扣人教版三上第七单元《复习与关联》课时 1 数与运算：混合运算顺序与小括号、带括号逆推、图形平均分 1/4、求一个数的几分之几（16 颗蓝莓的 3/8）、1 减几分之几比大小、三位数乘一位数竖式百位进位算理（141×6 得数中 8 表示 100×6＋200）、中间/末尾有 0 乘法及估算找最接近 2000 的数（397×5＝1985）。",
+      "used_slug": "clockwork-shop"
+    },
+    {
+      "id": "clockwork-shop-lianxi",
+      "type": "practice",
+      "title": "松果钟表店的期末大盘点配套练习",
+      "date": "2026-12-30",
+      "path": "clockwork-shop-lianxi/",
+      "desc": "围绕第七单元“数与运算”期末复习：带小括号逆推、运算顺序、4 选 2 大小比较、图形平均分 1/4、求一个数的几分之几、竖式算理、估算与末尾有 0 乘法。",
+      "page": "https://qinkaibao.github.io/shuxue-kejian/clockwork-shop-lianxi/",
+      "total": 8,
+      "reportId": "clockwork-shop-lianxi"
+    },
     {
       "id": "puppet-hall",
       "type": "story",

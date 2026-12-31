@@ -5,12 +5,13 @@
 机器可读：[stories.json](stories.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/stories.json)）  
 已占用的 id：[reserved-slugs.json](reserved-slugs.json)（[raw](https://raw.githubusercontent.com/qinkaibao/shuxue-kejian/main/docs/stories/reserved-slugs.json)）
 
-当前目录共 140 条，含故事 69 篇和练习 71 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
+当前目录共 142 条，含故事 70 篇和练习 72 套。页面都在 https://qinkaibao.github.io/shuxue-kejian/
 
 ## 故事
 
 | id | 日期 | 标题 | 主题（防重复时先看这列） | 页面 |
 |---|---|---|---|---|
+| `clockwork-shop` | 2026-12-30 | 松果钟表店的期末大盘点 | 手作工坊。紧扣人教版三上第七单元《复习与关联》课时 1 数与运算：混合运算顺序与小括号（(6＋3)×5、72－(25＋6)、6×(□＋4)＝48）、图形平均分 1/4 与 16 颗蓝莓的 3/8（6 颗）、1－4/5＞1－8/9、三位数乘一位数竖式算理（141×6＝846 中 8 表示 100×6＋200）、中间/末尾有 0 乘法（106×9、320×5）及估算（397×5＝1985 最接近 2000，区间 600～1000 vs 1000～1500）。 | [clockwork-shop/](https://qinkaibao.github.io/shuxue-kejian/clockwork-shop/) |
 | `puppet-hall` | 2026-12-30 | 星光木偶剧场的迎新夜 | 社区温情。紧扣人教版三上第七单元《复习与关联》课时 2 数量关系：两步乘加求座位总数（260＋8×25）、满 600 减 80、先乘后减找零（100－8×6）、先除后减比单价（8－24÷4）、带括号先加后除（(22＋26)÷6）、十格小路分数相遇（2/10＋3/10＝5/10）与上界估算（29＜30，30×8＝240）。 | [puppet-hall/](https://qinkaibao.github.io/shuxue-kejian/puppet-hall/) |
 | `hare-flip` | 2026-12-29 | 等我穿好另一只袜子 | 读雪地长脚印，先两两配成一次落地，再一跳画三张。手翻书中用重复画面表示等待的时间，区分脚印数、跳数和画纸张数。 | [hare-flip/](https://qinkaibao.github.io/shuxue-kejian/hare-flip/) |
 | `stone-bridge` | 2026-12-28 | 青石桥的过桥秤 | 生活小侦探。单主线聚焦“质量单位换算与限重过桥”（1780 字、9 图 4 互动）：1 吨芦花棉＝1000 千克青石砖且质量与体积无关、600 克＜6 千克同数字不同单位先统一、4 千克 25 克＝4025 克四格托盘百位补 0、2 吨－700 千克＝1300 千克与 10 袋百千克凑 1 吨，以及 380＋90×6＝920＜1000 与 7 袋 1010 超重过磅核验，覆盖 `M-20261027-174`、`M-20261025-156/161/163`、`M-20261027-168/178`、`M-20261028-183`、`M-20261101-198`，练习末尾复训 `M-20261224-428/429/430`。 | [stone-bridge/](https://qinkaibao.github.io/shuxue-kejian/stone-bridge/) |
@@ -85,6 +86,7 @@
 
 | id | 日期 | 标题 | 题数 / reportId | 页面 |
 |---|---|---|---|---|
+| `clockwork-shop-lianxi` | 2026-12-30 | 松果钟表店的期末大盘点配套练习 | 8 题：带括号逆推、先算除法需加括号辨析、4 选 2 大小比较、三图辨 1/4 平均分、24 颗草莓的 3/8、竖式 142×6 百位 8 算理、□98×4 最接近 1600、340×5 末尾两个 0。 | [clockwork-shop-lianxi/](https://qinkaibao.github.io/shuxue-kejian/clockwork-shop-lianxi/) |
 | `puppet-hall-lianxi` | 2026-12-30 | 星光木偶剧场的迎新夜配套练习 | 8 题：两步乘加求总数、算式含义辨析、倍的线段图、满减优惠、括号与混合运算 4 选 2 多选、先除后减比单价、十格小路分数相遇、上界估算够不够。 | [puppet-hall-lianxi/](https://qinkaibao.github.io/shuxue-kejian/puppet-hall-lianxi/) |
 | `hare-flip-lianxi` | 2026-12-29 | 等我穿好另一只袜子配套练习 | 6 / hare-flip-lianxi | [hare-flip-lianxi/](https://qinkaibao.github.io/shuxue-kejian/hare-flip-lianxi/) |
 | `stone-bridge-lianxi` | 2026-12-28 | 青石桥的过桥秤配套练习 | 8 / stone-bridge-lianxi | [stone-bridge-lianxi/](https://qinkaibao.github.io/shuxue-kejian/stone-bridge-lianxi/) |
